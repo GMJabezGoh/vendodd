@@ -40,7 +40,7 @@
 Use thick Navy Ink outlines, halftone dot shading, slightly faded print colours, and hard flat offset shadows. No modern SaaS gradients, no glassmorphism, no generic UI cards.
 
 **The Vendodd Machine (static illustration, front-on):** A bulkier take on real 1950s soda machines. It borrows only the era's silhouette and parts, with no real logos or lettering.
-- **Silhouette:** extra-wide and heavy, about 1 : 1.6 (width to height). It has rounded shoulders and slightly bowed sides, and stands on a chrome kick plate with short chrome feet.
+- **Silhouette:** extra-wide and heavy, about 1 : 1.8 (width to height). It has rounded shoulders and slightly bowed sides, and stands on a chrome kick plate with short chrome feet.
 - **Crown cap:** a rounded cream enamel dome carrying the bouncy navy VENDODD wordmark.
 - **Cabinet:** Avocado Teal enamel, framed in chrome. The wide solid door has **no window**, so the stock stays a blind mystery.
 - **Door graphic:** Can-Odd is painted on the left, pointing at a cream **Rarity Guide** card. In the art the card has five rows of coloured dots and blank lines. The text and odds are added in code, so each row can light up: "Odds per pull, as required by nobody."
@@ -184,7 +184,7 @@ The tier effects in section 4 use these colours. Uncommon gets a **blue** rim li
 3. A short blurb
 4. The red pill "INSERT COIN" button
 5. Three round icon steps: 1 Drop dime, 2 Yank lever, 3 Get can!
-6. A tilted, faded round rubber stamp, "AUTHENTIC · VENDODD · CORPORATION"
+The tilted, faded round rubber stamp "AUTHENTIC · VENDODD · CORPORATION" sits in the top right corner of the page, just under the jump links.
 
 The Can-Odd scroll prompt peeks from the bottom edge. On phones the order is wordmark, headline, Machine, then button and steps. Nothing is centered except the scroll prompt.
 
