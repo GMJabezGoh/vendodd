@@ -184,6 +184,7 @@ The tier effects in section 4 use these colours. Uncommon gets a **blue** rim li
 3. A short blurb
 4. The red pill "INSERT COIN" button
 5. Three round icon steps: 1 Drop dime, 2 Yank lever, 3 Get can!
+
 The tilted, faded round rubber stamp "AUTHENTIC · VENDODD · CORPORATION" sits in the top right corner of the page, just under the jump links.
 
 The Can-Odd scroll prompt peeks from the bottom edge. On phones the order is wordmark, headline, Machine, then button and steps. Nothing is centered except the scroll prompt.
