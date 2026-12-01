@@ -1,7 +1,7 @@
 # VENDODD: Brand Bible
 
 > The single source of truth for the Vendodd website. Update this file whenever a brand decision changes.
-> Status: **Stage 1, revision 3** (2026-12-02). Includes Jabez's revised summary and the agreed review fixes. Open items are marked **TBD**.
+> Status: **Stage 2 art direction added** (2026-12-02). Stage 1 brand is revision 3. Includes Jabez's revised summary and the agreed review fixes.
 
 ---
 
@@ -27,27 +27,32 @@
 
 **Style reference:** 1950s–60s atomic-age corporate optimism (instructional-pamphlet charm), paired with 1930s rubber-hose cartoon showmanship and deadpan corporate copy.
 
-**Colour palette:**
+**Colour palette** (final, Stage 2; it merges the Showroom and Magazine mockups):
 | Role | Name | Hex |
 |---|---|---|
-| Background | Warm Enamel Cream | `#F4EFE2` |
-| Background | Brushed Tin Silver | `#CFD4D8` |
-| Brand / Machine accent | Atomic Teal | `#147D7B` |
-| Brand / Machine accent | Signal Vermilion | `#C83E2B` |
-| Brand / Machine accent | Ochre Gold | `#C69214` |
-| Ink & borders | Crisp Ink Charcoal | `#191817` |
+| Page background | Diner Cream | `#F2E8D0` |
+| Main accent: headline, buttons, coin door, Machine base | Cherry Red | `#D7392E` |
+| Machine cabinet, step circles | Avocado Teal | `#3C8C7E` |
+| Starbursts, coin, highlights | Butter Yellow | `#F2C14E` |
+| Wordmark, text, outlines | Navy Ink | `#23304A` |
+| Chrome trim, cans | Chrome Silver | `#C9CED2` |
 
-Use clean borders and vintage print textures. No modern SaaS gradients, no glassmorphism, no generic UI cards.
+Use thick Navy Ink outlines, halftone dot shading, slightly faded print colours, and hard flat offset shadows. No modern SaaS gradients, no glassmorphism, no generic UI cards.
 
-**The Vendodd Machine (static illustration):**
-- A tall, vertical, rectangular retro vending machine in punchy, cheerful colours: Atomic Teal, Signal Vermilion and cream enamel, with chrome trim.
-- **Obscured stock:** there's no glass display window. The front enamel door is solid, so the contents stay a blind mystery.
-- **Front door graphic:** a painted illustration of Can-Odd pointing to a printed Rarity Guide chart on the machine face. The chart explains Common, Uncommon, Rare and Legendary, with a censored, glitching "?" for Secret Rare. It sits above the coin slot and the metal delivery chute.
+**The Vendodd Machine (static illustration, front-on):** A bulkier take on real 1950s soda machines. It borrows only the era's silhouette and parts, with no real logos or lettering.
+- **Silhouette:** extra-wide and heavy, about 1 : 1.6 (width to height). It has rounded shoulders and slightly bowed sides, and stands on a chrome kick plate with short chrome feet.
+- **Crown cap:** a rounded cream enamel dome carrying the bouncy navy VENDODD wordmark.
+- **Cabinet:** Avocado Teal enamel, framed in chrome. The wide solid door has **no window**, so the stock stays a blind mystery.
+- **Door graphic:** Can-Odd is painted on the left, pointing at a cream **Rarity Guide** card. In the art the card has five rows of coloured dots and blank lines. The text and odds are added in code, so each row can light up: "Odds per pull, as required by nobody."
+- **Coin door:** a raised Cherry Red panel on the right with a chrome "10¢" price window, a coin slot and a **chunky angled chrome pull lever**. The pull is two steps: tap the coin slot, then pull the lever.
+- **Base:** Cherry Red with two chrome bands, a wide dark delivery chute, and the stencilled words "SERVED BLIND". There's also a painted script "10¢" on the side.
+- **Mr. Odswell** is a separate image, standing beside the Machine and raising his can.
 
 ## 3. Mascot: Can-Odd
 
 - **Visual style:** a 1930s rubber-hose cartoon character with pie-cut eyes, gloved hands and expressive limbs.
-- **Design concept:** a cheerful tin can whose front label claims it contains an entire vending machine inside. The label illustrates this with tiny buttons and a delivery slot printed across its belly.
+- **Design concept:** a cheerful tin can whose front label claims it contains an entire vending machine inside. It has a small chrome vending panel on its belly, with coloured buttons, a coin slot and a little delivery chute. Its label colours are Avocado Teal, cream and Cherry Red, and it has butter-yellow noodle limbs.
+- **Scroll prompt:** Can-Odd peeks up from the bottom edge of the first screen, gloves gripping the edge, beside a thin navy down arrow.
 - **Site roles:** it's painted on the Machine's front panel explaining the rarities, appears as a mini guide prompting visitors to scroll down, and is used as the pins on the Find a Machine map and in the footer.
 
 ---
@@ -56,10 +61,10 @@ Use clean borders and vintage print textures. No modern SaaS gradients, no glass
 
 | Tier | Count | Drop rate | Per can | What it is | Effect (done in code, over the image) |
 |---|---|---|---|---|---|
-| Common | 8 | 55% | 6.88% | Everyday canned food and drink from knock-off brands, names often misspelled | Kraft grey, no effect, label slightly crooked |
-| Uncommon | 6 | 28% | 4.67% | Proper (parody) brands, including things that are normal somewhere | Teal rim light and a clean shine sweep |
+| Common | 8 | 55% | 6.88% | Everyday canned food and drink from knock-off brands, names often misspelled | Pewter grey, no effect, label slightly crooked |
+| Uncommon | 6 | 28% | 4.67% | Proper (parody) brands, including things that are normal somewhere | Sputnik-blue rim light and a clean shine sweep |
 | Rare | 4 | 13% | 3.25% | Discontinued, limited-edition, seasonal or collab cans | Magenta holo foil, plus a "LIMITED" / "DISCONTINUED" ink stamp slamming on |
-| Legendary | 2 | 3.5% | 1.75% | Cans with a story, that shouldn't still exist | Gold light rays, shimmer, screen shake and confetti; a provenance card types out the story |
+| Legendary | 2 | 3.5% | 1.75% | Cans with a story, that shouldn't still exist | Foil-yellow light rays, shimmer, screen shake and confetti; a provenance card types out the story |
 | Secret Rare | 1 | 0.5% | 0.5% | Things nobody should have put in a can | Page glitches, colours invert, Machine lights flicker; hidden on the Dex until pulled |
 
 The optional pity rule (guaranteed Rare or better every 10 pulls) gets decided at the prototype stage.
@@ -151,8 +156,57 @@ A single-page static scrolling site (HTML/CSS/JS on GitHub Pages), with smooth-s
 **Hard rules:** no centered gradient-blob hero, no three identical feature cards, no Inter/Roboto-only type, no purple-blue gradients, no lorem tone. Every section belongs to Vendodd's world.
 **Images:** Jabez generates transparent PNGs; rarity effects are done in code.
 
-## 8. Open items
-- **Fonts:** **TBD**, in Stage 2
-- **Rarity colour scale**, kept separate from the brand accents: **TBD**, in Stage 2
-- **Machine Rarity Guide** prints the drop rates as "Odds per pull, as required by nobody". Wording is finalised in Stage 2
-- **GitHub repo:** `GMJabezGoh/vendodd` (public, for GitHub Pages)
+## 8. Art direction (Stage 2)
+
+Final homepage mockup prompt and the full asset list: `stage2-final-prompt.md` in the project files.
+
+**Fonts** (Google Fonts):
+- **Display:** Rammetto One. Chunky, rounded and heavy. Used for the huge outlined "CAN", section titles and buttons, with a thick Navy Ink outline and a hard offset shadow.
+- **Script:** Yellowtail, the 1950s brush script. Used only for short lines: "you collect them all?", little flourishes and sticker text.
+- **Body:** Archivo. Used for paragraphs, the nav and the Dex details.
+- **Small print:** Courier Prime. Used for the odds, the asterisked jokes and serial numbers.
+- **Wordmark:** "VENDODD" in heavy navy slab capitals that bounce along a wavy baseline. It's delivered as an image (SVG/PNG), not live text.
+
+**Rarity colour scale.** It's kept apart from the brand accents, so a tier never looks like a button.
+| Tier | Colour | Hex |
+|---|---|---|
+| Common | Pewter | `#8F8D86` |
+| Uncommon | Sputnik Blue | `#2F7FD0` |
+| Rare | Magenta | `#D4237A` |
+| Legendary | Foil Yellow (brighter than Butter Yellow, always with shimmer) | `#FFCC33` |
+| Secret Rare | No colour: invert and glitch | none |
+
+The tier effects in section 4 use these colours. Uncommon gets a **blue** rim light (it was teal), and Legendary gets **foil-yellow** rays.
+
+**Hero layout (first screen):** The bouncy wordmark sits top left and the jump links top right. On the left are the Machine, with Mr. Odswell toasting beside it, on a pale yellow halftone panel. On the right is a left-aligned text column, in this order:
+1. The huge outlined red "CAN", then "you collect them all?" in script
+2. Sparkle stars and a butter-yellow "NEW!" starburst
+3. A short blurb
+4. The red pill "INSERT COIN" button
+5. Three round icon steps: 1 Drop dime, 2 Yank lever, 3 Get can!
+6. A tilted, faded round rubber stamp, "AUTHENTIC · VENDODD · CORPORATION"
+
+The Can-Odd scroll prompt peeks from the bottom edge. On phones the order is wordmark, headline, Machine, then button and steps. Nothing is centered except the scroll prompt.
+
+**Recurring devices:** the round company stamp, four-point sparkle stars, starburst badges, halftone panels, and a line of asterisked small print in Courier Prime at the end of each section.
+
+**Micro-interactions:**
+- Buttons squash and stretch in a rubber-hose bounce.
+- A coin drops into the "INSERT COIN" button on hover.
+- Big headlines slip slightly out of register on hover.
+- Dex silhouettes fill in with a starburst when a can is collected.
+- Can-Odd's map pins hop on hover.
+- Mr. Odswell's portrait tilts his can in a "clink" on hover.
+- Sound is off by default, with a toggle to turn it on.
+
+**Hero image assets (Stage 4):**
+- The Machine body
+- The chute lip cutout
+- The lever, up and pulled down
+- Mr. Odswell toasting
+- Can-Odd: pointing, shocked, saluting and peeking
+- The stamp
+- 21 can PNGs
+
+## 9. Open items
+- None right now. The pity rule (section 4) is decided in Stage 3.
