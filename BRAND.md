@@ -210,4 +210,5 @@ The Can-Odd scroll prompt peeks from the bottom edge. On phones the order is wor
 - 21 can PNGs
 
 ## 9. Open items
-- None right now. The pity rule (section 4) is decided in Stage 3.
+- **Stage 2b, section designs:** two directions each for the Can Dex, Our Story, Find a Machine, the footer and the pull reveal card, with mockup prompts, are in `stage2b-section-designs.md` in the project files. Awaiting Jabez's picks; the chosen designs will be written in here as section 10.
+- The pity rule (section 4) is decided in Stage 3.
