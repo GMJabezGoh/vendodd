@@ -1,0 +1,158 @@
+# VENDODD: Brand Bible
+
+> The single source of truth for the Vendodd website. Update this file whenever a brand decision changes.
+> Status: **Stage 1, revision 3** (2026-12-02). Includes Jabez's revised summary and the agreed review fixes. Open items are marked **TBD**.
+
+---
+
+## 1. Company & founder
+
+**Brand name:** VENDODD. Written in caps in the logo and as "Vendodd" in running text.
+**Tagline:** *CAN you collect them all?*
+
+**Business model:** Vendodd **operates** the vending machines. It does **not** make any of the canned goods. Every can is bought in from somewhere else: knock-off factories, overseas regional brands, discontinued stock, or mysterious third-party suppliers. Ask where they come from and the official answer is "Crates, mostly."
+
+**Terminology:** Customers are called customers, collectors, or simply "you". Never "participants".
+
+**Founder:** **Mr. Vancheen Odswell.** Vancheen is his first name and Odswell his surname.
+- **Signature quirk:** In every photograph, portrait and promotional brochure, Mr. Odswell wears the exact same painted-on 1950s salesman grin and is **raising a can to the camera in a toast**. It's always the same pose and the same unlabelled can, whether he's beside a gleaming new machine or a rusting dockside crate. Nobody has seen what's in his can.
+
+**Founding story:** In 1958, Vancheen Odswell bought a sealed warehouse at auction in a port town nobody can agree on the name of. He didn't look inside first. It was full of crates, and the crates were full of cans: knock-offs, name brands, flavours discontinued decades earlier, and a few things no factory admits to making. He couldn't sort them, so he didn't. He put them in a vending machine and sold them blind, and the queue went round the block. Vendodd has been buying crates ever since. Where they come from now is a trade secret.
+
+**Brand voice:** Deadpan, polite-villain corporate copy dressed up as cheerful mid-century advertising. Everything is wonderful, nothing is explained, and the small print is slightly alarming. It writes "the Machine" with a capital M.
+
+---
+
+## 2. Visual world & aesthetic direction
+
+**Style reference:** 1950s–60s atomic-age corporate optimism (instructional-pamphlet charm), paired with 1930s rubber-hose cartoon showmanship and deadpan corporate copy.
+
+**Colour palette:**
+| Role | Name | Hex |
+|---|---|---|
+| Background | Warm Enamel Cream | `#F4EFE2` |
+| Background | Brushed Tin Silver | `#CFD4D8` |
+| Brand / Machine accent | Atomic Teal | `#147D7B` |
+| Brand / Machine accent | Signal Vermilion | `#C83E2B` |
+| Brand / Machine accent | Ochre Gold | `#C69214` |
+| Ink & borders | Crisp Ink Charcoal | `#191817` |
+
+Use clean borders and vintage print textures. No modern SaaS gradients, no glassmorphism, no generic UI cards.
+
+**The Vendodd Machine (static illustration):**
+- A tall, vertical, rectangular retro vending machine in punchy, cheerful colours: Atomic Teal, Signal Vermilion and cream enamel, with chrome trim.
+- **Obscured stock:** there's no glass display window. The front enamel door is solid, so the contents stay a blind mystery.
+- **Front door graphic:** a painted illustration of Can-Odd pointing to a printed Rarity Guide chart on the machine face. The chart explains Common, Uncommon, Rare and Legendary, with a censored, glitching "?" for Secret Rare. It sits above the coin slot and the metal delivery chute.
+
+## 3. Mascot: Can-Odd
+
+- **Visual style:** a 1930s rubber-hose cartoon character with pie-cut eyes, gloved hands and expressive limbs.
+- **Design concept:** a cheerful tin can whose front label claims it contains an entire vending machine inside. The label illustrates this with tiny buttons and a delivery slot printed across its belly.
+- **Site roles:** it's painted on the Machine's front panel explaining the rarities, appears as a mini guide prompting visitors to scroll down, and is used as the pins on the Find a Machine map and in the footer.
+
+---
+
+## 4. Rarity tiers
+
+| Tier | Count | Drop rate | Per can | What it is | Effect (done in code, over the image) |
+|---|---|---|---|---|---|
+| Common | 8 | 55% | 6.88% | Everyday canned food and drink from knock-off brands, names often misspelled | Kraft grey, no effect, label slightly crooked |
+| Uncommon | 6 | 28% | 4.67% | Proper (parody) brands, including things that are normal somewhere | Teal rim light and a clean shine sweep |
+| Rare | 4 | 13% | 3.25% | Discontinued, limited-edition, seasonal or collab cans | Magenta holo foil, plus a "LIMITED" / "DISCONTINUED" ink stamp slamming on |
+| Legendary | 2 | 3.5% | 1.75% | Cans with a story, that shouldn't still exist | Gold light rays, shimmer, screen shake and confetti; a provenance card types out the story |
+| Secret Rare | 1 | 0.5% | 0.5% | Things nobody should have put in a can | Page glitches, colours invert, Machine lights flicker; hidden on the Dex until pulled |
+
+The optional pity rule (guaranteed Rare or better every 10 pulls) gets decided at the prototype stage.
+
+---
+
+## 5. The manifest (21 cans)
+
+### Common (8)
+1. **Mlik Tea**, from Happy Lucky Drink Co. *Drink.* Sweet milk tea. The can says *"Fragrant of Tea, Smoothly Mlik."* "The typo is the most consistent thing about it."
+2. **Cola Colla**, from Sunjoy Beverage Factory No. 3. *Drink.* Cola. The can says *"Real Taste of Cola Feeling."* "80% cola, 20% can."
+3. **Cofee Boss**, from Bossy Morning Foods. *Drink.* Sweet canned coffee. The can says *"Strong Taste for Boss Man."* "Bosses not included."
+4. **Baked Beens**, from Golden Pleasure Industrial. *Food.* Beans in "tomato sause." "Beans. Mostly been."
+5. **Tuna Chunk in Watter**, from Happy Lucky Drink Co. *Food.* "Contains tuna. And watter."
+6. **Lunchin Meet**, from Sunjoy Beverage Factory No. 3. *Food.* A pink luncheon loaf. "Pork-ish. Meat-ish. Lunch-ish."
+7. **Ramen Noddle Can**, from Golden Pleasure Industrial. *Food.* Soy broth with konjac "noodles", eaten with the fork taped to the lid. Inspired by Japan's canned vending-machine ramen. "Noddles not noodles. Legally distinct."
+8. **Corm Potage HOT**, from Clearfresh Trading. *Soup.* Sweet corn soup served hot. Inspired by the Japanese vending-machine classic. "The last six kernels never come out. Nobody has ever got them out."
+
+### Uncommon (6)
+9. **Colossal Cola Classic.** *Drink.* Red can with a white ribbon. "Tastes exactly like you remember. Suspiciously so."
+10. **Teatime Royal Milk Tea**, by Kirun. *Drink.* Tall can with a gold crest. "Smooth enough to make you sit up straighter."
+11. **Prongles Original.** *Snack.* Stacked crisps in a tube, with a moustached mascot. "Once you pop, you'll stop eventually."
+12. **Campfield's Cream of Tomato.** *Soup.* Red-and-white can. "Famous enough to hang in a gallery."
+13. **Odenkan**, from Akiba Oden Co. *Food.* Fish cakes, daikon, konjac and a whole egg in dashi broth, sold hot. Inspired by Tokyo's canned oden. "A winter street stall that fits in your coat pocket."
+14. **Kanpan Strawberry Bread**, from Kanpan Bakery. *Food.* Soft bread baked inside the can, which keeps for three years. Inspired by Japan's emergency canned bread. "Bread that has prepared for the end of the world. Have you?"
+
+### Rare (4)
+15. **Colossal Cola Clear**, discontinued 1993. *Drink.* Crystal-clear cola. "Pulled after eleven months. People still write letters."
+16. **Teatime × Maison Lactée Cheesecake Royal Milk Tea**, a 2024 collab of 30,000 cans. *Drink.* Tastes like proper baked cheesecake: Hokkaido cream cheese, first-flush tea and a graham-crumb finish. "Sold out before the advert finished airing."
+17. **Kanikan Whole Snow Crab**, from Rausu Coast Cannery. Winter catch only. *Food.* One entire snow crab, legs folded neatly, in a wide flat can. Inspired by Hokkaido's whole canned crab. "He was folded with respect."
+18. **Summit Burger, Expedition Edition**, from Trekkwerk (2011). *Food.* A whole cheeseburger in a can: heat it in boiling water, then slide it out. Made for one mountaineering race. Inspired by Germany's real canned cheeseburger. "Assembled at the factory. Rearranged by gravity."
+
+### Legendary (2)
+
+19. **Halcyon Orbit Orange.** *Drink.*
+*Look:* A squat steel ration can with a zero-gravity sipping valve, a mission patch and the stencilled serial "H-3 / 0417".
+*Taste:* Bright orange, wildflower honey and a pinch of salt, made to still taste of something in orbit, where your sense of taste goes dull.
+*Story:* Made in 1974 for the three-person crew of the fictional *Halcyon-3* orbital lab. Only 600 cans were produced, and 588 went to space. The other twelve sat in a ground-control fridge as backups until the facility was sold off in 2021. Vendodd bought the fridge.
+*Line:* "Only three people have had this in orbit. You're having it at a bus stop."
+
+20. **Sable No. 1.** *Drink.*
+*Look:* A small, hand-sealed copper can with a numbered paper tag tied on with string, reading *"Sable · one year · 14.03.2009."*
+*Taste:* Smoked pear, white tea, a drop of yuzu and sea-buckthorn. No two sips taste quite the same.
+*Story:* Sable was a 12-seat restaurant that, within a year, was being called one of the best in the world. For its first anniversary the chef made a single drink, served it to 48 guests, and canned the remaining 200 as gifts. Sable closed in 2013, the chef never cooked publicly again, and the recipe was never written down. A former waiter sold the last cans to Mr. Odswell in exchange for "doing something stupid with them."
+*Line:* "Forty-eight people tasted it at the table. You got it from a vending machine. The chef would have liked that. Probably."
+
+*Alternate:* **Marlowe's Midnight Cherry** (drink). The last sealed crate from Marlowe & Sons Soda Works, which closed in 1961, found bricked into the wall of a demolished cinema.
+
+### Secret Rare (1)
+
+21. **Deep Can Pizza**, from the Dept. of Experimental Canning (no address listed). *Food?*
+*Look:* A tall can printed like a pizzeria menu, with the instruction "OPEN BOTH ENDS. PUSH." on it.
+*What happens:* Open both ends, push, and a whole deep-dish pizza slides out in one piece, shaped exactly like the can: a perfect cylinder with ring-shaped ridges, sauce and cheese layered all the way through, and a crust on the outside. You slice it into discs. The cheese pull still works.
+*Line:* "Cut horizontally. We are not taking questions."
+
+*Alternates:* **Full Course** (drink: a whole holiday dinner in order, sip by sip, from canapés to pumpkin pie). **Steak Soda** (drink: medium-rare, with a cracked-peppercorn finish).
+
+---
+
+## 6. Fictional brands
+
+- **Knock-off makers:** Happy Lucky Drink Co. · Sunjoy Beverage Factory No. 3 · Bossy Morning Foods · Clearfresh Trading · Golden Pleasure Industrial
+- **Proper brands (parody or invented):** Colossal Cola · Teatime (Kirun) · Prongles · Campfield's · Akiba Oden Co. · Kanpan Bakery
+- **Specialists:** Maison Lactée · Rausu Coast Cannery · Trekkwerk
+- **Special:** the *Halcyon-3* programme · Sable · Dept. of Experimental Canning
+
+## 7. Website architecture (single-page scrolling site)
+
+A single-page static scrolling site (HTML/CSS/JS on GitHub Pages), with smooth-scroll jump links in the top bar.
+
+**First screen (above the fold, the hero)**
+- **Header:** the VENDODD wordmark, the tagline "CAN you collect them all?", and jump links to The Machine, Can Dex, Our Story and Find a Machine.
+- **Main visual and synopsis:** a static illustration of the colourful vertical Vendodd Machine, next to a punchy blurb about what Vendodd does: it operates blind-pull gacha vending machines stocked with mysterious, rare and everyday canned foods sourced from all over the world.
+- **Scroll prompt:** a mini Can-Odd near the bottom edge, gesturing visitors to scroll down into the catalogue.
+
+**The pull (hero Machine, "The Machine" jump link).** The hero Machine is the pull. You press the coin slot, the Machine shudders, a can clunks into the chute, Can-Odd's rarity reaction plays, and a reveal card shows the can with its rarity effect. Every asset is a **static AI-generated image**. All motion is done in code with cutout-style layering, so no animated art is needed:
+- **Machine body** PNG: the Machine shakes, tilts and bounces via CSS transforms, and lights glow over the coin slot and Rarity Guide as CSS overlays.
+- **Chute lip** PNG, a small foreground piece of the chute: the can PNG drops in *behind* it, so it looks like it lands inside.
+- **Can PNGs** (one per can, already needed for the Dex): drop, bounce, then fly up into the reveal card.
+- **Can-Odd** PNGs (2–3 poses, such as pointing, shocked and saluting): swapped and bounced for the rarity reaction.
+- Rarity effects (shine, foil, stamp, gold rays, confetti, glitch) are drawn in code on top.
+
+**Section 2: The Can Dex.** The 21-can manifest, which **fills in as you pull**. Progress is saved in the visitor's browser and shown as "14 / 21 collected". Missing cans show as silhouettes, and the Secret Rare is a glitching "?" until it's pulled. Clicking a collected can replays its rarity effect: crooked labels, teal shine, slamming magenta stamps, gold confetti with a provenance story, or the glitch.
+
+**Section 3: Our Story.** A mid-century corporate brochure / archival layout telling the 1958 port-town warehouse auction story and introducing Mr. Vancheen Odswell.
+
+**Section 4: Find a Machine & footer.** A stylised retro transit/port map with Can-Odd pins showing fictional machine locations, ending with a compact company footer.
+
+**Hard rules:** no centered gradient-blob hero, no three identical feature cards, no Inter/Roboto-only type, no purple-blue gradients, no lorem tone. Every section belongs to Vendodd's world.
+**Images:** Jabez generates transparent PNGs; rarity effects are done in code.
+
+## 8. Open items
+- **Fonts:** **TBD**, in Stage 2
+- **Rarity colour scale**, kept separate from the brand accents: **TBD**, in Stage 2
+- **Machine Rarity Guide** prints the drop rates as "Odds per pull, as required by nobody". Wording is finalised in Stage 2
+- **GitHub repo:** `GMJabezGoh/vendodd` (public, for GitHub Pages)
