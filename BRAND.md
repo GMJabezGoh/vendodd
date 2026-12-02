@@ -78,62 +78,61 @@ The optional pity rule (guaranteed Rare or better every 10 pulls) gets decided a
 ## 5. The manifest (21 cans)
 
 ### Common (8)
-1. **Mlik Tea**, from Happy Lucky Drink Co. *Drink.* Sweet milk tea. The can says *"Fragrant of Tea, Smoothly Mlik."* "The typo is the most consistent thing about it."
-2. **Cola Colla**, from Sunjoy Beverage Factory No. 3. *Drink.* Cola. The can says *"Real Taste of Cola Feeling."* "80% cola, 20% can."
-3. **Cofee Boss**, from Bossy Morning Foods. *Drink.* Sweet canned coffee. The can says *"Strong Taste for Boss Man."* "Bosses not included."
-4. **Baked Beens**, from Golden Pleasure Industrial. *Food.* Beans in "tomato sause." "Beans. Mostly been."
-5. **Tuna Chunk in Watter**, from Happy Lucky Drink Co. *Food.* "Contains tuna. And watter."
-6. **Lunchin Meet**, from Sunjoy Beverage Factory No. 3. *Food.* A pink luncheon loaf. "Pork-ish. Meat-ish. Lunch-ish."
-7. **Ramen Noddle Can**, from Golden Pleasure Industrial. *Food.* Soy broth with konjac "noodles", eaten with the fork taped to the lid. Inspired by Japan's canned vending-machine ramen. "Noddles not noodles. Legally distinct."
-8. **Corm Potage HOT**, from Clearfresh Trading. *Soup.* Sweet corn soup served hot. Inspired by the Japanese vending-machine classic. "The last six kernels never come out. Nobody has ever got them out."
+The four knock-offs each use a different joke (a percentage, mystery contents, a flaw sold as a feature, a pun). The four shelf-warmers all come from one sincere, doomed brand, Earnest Pantry Co., and each fails in a different way.
+
+1. **Tunna Chunks in Olive Oil**, from Happy Lucky Food Co. The can says *"Up to 60% Tuna!"* "Up to 60% tuna. The other 40% is optimism."
+2. **Lunchin' Meat**, from Golden Pleasure Industrial. The can says *"Meats for Your Lunch!"* "Contains meat. Which meat, and how many, is between you and the meat."
+3. **Clamms in Brine**, from Clearfresh Trading. The can says *"Now with Authentic Ocean Floor Grit."* "Every bite crunches with authenticity."
+4. **Refried Beens**, from Hymes 58 Varieties. The can says *"Beans That Have Been."* "Some of these were beans. They were fried until they forgot."
+5. **Banana Pieces in Light Syrup**, from Earnest Pantry Co. "Bananas already come in a wrapper. Earnest added a second one."
+6. **Whole Peeled Potatoes**, from Earnest Pantry Co. "For the cook who finds peeling a potato too exciting."
+7. **Cream of Peanut Soup**, from Earnest Pantry Co. "Loved in Virginia. Earnest is not in Virginia."
+8. **PB&J Flavour Bread**, from Earnest Pantry Co. The small print says *"Contains no peanut butter or jelly."* "It tastes of PB&J the way a photo of the beach tastes of the sea."
 
 ### Uncommon (6)
-9. **Colossal Cola Classic.** *Drink.* Red can with a white ribbon. "Tastes exactly like you remember. Suspiciously so."
-10. **Teatime Royal Milk Tea**, by Kirun. *Drink.* Tall can with a gold crest. "Smooth enough to make you sit up straighter."
-11. **Prongles Original.** *Snack.* Stacked crisps in a tube, with a moustached mascot. "Once you pop, you'll stop eventually."
-12. **Campfield's Cream of Tomato.** *Soup.* Red-and-white can. "Famous enough to hang in a gallery."
-13. **Odenkan**, from Akiba Oden Co. *Food.* Fish cakes, daikon, konjac and a whole egg in dashi broth, sold hot. Inspired by Tokyo's canned oden. "A winter street stall that fits in your coat pocket."
-14. **Kanpan Strawberry Bread**, from Kanpan Bakery. *Food.* Soft bread baked inside the can, which keeps for three years. Inspired by Japan's emergency canned bread. "Bread that has prepared for the end of the world. Have you?"
+Four household or regional classics, then two deluxe knock-offs.
+
+9. **Campfield's Condensed Cream of Mushroom.** Red-and-white can. "Half the casseroles in the country are held together by this can."
+10. **Itik Brand Curry Chicken.** Blue can with a duck logo (*itik* is Malay for duck). "The duck on the label has never explained himself."
+11. **Libbin's Vienna Sausages.** "Seven small sausages standing to attention. Nobody knows how they got in."
+12. **Count Oskar Sardines in Salt Brine.** "Packed by hand, one layer, all tails facing the same way out of respect."
+13. **SpaghettiOhs! with Meatballs**, from Golden Pleasure Prestige. A deluxe knock-off. "Better than the real thing. That sentence should worry everyone."
+14. **Ooni Royale, with Golden-Colour Flakes**, from Golden Pleasure Prestige. Imitation sea urchin. "Not gold. Golden. Our lawyers were very clear."
 
 ### Rare (4)
-15. **Colossal Cola Clear**, discontinued 1993. *Drink.* Crystal-clear cola. "Pulled after eleven months. People still write letters."
-16. **Teatime × Maison Lactée Cheesecake Royal Milk Tea**, a 2024 collab of 30,000 cans. *Drink.* Tastes like proper baked cheesecake: Hokkaido cream cheese, first-flush tea and a graham-crumb finish. "Sold out before the advert finished airing."
-17. **Kanikan Whole Snow Crab**, from Rausu Coast Cannery. Winter catch only. *Food.* One entire snow crab, legs folded neatly, in a wide flat can. Inspired by Hokkaido's whole canned crab. "He was folded with respect."
-18. **Summit Burger, Expedition Edition**, from Trekkwerk (2011). *Food.* A whole cheeseburger in a can: heat it in boiling water, then slide it out. Made for one mountaineering race. Inspired by Germany's real canned cheeseburger. "Assembled at the factory. Rearranged by gravity."
+15. **Kanikan Whole Snow Crab, Imperial Grade**, from Rausu Coast Cannery. Winter catch only, sold in a lacquered box. One entire snow crab, legs folded neatly, in a wide flat can. Inspired by Hokkaido's whole canned crab. "He was folded with respect."
+16. **Christmas Eve Reserve Glazed Ham.** December only. A pear-shaped 1950s ham tin with a wind-key, studded with cloves and pineapple rings. "Opens with a key, like anything worth keeping."
+17. **Gattai Ramen: Pilot's Tonkotsu**, Menkan Noodle Works × *Nebula Noodle Squadron Gattaiger* (a fictional 1984 giant-robot anime). A 1985 collab run of 50,000 cans, with the five noodle pilots on the label and an original robot design. Tonkotsu broth with konjac noodles, eaten with the fork taped to the lid. Inspired by Japan's canned vending-machine ramen. "Five noodle pilots combine to form one larger noodle."
+18. **Atomic Burger, Canned for the Home**, from Rocket Drive-In (1962, pulled after nine weeks). A whole cheeseburger: heat the can in boiling water, then slide it out. Inspired by Germany's real canned cheeseburger. "Assembled at the drive-in. Rearranged by gravity."
 
 ### Legendary (2)
 
-19. **Halcyon Orbit Orange.** *Drink.*
-*Look:* A squat steel ration can with a zero-gravity sipping valve, a mission patch and the stencilled serial "H-3 / 0417".
-*Taste:* Bright orange, wildflower honey and a pinch of salt, made to still taste of something in orbit, where your sense of taste goes dull.
-*Story:* Made in 1974 for the three-person crew of the fictional *Halcyon-3* orbital lab. Only 600 cans were produced, and 588 went to space. The other twelve sat in a ground-control fridge as backups until the facility was sold off in 2021. Vendodd bought the fridge.
-*Line:* "Only three people have had this in orbit. You're having it at a bus stop."
+19. **Campfield's Centennial Turtle Consommé.**
+*Look:* A gold-lithographed version of the everyday red-and-white Campfield's can, numbered by hand.
+*Story:* For its 100th birthday in 1971, Campfield's made one batch of the soup its founder served at his wedding: 1,871 cans, given only to staff. The gold ink cost more than the soup. Most were opened at the party. This one sat in the founder's granddaughter's pantry, behind the flour.
+*Line:* "Every Campfield's can is red and white. Except this one."
 
-20. **Sable No. 1.** *Drink.*
-*Look:* A small, hand-sealed copper can with a numbered paper tag tied on with string, reading *"Sable · one year · 14.03.2009."*
-*Taste:* Smoked pear, white tea, a drop of yuzu and sea-buckthorn. No two sips taste quite the same.
-*Story:* Sable was a 12-seat restaurant that, within a year, was being called one of the best in the world. For its first anniversary the chef made a single drink, served it to 48 guests, and canned the remaining 200 as gifts. Sable closed in 2013, the chef never cooked publicly again, and the recipe was never written down. A former waiter sold the last cans to Mr. Odswell in exchange for "doing something stupid with them."
-*Line:* "Forty-eight people tasted it at the table. You got it from a vending machine. The chef would have liked that. Probably."
-
-*Alternate:* **Marlowe's Midnight Cherry** (drink). The last sealed crate from Marlowe & Sons Soda Works, which closed in 1961, found bricked into the wall of a demolished cinema.
+20. **Valcourt Camembert en Boîte, Première Classe.**
+*Look:* A shallow round tin with an engraved paper band and a steamship crest.
+*Story:* Fromagerie Valcourt of Normandy canned aged Camembert for the first-class galleys of ocean liners. When the liners stopped sailing in the 1960s, so did Valcourt. This tin was found in a crate of china from a scrapped ship's galley. The cheese has kept ageing inside.
+*Line:* "It still tastes like Normandy. It smells like a submarine."
 
 ### Secret Rare (1)
 
-21. **Deep Can Pizza**, from the Dept. of Experimental Canning (no address listed). *Food?*
-*Look:* A tall can printed like a pizzeria menu, with the instruction "OPEN BOTH ENDS. PUSH." on it.
-*What happens:* Open both ends, push, and a whole deep-dish pizza slides out in one piece, shaped exactly like the can: a perfect cylinder with ring-shaped ridges, sauce and cheese layered all the way through, and a crust on the outside. You slice it into discs. The cheese pull still works.
-*Line:* "Cut horizontally. We are not taking questions."
-
-*Alternates:* **Full Course** (drink: a whole holiday dinner in order, sip by sip, from canapés to pumpkin pie). **Steak Soda** (drink: medium-rare, with a cracked-peppercorn finish).
+21. **Selene I Flight Ration: Peaches in Syrup.**
+*Look:* A plain supermarket peach can with a flight-approval sticker, a crew signature in grease pencil and a strip of tape reading *"DO NOT EAT. BEEN TO THE MOON."*
+*Story:* On the first crewed Moon landing (the fictional *Selene I*, 1969), each crew member was allowed one personal food item. The pilot brought a can of peaches from the cannery in his hometown, where his mother worked the line. It went to the Moon and came back unopened, then sat on his kitchen windowsill for fifty years. His granddaughter sold it to Vendodd on one condition: that someone ordinary would get to hold it.
+*Line:* "It has been further from home than anything you own. Please don't eat it."
 
 ---
 
 ## 6. Fictional brands
 
-- **Knock-off makers:** Happy Lucky Drink Co. · Sunjoy Beverage Factory No. 3 · Bossy Morning Foods · Clearfresh Trading · Golden Pleasure Industrial
-- **Proper brands (parody or invented):** Colossal Cola · Teatime (Kirun) · Prongles · Campfield's · Akiba Oden Co. · Kanpan Bakery
-- **Specialists:** Maison Lactée · Rausu Coast Cannery · Trekkwerk
-- **Special:** the *Halcyon-3* programme · Sable · Dept. of Experimental Canning
+- **Knock-off makers:** Happy Lucky Food Co. · Golden Pleasure Industrial (and its premium line, Golden Pleasure Prestige) · Clearfresh Trading · Hymes 58 Varieties
+- **Shelf-warmers:** Earnest Pantry Co., "Trying Since 1931"
+- **Household and regional brands (parodies):** Campfield's · Itik Brand · Libbin's · Count Oskar
+- **Specialists:** Rausu Coast Cannery · Menkan Noodle Works · Rocket Drive-In · Fromagerie Valcourt
+- **Special:** the *Selene I* flight crew
 
 ## 7. Website architecture (single-page scrolling site)
 
