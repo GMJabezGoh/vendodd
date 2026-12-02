@@ -288,7 +288,7 @@ The Can-Odd scroll prompt peeks from the bottom edge. On phones the order is wor
 - 21 can PNGs
 
 ## 9. Open items
-- **Our Story layout:** still open. New can- and vending-themed directions (C, D, E) are in `stage2b-section-designs.md`; Jabez picks one. The copy rules in section 10 already apply.
+- **Stage 4, art and references** (Jabez, 2026-12-02): before the build, Jabez makes **all the art the site needs** plus **reference images** showing exactly how he wants the site sections, Can-Odd, the cans and the Machine to look. Claude first gives one complete list: every asset (with prompts, sizes and transparent/opaque), plus which reference images to make. The reference images are the visual target; BRAND.md stays the source for text and behaviour.
 - **Roster v4 knock-on (2026-12-02):** the Stage 2b examples now use the section 5 roster, simulated pulls that fill the Dex, Reveal all / Reset all and "×3". The can PNG prompts still describe the old roster and get redone in Stage 4.
 
 ## 10. Section designs (Stage 2b, picked 2026-12-02)
@@ -317,7 +317,18 @@ Full layouts, copy and mockup prompts are in `stage2b-section-designs.md` in the
 - **Clicking a collected can** opens a typed museum **specimen card** with the can, its effect replay and its Dex text, plus a provenance slip for the Legendaries and the Secret Rare.
 - **Copy:** script "how many have you got?", empty "Your Dex is empty. Statistically, that's the most common result of all.", and complete "21 / 21. You collected them all. Mr. Odswell has been informed. He is raising a can."
 
-**Our Story: layout open (see section 9). Copy rules:**
+**Our Story: E, "The Crate"** (picked 2026-12-02)
+- **The crate:** a big front-on wooden shipping crate, stencilled "THIS WAY UP (PROBABLY)", "FRAGILE" and "CONTENTS: CANS (VARIOUS)".
+- **The story** is stuck onto it:
+  - a paper **shipping label** carrying the founding paragraphs
+  - a red **customs stamp**, with the date redacted
+  - a **manifest clipboard** on a nail, holding "Questions We Have Been Asked"
+  - an **inspection tag**, ticked by staff and signed "FINAL GRADE: V.O."
+- **The header** sits on the right: kicker, "OUR STORY", script line and the brush-script pull-quote.
+- **Hovering the lid** lifts it a crack, and Mr. Odswell's toasting photo peeks out of the straw.
+- **Keep the crate's tags visually different** from the map's luggage tags.
+
+**Our Story copy rules:**
 - Vendodd's own years are shown as ████.
 - The staff (the Inspection Department) open the crates, and Mr. Odswell has the final say on grades.
 - There are three timeline beats: buys the warehouse, staff grade the cans, the first Machine opens.
