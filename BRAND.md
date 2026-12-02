@@ -1,7 +1,7 @@
 # VENDODD: Brand Bible
 
 > The single source of truth for the Vendodd website. Update this file whenever a brand decision changes.
-> Status: **Stage 2 art direction added** (2026-12-02). Stage 1 brand is revision 3. Includes Jabez's revised summary and the agreed review fixes.
+> Status: **Roster v4, pantry cans only** (2026-12-02). Stage 2 art direction added. Stage 1 brand is revision 3. Includes Jabez's revised summary and the agreed review fixes.
 
 ---
 
@@ -39,7 +39,7 @@
 
 Use thick Navy Ink outlines, halftone dot shading, slightly faded print colours, and hard flat offset shadows. No modern SaaS gradients, no glassmorphism, no generic UI cards.
 
-**The Vendodd Machine (static illustration, front-on):** A bulkier take on real 1950s soda machines. It borrows only the era's silhouette and parts, with no real logos or lettering.
+**The Vendodd Machine (static illustration, front-on):** A bulkier take on real 1950s soda machines. It sells tins of food, not drinks, but keeps the soda-machine shape. It borrows only the era's silhouette and parts, with no real logos or lettering.
 - **Silhouette:** extra-wide and heavy, about 1 : 1.8 (width to height). It has rounded shoulders and slightly bowed sides, and stands on a chrome kick plate with short chrome feet.
 - **Crown cap:** a rounded cream enamel dome carrying the bouncy navy VENDODD wordmark.
 - **Cabinet:** Avocado Teal enamel, framed in chrome. The wide solid door has **no window**, so the stock stays a blind mystery.
@@ -150,7 +150,7 @@ A single-page static scrolling site (HTML/CSS/JS on GitHub Pages), with smooth-s
 - **Can-Odd** PNGs (2–3 poses, such as pointing, shocked and saluting): swapped and bounced for the rarity reaction.
 - Rarity effects (shine, foil, stamp, gold rays, confetti, glitch) are drawn in code on top.
 
-**Section 2: The Can Dex.** The 21-can manifest, which **fills in as you pull**. Progress is saved in the visitor's browser and shown as "14 / 21 collected". Missing cans show as silhouettes, and the Secret Rare is a glitching "?" until it's pulled. Clicking a collected can replays its rarity effect: crooked labels, teal shine, slamming magenta stamps, gold confetti with a provenance story, or the glitch.
+**Section 2: The Can Dex.** The 21-can manifest, which **fills in as you pull**. Progress is saved in the visitor's browser and shown as "14 / 21 collected". Missing cans show as silhouettes, and the Secret Rare is a glitching "?" until it's pulled. Clicking a collected can replays its rarity effect: crooked labels, blue shine, slamming magenta stamps, gold confetti with a provenance story, or the lunar-static glitch.
 
 **Section 3: Our Story.** A mid-century corporate brochure / archival layout telling the 1958 port-town warehouse auction story and introducing Mr. Vancheen Odswell.
 
@@ -214,4 +214,5 @@ The Can-Odd scroll prompt peeks from the bottom edge. On phones the order is wor
 
 ## 9. Open items
 - **Stage 2b, section designs:** two directions each for the Can Dex, Our Story, Find a Machine, the footer and the pull reveal card, with mockup prompts, are in `stage2b-section-designs.md` in the project files. Awaiting Jabez's picks; the chosen designs will be written in here as section 10.
+- **Roster v4 knock-on (2026-12-02):** the Stage 2b reveal-card and Dex examples, and every can PNG prompt, still describe the old drink roster and need redoing against section 5.
 - The pity rule (section 4) is decided in Stage 3.
