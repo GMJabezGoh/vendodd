@@ -77,59 +77,111 @@ The optional pity rule (guaranteed Rare or better every 10 pulls) gets decided a
 
 ## 5. The manifest (21 cans)
 
-### Common (8)
-The four knock-offs each use a different joke (a percentage, mystery contents, a flaw sold as a feature, a pun). The four shelf-warmers all come from one sincere, doomed brand, Earnest Pantry Co., and each fails in a different way.
+Each can has two kinds of text. **On the can** is only what a real label carries: brand, product name, descriptor, claims, net weight, and sometimes an ingredients line or instructions. **Dex text** is the short back-of-can description shown on the Dex and the reveal ticket, written like real canned-food copy with the joke kept inside it. Only the Legendaries get a longer story. Art notes are for the image prompts and never appear as site text.
 
-1. **Tunna Chunks in Olive Oil**, from Happy Lucky Food Co. The can says *"Up to 60% Tuna!"* "Up to 60% tuna. The other 40% is optimism."
-2. **Lunchin' Meat**, from Golden Pleasure Industrial. The can says *"Meats for Your Lunch!"* "Contains meat. Which meat, and how many, is between you and the meat."
-3. **Clamms in Brine**, from Clearfresh Trading. The can says *"Now with Authentic Ocean Floor Grit."* "Every bite crunches with authenticity."
-4. **Refried Beens**, from Hymes 58 Varieties. The can says *"Beans That Have Been."* "Some of these were beans. They were fried until they forgot."
-5. **Banana Pieces in Light Syrup**, from Earnest Pantry Co. "Bananas already come in a wrapper. Earnest added a second one."
-6. **Whole Peeled Potatoes**, from Earnest Pantry Co. "For the cook who finds peeling a potato too exciting."
-7. **Cream of Peanut Soup**, from Earnest Pantry Co. "Loved in Virginia. Earnest is not in Virginia."
-8. **PB&J Flavour Bread**, from Earnest Pantry Co. The small print says *"Contains no peanut butter or jelly."* "It tastes of PB&J the way a photo of the beach tastes of the sea."
+### Common (8)
+Four misspelled knock-offs, each with a different joke, and four shelf-warmers from one sincere brand, Earnest Pantry Co.
+
+1. **Tunna Chunks in Olive Oil**, from Happy Lucky Food Co.
+*On the can:* HAPPY LUCKY · TUNNA CHUNKS in Olive Oil · Up to 60% Tuna! · Net Wt 185 g (Drained 130 g)
+*Dex text:* "Tender chunks of tuna packed in olive oil. Up to 60% tuna, every time!"
+
+2. **Lunchin' Meat**, from Golden Pleasure Industrial.
+*On the can:* GOLDEN PLEASURE · LUNCHIN' MEAT · Meats for Your Lunch! · Fully Cooked · Ingredients: Meats, Water, Salt · Net Wt 340 g
+*Dex text:* "A hearty blend of meats, cooked and pressed for your lunch. Slice, fry and enjoy!"
+
+3. **Clamms in Brine**, from Clearfresh Trading.
+*On the can:* CLEARFRESH · WHOLE BABY CLAMMS in Brine · Now with Authentic Ocean Floor Grit · Net Wt 280 g
+*Dex text:* "Whole baby clamms in brine, with the true taste of the ocean floor. Rinse well before use."
+
+4. **Refried Beens**, from Hymes 58 Varieties.
+*On the can:* HYMES · 58 VARIETIES · REFRIED BEENS · Traditional Style · Ingredients: Cooked Beans, Vegetable Oil, Salt · Net Wt 450 g
+*Dex text:* "Slow-fried, then fried again, until perfectly smooth. Most of our beens were beans."
+
+5. **Banana Pieces in Light Syrup**, from Earnest Pantry Co.
+*On the can:* EARNEST · Trying Since 1931 · BANANA PIECES in Light Syrup · Net Wt 425 g
+*Dex text:* "Ripe banana pieces in light syrup. Colour may darken naturally. This is normal."
+
+6. **Whole Peeled Potatoes**, from Earnest Pantry Co.
+*On the can:* EARNEST · Trying Since 1931 · WHOLE PEELED POTATOES in Water · No Peeling Required! · Net Wt 400 g
+*Dex text:* "Small whole potatoes, already peeled. Drain, heat and serve, exactly as you would a potato."
+
+7. **Cream of Peanut Soup**, from Earnest Pantry Co.
+*On the can:* EARNEST · Trying Since 1931 · CONDENSED CREAM OF PEANUT SOUP · Net Wt 305 g
+*Dex text:* "A regional favourite, somewhere. Add one can of water, heat and stir."
+
+8. **PB&J Flavour Bread**, from Earnest Pantry Co.
+*On the can:* EARNEST · Trying Since 1931 · PB&J FLAVOUR BREAD · Baked in the Can · Contains No Peanut Butter or Jelly · Net Wt 450 g
+*Dex text:* "Moist bread with the flavour of peanut butter and jelly. Open both ends, push out and slice."
 
 ### Uncommon (6)
-Four household or regional classics, then two deluxe knock-offs.
+Four household or regional classics (parodies of real brands), then two deluxe knock-offs.
 
-9. **Campfield's Condensed Cream of Mushroom.** Red-and-white can. "Half the casseroles in the country are held together by this can."
-10. **Itik Brand Curry Chicken.** Blue can with a duck logo (*itik* is Malay for duck). "The duck on the label has never explained himself."
-11. **Libbin's Vienna Sausages.** "Seven small sausages standing to attention. Nobody knows how they got in."
-12. **Count Oskar Sardines in Salt Brine.** "Packed by hand, one layer, all tails facing the same way out of respect."
-13. **SpaghettiOhs! with Meatballs**, from Golden Pleasure Prestige. A deluxe knock-off. "Better than the real thing. That sentence should worry everyone."
-14. **Ooni Royale, with Golden-Colour Flakes**, from Golden Pleasure Prestige. Imitation sea urchin. "Not gold. Golden. Our lawyers were very clear."
+9. **Campfield's Condensed Cream of Mushroom.**
+*On the can:* Campfield's · CONDENSED · CREAM OF MUSHROOM SOUP · Net Wt 10.5 oz (298 g)
+*Dex text:* "Rich and creamy, with tender mushrooms. Delicious as a soup, or in your favourite casserole."
+
+10. **Itik Brand Curry Chicken.** Blue can with a duck logo (*itik* is Malay for duck).
+*On the can:* ITIK BRAND · CURRY CHICKEN with Potatoes · Halal · Net Wt 160 g
+*Dex text:* "Tender chicken and potatoes in a rich, spicy curry. Heat and serve with rice or bread."
+
+11. **Libbin's Vienna Sausages.**
+*On the can:* Libbin's · VIENNA SAUSAGE in Chicken Broth · Net Wt 4.6 oz (130 g)
+*Dex text:* "Seven tender sausages in chicken broth. Ready to eat, hot or cold."
+
+12. **Count Oskar Sardines in Salt Brine.**
+*On the can:* COUNT OSKAR · BRISLING SARDINES in Salt Brine · Single Layer · Hand Packed · Net Wt 106 g
+*Dex text:* "Delicate brisling sardines, packed by hand in a single layer. Lightly salted."
+
+13. **SpaghettiOhs! with Meatballs**, from Golden Pleasure Prestige.
+*On the can:* GOLDEN PLEASURE PRESTIGE · SPAGHETTIOHS! with Meatballs · Pasta in Tomato & Cheese Sauce · Net Wt 425 g
+*Dex text:* "Spaghetti rings and beef meatballs in a rich tomato and cheese sauce. Now with rounder Ohs!"
+
+14. **Ooni Royale, with Golden-Colour Flakes**, from Golden Pleasure Prestige.
+*On the can:* GOLDEN PLEASURE PRESTIGE · OONI ROYALE · Imitation Sea Urchin · with Golden-Colour Flakes · Flakes Contain No Gold · Net Wt 80 g
+*Dex text:* "Silky imitation sea urchin, finished with golden-colour flakes. Serve chilled."
 
 ### Rare (4)
-15. **Kanikan Whole Snow Crab, Imperial Grade**, from Rausu Coast Cannery. Winter catch only, sold in a lacquered box. One entire snow crab, legs folded neatly, in a wide flat can. Inspired by Hokkaido's whole canned crab. "He was folded with respect."
-16. **Christmas Eve Reserve Glazed Ham.** December only. A pear-shaped 1950s ham tin with a wind-key, studded with cloves and pineapple rings. "Opens with a key, like anything worth keeping."
-17. **Prismax Gattai Ramen: Team Tonkotsu**, Menkan Noodle Works × *Kōsen Sentai Prismax* (Prism Squadron Prismax), a fictional 1984 masked-hero squad show with its own suits and combining robot. A 1985 collab run of 50,000 cans. Tonkotsu broth with konjac noodles, eaten with the fork taped to the lid. Inspired by Japan's canned vending-machine ramen. Each topping is one member of the squad, and the label shows them striking a pose together:
-    - **Prismax Yellow:** the noodles
-    - **Prismax Brown:** the chashu pork
-    - **Prismax Red:** the pickled red ginger
-    - **Prismax Green:** the spring onion
-    - **Prismax Pink:** the narutomaki fish cake
-    - **Prismax Black:** the sheet of nori, the sixth member, who joined late and stands slightly apart
-    "Six heroes combine to form one bowl. Nobody wanted to be the spring onion."
-18. **Atomic Burger, Canned for the Home**, from Rocket Drive-In (1962, pulled after nine weeks). A whole cheeseburger: heat the can in boiling water, then slide it out. Inspired by Germany's real canned cheeseburger. "Assembled at the drive-in. Rearranged by gravity."
+
+15. **Kanikan Whole Snow Crab, Imperial Grade**, from Rausu Coast Cannery. Winter catch only.
+*On the can:* RAUSU COAST CANNERY · KANIKAN · WHOLE SNOW CRAB · Imperial Grade · Winter Catch · Product of Hokkaido · Net Wt 1.2 kg
+*Dex text:* "One whole snow crab, caught in winter and folded by hand. Chill before opening."
+*Art note:* a wide flat can in a lacquered gift box.
+
+16. **Christmas Eve Reserve Glazed Ham.** December only.
+*On the can:* CHRISTMAS EVE RESERVE · GLAZED HAM with Pineapple & Cloves · Fully Cooked · Open with Key · Net Wt 1.5 kg
+*Dex text:* "Fully cooked ham with a brown-sugar glaze, pineapple rings and cloves. Available in December only."
+*Art note:* a pear-shaped 1950s ham tin with a wind-key on the side.
+
+17. **Prismax Gattai Ramen**, Menkan Noodle Works × *Kōsen Sentai Prismax*, a 1985 limited collab with a fictional 1984 masked-hero squad show.
+*On the can:* MENKAN × KŌSEN SENTAI PRISMAX · GATTAI RAMEN · Tonkotsu · Ready to Eat · Limited Edition · Net Wt 280 g
+*Dex text:* "Rich tonkotsu ramen with chashu pork, red ginger, spring onion, fish cake and nori. Heat and serve."
+*Art note:* the six squad members pose on the label in original suits, their colours matching the toppings: yellow noodles, brown chashu, red pickled ginger, green spring onion, pink narutomaki, black nori (the sixth member stands slightly apart).
+
+18. **Atomic Burger**, from Rocket Drive-In (1962, pulled after nine weeks).
+*On the can:* ROCKET DRIVE-IN · ATOMIC BURGER · Cheeseburger in a Can · Heat in Boiling Water · Net Wt 300 g
+*Dex text:* "Our famous drive-in cheeseburger, now at home. Heat the can for 10 minutes, open and slide out."
 
 ### Legendary (2)
 
 19. **Campfield's Centennial Turtle Consommé.**
+*On the can:* Campfield's · CENTENNIAL 1871–1971 · CLEAR TURTLE CONSOMMÉ · No. 0412 of 1,871
 *Look:* A gold-lithographed version of the everyday red-and-white Campfield's can, numbered by hand.
 *Story:* For its 100th birthday in 1971, Campfield's made one batch of the soup its founder served at his wedding: 1,871 cans, given only to staff. The gold ink cost more than the soup. Most were opened at the party. This one sat in the founder's granddaughter's pantry, behind the flour.
 *Line:* "Every Campfield's can is red and white. Except this one."
 
 20. **Valcourt Camembert en Boîte, Première Classe.**
+*On the can:* FROMAGERIE VALCOURT · CAMEMBERT EN BOÎTE · Première Classe · Normandie · 250 g
 *Look:* A shallow round tin with an engraved paper band and a steamship crest.
 *Story:* Fromagerie Valcourt of Normandy canned aged Camembert for the first-class galleys of ocean liners. When the liners stopped sailing in the 1960s, so did Valcourt. This tin was found in a crate of china from a scrapped ship's galley. The cheese has kept ageing inside.
 *Line:* "It still tastes like Normandy. It smells like a submarine."
 
 ### Secret Rare (1)
 
-21. **Selene I Flight Ration: Peaches in Syrup.**
-*Look:* A plain supermarket peach can with a flight-approval sticker, a crew signature in grease pencil and a strip of tape reading *"DO NOT EAT. BEEN TO THE MOON."*
-*Story:* On the first crewed Moon landing (the fictional *Selene I*, 1969), each crew member was allowed one personal food item. The pilot brought a can of peaches from the cannery in his hometown, where his mother worked the line. It went to the Moon and came back unopened, then sat on his kitchen windowsill for fifty years. His granddaughter sold it to Vendodd on one condition: that someone ordinary would get to hold it.
-*Line:* "It has been further from home than anything you own. Please don't eat it."
+21. **Selene I Emergency Ration: Beef Rendang.**
+*On the can:* SELENE I · EMERGENCY FLIGHT RATION · BEEF RENDANG · Ready to Eat · Lot S1-03 · Net Wt 300 g
+*Dex text:* "Because Selene I was the first crewed Moon landing (fictional, 1969), its crew carried emergency rations in case anything went wrong. Nothing did. This can went to the Moon and back, unopened."
+*Art note:* a plain olive-drab steel ration can with stencilled text and a flight-qualified inspection stamp.
 
 ---
 
