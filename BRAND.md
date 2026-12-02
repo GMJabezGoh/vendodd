@@ -178,10 +178,11 @@ Four household or regional classics (parodies of real brands), then two deluxe k
 
 ### Secret Rare (1)
 
-21. **Selene I Emergency Ration: Beef Rendang.**
-*On the can:* SELENE I · EMERGENCY FLIGHT RATION · BEEF RENDANG · Ready to Eat · Lot S1-03 · Net Wt 300 g
+21. **Selene I Emergency Ration: Apple Pie.**
+*On the can:* SELENE I · EMERGENCY FLIGHT RATION · APPLE PIE · Baked in the Can · Ready to Eat · Lot S1-03 · Net Wt 300 g
+*Sticker:* a red-bordered archive sticker added much later: "HISTORIC ARTIFACT · DO NOT EAT · Contents Unsafe."
 *Dex text:* "Because Selene I was the first crewed Moon landing (fictional, 1969), its crew carried emergency rations in case anything went wrong. Nothing did. This can went to the Moon and back, unopened."
-*Art note:* a plain olive-drab steel ration can with stencilled text and a flight-qualified inspection stamp.
+*Art note:* a plain olive-drab steel ration can with stencilled text, a flight-qualified inspection stamp, and the red archive sticker stuck on slightly crooked.
 
 ---
 
