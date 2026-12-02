@@ -285,4 +285,4 @@ The Can-Odd scroll prompt peeks from the bottom edge. On phones the order is wor
 
 ## 9. Open items
 - **Stage 2b, section designs:** two directions each for the Can Dex, Our Story, Find a Machine, the footer and the pull reveal card, with mockup prompts, are in `stage2b-section-designs.md` in the project files. Awaiting Jabez's picks; the chosen designs will be written in here as section 10.
-- **Roster v4 knock-on (2026-12-02):** the Stage 2b reveal-card and Dex examples, and every can PNG prompt, still describe the old drink roster and need redoing against section 5.
+- **Roster v4 knock-on (2026-12-02):** the Stage 2b Dex, reveal-card, Story and map examples now use the section 5 roster, and include the Reveal all / Reset all buttons and "×3" duplicates. The can PNG prompts still describe the old roster and get redone in Stage 4.
