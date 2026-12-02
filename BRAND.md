@@ -17,7 +17,9 @@
 **Founder:** **Mr. Vancheen Odswell.** Vancheen is his first name and Odswell his surname.
 - **Signature quirk:** In every photograph, portrait and promotional brochure, Mr. Odswell wears the exact same painted-on 1950s salesman grin and is **raising a can to the camera in a toast**. It's always the same pose and the same unlabelled can, whether he's beside a gleaming new machine or a rusting dockside crate. Nobody has seen what's in his can. Vendodd doesn't sell drinks, so it's almost certainly food. He toasts with it anyway.
 
-**Founding story:** In 1958, Vancheen Odswell bought a sealed warehouse at auction in a port town nobody can agree on the name of. He didn't look inside first. It was full of crates, and the crates were full of cans: knock-offs, name brands, flavours discontinued decades earlier, and a few things no factory admits to making. He couldn't sort them, so he didn't. He put them in a vending machine and sold them blind, and the queue went round the block. Vendodd has been buying crates ever since. Where they come from now is a trade secret.
+**Founding story:** In 1958, Vancheen Odswell bought a sealed warehouse at auction in a port town nobody can agree on the name of. He didn't look inside before he bought it, but he did afterwards. It was full of crates, and the crates were full of cans: knock-offs, name brands, flavours discontinued decades earlier, and a few things no factory admits to making. His staff opened every crate and inspected every can, and he gave each one its final grade in the five rarities. Then he put them in a vending machine and sold them blind, and the queue went round the block. Vendodd has been buying crates ever since. The Inspection Department opens and checks them, and Mr. Odswell, as the boss, still has the final say on every grade. Where they come from now is a trade secret.
+
+**Vendodd's own years are redacted on the site** (decided 2026-12-02): the founding year, the Our Story timeline, Mr. Odswell's photo dates and the footer's "EST." and copyright. 1958 stays the in-world founding year for reference, but visitors only ever see a black bar (████), so the world can sit anywhere in the 1900s. Years inside can stories can stay. Never show a year after 1999.
 
 **Brand voice:** Deadpan, polite-villain corporate copy dressed up as cheerful mid-century advertising. Everything is wonderful, nothing is explained, and the small print is slightly alarming. It writes "the Machine" with a capital M.
 
@@ -71,7 +73,7 @@ Use thick Navy Ink outlines, halftone dot shading, slightly faded print colours,
 
 Parody brands point at the real brand without using its name, logo or label design.
 
-**No pity rule** (decided 2026-12-02). The odds are the odds. Visitors who don't want to grind can use the Dex's "Reveal all" button instead.
+**No pity rule** (decided 2026-12-02). The odds are the odds. Visitors who don't want to keep pulling can use the Dex's "Reveal all" button instead.
 
 ---
 
@@ -212,14 +214,16 @@ A single-page static scrolling site (HTML/CSS/JS on GitHub Pages), with smooth-s
 - Rarity effects (shine, foil, stamp, gold rays, confetti, glitch) are drawn in code on top.
 - **Mr. Odswell** stands beside the hero Machine as his own static PNG, toasting the camera, slightly overlapping the Machine's edge so they read as one picture. He stays put during the pull; on a Legendary or Secret Rare his can tilts in a little "clink" (code only, no extra art).
 
-**Section 2: The Can Dex.** The 21-can manifest, which **fills in as you pull**. Progress is saved in the visitor's browser and shown as "14 / 21 collected". Missing cans show as silhouettes, and the Secret Rare is a glitching "?" until it's pulled. Clicking a collected can replays its rarity effect: crooked labels, blue shine, slamming magenta stamps, gold confetti with a provenance story, or the lunar-static glitch.
+**Pulls are simulations** (decided 2026-12-02). The site's Machine is a demonstration model, so visitors can try pulls with the real odds before going to a real Machine. The simulated pulls still fill in the Dex as a gamified collector's list, so people can see what the collection is. Each reveal ticket carries a small "SIMULATED PULL" stamp and links to Find a Machine.
+
+**Section 2: The Can Dex.** The 21-can manifest, which **fills in as you make simulated pulls**. Progress is saved in the visitor's browser and shown as "14 / 21 collected". Missing cans show as silhouettes, and the Secret Rare is a glitching "?" until it's pulled. Clicking a collected can replays its rarity effect: crooked labels, blue shine, slamming magenta stamps, gold confetti with a provenance story, or the lunar-static glitch.
 
 **Dex buttons and duplicates** (decided 2026-12-02):
 - **Duplicates** show as a small count on the can's tag, e.g. "×3". No extra text.
 - **Reveal all:** one button fills the whole Dex for visitors who don't want to keep pulling. It asks once before doing it.
 - **Reset all:** one button wipes the Dex back to 0 / 21, so a visitor can hand the device to someone else to start fresh. It asks once before doing it. There are no accounts; everything lives in that one browser.
 
-**Section 3: Our Story.** A mid-century corporate brochure / archival layout telling the 1958 port-town warehouse auction story and introducing Mr. Vancheen Odswell.
+**Section 3: Our Story.** A mid-century corporate brochure / archival layout telling the port-town warehouse auction story (years redacted) and introducing Mr. Vancheen Odswell.
 
 **Section 4: Find a Machine & footer.** A stylised retro transit/port map with Can-Odd pins showing fictional machine locations, ending with a compact company footer.
 
@@ -284,5 +288,82 @@ The Can-Odd scroll prompt peeks from the bottom edge. On phones the order is wor
 - 21 can PNGs
 
 ## 9. Open items
-- **Stage 2b, section designs:** two directions each for the Can Dex, Our Story, Find a Machine, the footer and the pull reveal card, with mockup prompts, are in `stage2b-section-designs.md` in the project files. Awaiting Jabez's picks; the chosen designs will be written in here as section 10.
-- **Roster v4 knock-on (2026-12-02):** the Stage 2b reveal-card and Dex examples, and every can PNG prompt, still describe the old drink roster and need redoing against section 5.
+- **Stage 4, art and references** (Jabez, 2026-12-02): before the build, Jabez makes **all the art the site needs** plus **reference images** showing exactly how he wants the site sections, Can-Odd, the cans and the Machine to look. Claude first gives one complete list: every asset (with prompts, sizes and transparent/opaque), plus which reference images to make. The reference images are the visual target; BRAND.md stays the source for text and behaviour.
+- **Roster v4 knock-on (2026-12-02):** the Stage 2b examples now use the section 5 roster, simulated pulls that fill the Dex, Reveal all / Reset all and "×3". The can PNG prompts still describe the old roster and get redone in Stage 4.
+
+## 10. Section designs (Stage 2b, picked 2026-12-02)
+
+Full layouts, copy and mockup prompts are in `stage2b-section-designs.md` in the project files. These are the picks. Each section is a different piece of 1950s printed matter, with a left-aligned header (Courier Prime kicker, Rammetto One title, Yellowtail script line) and a line of asterisked small print at the end.
+
+**Across the page**
+- **Sticky mini bar** after the hero, holding the small wordmark, the jump links, the can count ("14/21") and a red "TRY A PULL" pill.
+- **"DEMONSTRATION MODEL"** chrome plate on the hero Machine's coin door (code overlay). The hero small print reads: "*Simulated pulls. Real odds."
+- **Dividers** alternate between a riveted chrome band and a torn paper edge.
+- **Reduced motion:** effects become fades.
+
+**Can Dex: A, "The Display Rack"**
+- **Left column**, which stays put:
+  - an odometer counter, "14 / 21 COLLECTED"
+  - five tier badges with odds, which double as filters
+  - the Reveal all and Reset all buttons
+- **The rack** (right): a chrome-railed rack on an Avocado Teal backboard, with shelves stepping down by tier:
+  - 8 Commons
+  - 6 Uncommons
+  - 4 Rares
+  - 2 Legendaries on a red velvet plinth under a spotlight
+  - the Secret Rare in a locked chrome case
+- **Tags:** each can has a hanging price tag ("No. 07 · Cream of Peanut Soup"), and its string is the tier colour. Repeats show "×3".
+- **Missing cans** are navy silhouettes tagged "???". The Secret Rare is a glitching "?" tagged "[WITHHELD]".
+- **Clicking a collected can** opens a typed museum **specimen card** with the can, its effect replay and its Dex text, plus a provenance slip for the Legendaries and the Secret Rare.
+- **Copy:** script "how many have you got?", empty "Your Dex is empty. Statistically, that's the most common result of all.", and complete "21 / 21. You collected them all. Mr. Odswell has been informed. He is raising a can."
+
+**Our Story: E, "The Crate"** (picked 2026-12-02)
+- **The crate:** a big front-on wooden shipping crate, stencilled "THIS WAY UP (PROBABLY)", "FRAGILE" and "CONTENTS: CANS (VARIOUS)".
+- **The story** is stuck onto it:
+  - a paper **shipping label** carrying the founding paragraphs
+  - a red **customs stamp**, with the date redacted
+  - a **manifest clipboard** on a nail, holding "Questions We Have Been Asked"
+  - an **inspection tag**, ticked by staff and signed "FINAL GRADE: V.O."
+- **The header** sits on the right: kicker, "OUR STORY", script line and the brush-script pull-quote.
+- **Hovering the lid** lifts it a crack, and Mr. Odswell's toasting photo peeks out of the straw.
+- **Keep the crate's tags visually different** from the map's luggage tags.
+
+**Our Story copy rules:**
+- Vendodd's own years are shown as ████.
+- The staff (the Inspection Department) open the crates, and Mr. Odswell has the final say on grades.
+- There are three timeline beats: buys the warehouse, staff grade the cans, the first Machine opens.
+- **Pull-quote** (a Henry Ford parody): "Any customer can have any can they want, so long as they don't choose it." Mr. Vancheen Odswell, Founder.
+
+**Find a Machine: A, "The Port Route Map"**
+- **The map:** a 1950s transit diagram built in SVG, with straight 45° lines, a cream sea and an Avocado Teal coast. It has three routes (the Crate Line, Harbour Loop and Night Bus 17) and Can-Odd pins.
+- **Cartouche:** "THE PORT", with its disputed names crossed out.
+- **Timetable board** on the left, in Courier, listing 8 Machines plus Machine 00, which is withheld out at sea. Status chips:
+  - Stocked
+  - Restocked today
+  - Making a noise
+- **Pin tooltip:** a luggage tag showing the address, "Open 24 hours" and the restock schedule.
+- **"Find my nearest Machine":** a fake radar sweep that answers "The nearest Machine is behind you." It never asks for the visitor's location.
+
+**Footer: A, "The Kick Plate"**
+- **The band:** the Machine's Cherry Red base, with chrome stripes and rivets.
+- **Left:** the cream wordmark, "EST. ████ · SERVED BLIND" and the stamp.
+- **Middle:** a chrome service plate with the jump links, the head office ("Warehouse Row, The Port (name disputed)") and the complaints form.
+- **Right:** a sound rocker switch, and a saluting Can-Odd labelled "Back to the Machine ↑".
+- **Bottom strip:** "© ████ Vendodd Corporation. Vendodd is a fictional company…"
+- **Complaints form:** it works but sends nothing and stores nothing. When you send, the slip feeds into a slot and a receipt pops out with a crooked FILED stamp: "Thank you. Complaint No. 48,213 has been received and filed. Estimated reply: ████." An empty send gets: "Thank you. This is our favourite kind of complaint."
+
+**Pull reveal: A, "The Dispensing Ticket"**
+- **The ticket:** the Machine prints a tall perforated cream ticket.
+  - The header band is the tier colour, with the tier name and the reaction line.
+  - The can lands on the ticket with its effect.
+  - Can-Odd's reaction pose pokes in from the edge.
+- **Printed details:** "SIMULATION No. 004", the can number and name, maker, type, "1 in 31 chance" and the Dex text.
+- **Stamps:** "NEW TO YOUR DEX!" or "×3", plus a small "SIMULATED PULL".
+- **Buttons:** a red PULL AGAIN pill, "See it in the Dex →" and "Find a real Machine →".
+- **Closing it:** tear it off by dragging it down, pressing Esc or clicking outside.
+- **Per tier:**
+  - **Common:** "Fine. Perfectly fine.", and the ticket prints crooked.
+  - **Uncommon:** "Ooh. A proper brand.", with a blue shine.
+  - **Rare:** "They stopped making these. We didn't stop selling them.", with foil and a stamp slam.
+  - **Legendary:** "This shouldn't exist. And yet.", with rays, shake, confetti, a provenance slip and Odswell's clink.
+  - **Secret Rare:** "This did not happen." The lunar-static glitch plays, the ticket prints upside down, a provenance slip appears and Odswell clinks.
