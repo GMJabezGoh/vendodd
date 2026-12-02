@@ -77,7 +77,7 @@ The optional pity rule (guaranteed Rare or better every 10 pulls) gets decided a
 
 ## 5. The manifest (21 cans)
 
-Each can has two kinds of text. **On the can** is only what a real label carries: brand, product name, descriptor, claims, net weight, and sometimes an ingredients line or instructions. **Dex text** is the short back-of-can description shown on the Dex and the reveal ticket, written like real canned-food copy with the joke kept inside it. Only the Legendaries get a longer story. Art notes are for the image prompts and never appear as site text.
+Each can has two kinds of text. **On the can** is only what a real label carries: brand, product name, descriptor, claims, net weight, and sometimes an ingredients line or instructions. **Dex text** is the short back-of-can description shown on the Dex and the reveal ticket, written like real canned-food copy with the joke kept inside it. Only the Legendaries and the Secret Rare get a longer story. All cans are roughly the same size, a standard 300–425 g tin, though the shape can vary a little. Art notes are for the image prompts and never appear as site text.
 
 ### Common (8)
 Four misspelled knock-offs, each with a different joke, and four shelf-warmers from one sincere brand, Earnest Pantry Co.
@@ -96,7 +96,7 @@ Four misspelled knock-offs, each with a different joke, and four shelf-warmers f
 
 4. **Refried Beens**, from Hymes 58 Varieties.
 *On the can:* HYMES · 58 VARIETIES · REFRIED BEENS · Traditional Style · Ingredients: Cooked Beans, Vegetable Oil, Salt · Net Wt 450 g
-*Dex text:* "Slow-fried, then fried again, until perfectly smooth. Most of our beens were beans."
+*Dex text:* "Slow-fried, then fried again, until perfectly smooth. Most of our beens have been beans."
 
 5. **Banana Pieces in Light Syrup**, from Earnest Pantry Co.
 *On the can:* EARNEST · Trying Since 1931 · BANANA PIECES in Light Syrup · Net Wt 425 g
@@ -126,32 +126,32 @@ Four household or regional classics (parodies of real brands), then two deluxe k
 *Dex text:* "Tender chicken and potatoes in a rich, spicy curry. Heat and serve with rice or bread."
 
 11. **Libbin's Vienna Sausages.**
-*On the can:* Libbin's · VIENNA SAUSAGE in Chicken Broth · Net Wt 4.6 oz (130 g)
-*Dex text:* "Seven tender sausages in chicken broth. Ready to eat, hot or cold."
+*On the can:* Libbin's · VIENNA SAUSAGE in Garlic Broth · Net Wt 4.6 oz (130 g)
+*Dex text:* "Seven tender sausages in a savoury garlic broth. Ready to eat, hot or cold."
 
 12. **Count Oskar Sardines in Salt Brine.**
 *On the can:* COUNT OSKAR · BRISLING SARDINES in Salt Brine · Single Layer · Hand Packed · Net Wt 106 g
 *Dex text:* "Delicate brisling sardines, packed by hand in a single layer. Lightly salted."
 
-13. **SpaghettiOhs! with Meatballs**, from Golden Pleasure Prestige.
-*On the can:* GOLDEN PLEASURE PRESTIGE · SPAGHETTIOHS! with Meatballs · Pasta in Tomato & Cheese Sauce · Net Wt 425 g
-*Dex text:* "Spaghetti rings and beef meatballs in a rich tomato and cheese sauce. Now with rounder Ohs!"
+13. **SpaghettiOhs! in Black Truffle Sauce**, from Golden Pleasure Prestige.
+*On the can:* GOLDEN PLEASURE PRESTIGE · SPAGHETTIOHS! · Pasta Rings in Black Truffle Sauce · Net Wt 425 g
+*Dex text:* "Spaghetti rings in a silky black truffle sauce, made with our own synthetic truffle. You will not be able to tell."
 
-14. **Ooni Royale, with Golden-Colour Flakes**, from Golden Pleasure Prestige.
-*On the can:* GOLDEN PLEASURE PRESTIGE · OONI ROYALE · Imitation Sea Urchin · with Golden-Colour Flakes · Flakes Contain No Gold · Net Wt 80 g
-*Dex text:* "Silky imitation sea urchin, finished with golden-colour flakes. Serve chilled."
+14. **Ooni Royale, with Golden Flakes**, from Golden Pleasure Prestige.
+*On the can:* GOLDEN PLEASURE PRESTIGE · OONI ROYALE · Imitation Sea Urchin · with Golden Flakes · Net Wt 80 g
+*Dex text:* "Silky imitation sea urchin, finished with golden flakes. Serve chilled."
 
 ### Rare (4)
 
-15. **Kanikan Whole Snow Crab, Imperial Grade**, from Rausu Coast Cannery. Winter catch only.
-*On the can:* RAUSU COAST CANNERY · KANIKAN · WHOLE SNOW CRAB · Imperial Grade · Winter Catch · Product of Hokkaido · Net Wt 1.2 kg
-*Dex text:* "One whole snow crab, caught in winter and folded by hand. Chill before opening."
-*Art note:* a wide flat can in a lacquered gift box.
+15. **Kanikan Snow Crab Leg Meat, Imperial Grade**, from Rausu Coast Cannery. Winter catch only.
+*On the can:* RAUSU COAST CANNERY · KANIKAN · SNOW CRAB LEG MEAT · Imperial Grade · Winter Catch · Product of Hokkaido · Net Wt 300 g
+*Dex text:* "Whole snow crab leg segments, hand-packed in a single layer. Winter catch only. Chill before opening."
+*Art note:* a standard can with a red-and-white crab label, sitting in a black lacquered gift box.
 
-16. **Christmas Eve Reserve Glazed Ham.** December only.
-*On the can:* CHRISTMAS EVE RESERVE · GLAZED HAM with Pineapple & Cloves · Fully Cooked · Open with Key · Net Wt 1.5 kg
-*Dex text:* "Fully cooked ham with a brown-sugar glaze, pineapple rings and cloves. Available in December only."
-*Art note:* a pear-shaped 1950s ham tin with a wind-key on the side.
+16. **Christmas Eve Reserve: Roast Goose with Chestnuts & Cranberry.** Made once a year, for December only.
+*On the can:* CHRISTMAS EVE RESERVE · ROAST GOOSE with Chestnuts & Cranberry · Limited Christmas Edition · Net Wt 400 g
+*Dex text:* "Slow-roasted goose with chestnuts and cranberry, made once a year for Christmas Eve. Heat gently and serve."
+*Art note:* a standard can with a holly-and-snow label and a gold foil "Christmas Edition" seal.
 
 17. **Prismax Gattai Ramen**, Menkan Noodle Works × *Kōsen Sentai Prismax*, a 1985 limited collab with a fictional 1984 masked-hero squad show.
 *On the can:* MENKAN × KŌSEN SENTAI PRISMAX · GATTAI RAMEN · Tonkotsu · Ready to Eat · Limited Edition · Net Wt 280 g
@@ -181,7 +181,8 @@ Four household or regional classics (parodies of real brands), then two deluxe k
 21. **Selene I Emergency Ration: Apple Pie.**
 *On the can:* SELENE I · EMERGENCY FLIGHT RATION · APPLE PIE · Baked in the Can · Ready to Eat · Lot S1-03 · Net Wt 300 g
 *Sticker:* a red-bordered archive sticker added much later: "HISTORIC ARTIFACT · DO NOT EAT · Contents Unsafe."
-*Dex text:* "Because Selene I was the first crewed Moon landing (fictional, 1969), its crew carried emergency rations in case anything went wrong. Nothing did. This can went to the Moon and back, unopened."
+*Story:* Selene I (fictional, 1969) was the first crewed Moon landing, and nobody knew what might go wrong, so the crew carried a week of emergency rations. Nothing went wrong. The rations came home unopened and were handed out to the ground crew as keepsakes. This one belonged to the mission's food technologist, who had packed it herself. She kept it in her kitchen cupboard for fifty years, label facing out. After she died, her son sold it to Vendodd on one condition: that someone ordinary would get to hold it.
+*Line:* "It has been further from home than anything you own. Please don't eat it."
 *Art note:* a plain olive-drab steel ration can with stencilled text, a flight-qualified inspection stamp, and the red archive sticker stuck on slightly crooked.
 
 ---
