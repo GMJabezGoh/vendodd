@@ -102,7 +102,14 @@ Four household or regional classics, then two deluxe knock-offs.
 ### Rare (4)
 15. **Kanikan Whole Snow Crab, Imperial Grade**, from Rausu Coast Cannery. Winter catch only, sold in a lacquered box. One entire snow crab, legs folded neatly, in a wide flat can. Inspired by Hokkaido's whole canned crab. "He was folded with respect."
 16. **Christmas Eve Reserve Glazed Ham.** December only. A pear-shaped 1950s ham tin with a wind-key, studded with cloves and pineapple rings. "Opens with a key, like anything worth keeping."
-17. **Gattai Ramen: Pilot's Tonkotsu**, Menkan Noodle Works × *Nebula Noodle Squadron Gattaiger* (a fictional 1984 giant-robot anime). A 1985 collab run of 50,000 cans, with the five noodle pilots on the label and an original robot design. Tonkotsu broth with konjac noodles, eaten with the fork taped to the lid. Inspired by Japan's canned vending-machine ramen. "Five noodle pilots combine to form one larger noodle."
+17. **Prismax Gattai Ramen: Team Tonkotsu**, Menkan Noodle Works × *Kōsen Sentai Prismax* (Prism Squadron Prismax), a fictional 1984 masked-hero squad show with its own suits and combining robot. A 1985 collab run of 50,000 cans. Tonkotsu broth with konjac noodles, eaten with the fork taped to the lid. Inspired by Japan's canned vending-machine ramen. Each topping is one member of the squad, and the label shows them striking a pose together:
+    - **Prismax Yellow:** the noodles
+    - **Prismax Brown:** the chashu pork
+    - **Prismax Red:** the pickled red ginger
+    - **Prismax Green:** the spring onion
+    - **Prismax Pink:** the narutomaki fish cake
+    - **Prismax Black:** the sheet of nori, the sixth member, who joined late and stands slightly apart
+    "Six heroes combine to form one bowl. Nobody wanted to be the spring onion."
 18. **Atomic Burger, Canned for the Home**, from Rocket Drive-In (1962, pulled after nine weeks). A whole cheeseburger: heat the can in boiling water, then slide it out. Inspired by Germany's real canned cheeseburger. "Assembled at the drive-in. Rearranged by gravity."
 
 ### Legendary (2)
@@ -131,7 +138,7 @@ Four household or regional classics, then two deluxe knock-offs.
 - **Knock-off makers:** Happy Lucky Food Co. · Golden Pleasure Industrial (and its premium line, Golden Pleasure Prestige) · Clearfresh Trading · Hymes 58 Varieties
 - **Shelf-warmers:** Earnest Pantry Co., "Trying Since 1931"
 - **Household and regional brands (parodies):** Campfield's · Itik Brand · Libbin's · Count Oskar
-- **Specialists:** Rausu Coast Cannery · Menkan Noodle Works · Rocket Drive-In · Fromagerie Valcourt
+- **Specialists:** Rausu Coast Cannery · Menkan Noodle Works (with *Kōsen Sentai Prismax*) · Rocket Drive-In · Fromagerie Valcourt
 - **Special:** the *Selene I* flight crew
 
 ## 7. Website architecture (single-page scrolling site)
