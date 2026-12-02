@@ -10,12 +10,12 @@
 **Brand name:** VENDODD. Written in caps in the logo and as "Vendodd" in running text.
 **Tagline:** *CAN you collect them all?*
 
-**Business model:** Vendodd **operates** the vending machines. It does **not** make any of the canned goods. Every can is bought in from somewhere else: knock-off factories, overseas regional brands, discontinued stock, or mysterious third-party suppliers. Ask where they come from and the official answer is "Crates, mostly."
+**Business model:** Vendodd **operates** the vending machines. It does **not** make any of the canned goods. Every can is bought in from somewhere else: knock-off factories, supermarket brands, overseas regional brands, discontinued stock, or mysterious third-party suppliers. Vendodd sells **pantry food only**, the kind of tin you'd find on a supermarket shelf or at the back of a cupboard. It sells no drinks. Ask where they come from and the official answer is "Crates, mostly."
 
 **Terminology:** Customers are called customers, collectors, or simply "you". Never "participants".
 
 **Founder:** **Mr. Vancheen Odswell.** Vancheen is his first name and Odswell his surname.
-- **Signature quirk:** In every photograph, portrait and promotional brochure, Mr. Odswell wears the exact same painted-on 1950s salesman grin and is **raising a can to the camera in a toast**. It's always the same pose and the same unlabelled can, whether he's beside a gleaming new machine or a rusting dockside crate. Nobody has seen what's in his can.
+- **Signature quirk:** In every photograph, portrait and promotional brochure, Mr. Odswell wears the exact same painted-on 1950s salesman grin and is **raising a can to the camera in a toast**. It's always the same pose and the same unlabelled can, whether he's beside a gleaming new machine or a rusting dockside crate. Nobody has seen what's in his can. Vendodd doesn't sell drinks, so it's almost certainly food. He toasts with it anyway.
 
 **Founding story:** In 1958, Vancheen Odswell bought a sealed warehouse at auction in a port town nobody can agree on the name of. He didn't look inside first. It was full of crates, and the crates were full of cans: knock-offs, name brands, flavours discontinued decades earlier, and a few things no factory admits to making. He couldn't sort them, so he didn't. He put them in a vending machine and sold them blind, and the queue went round the block. Vendodd has been buying crates ever since. Where they come from now is a trade secret.
 
@@ -61,11 +61,15 @@ Use thick Navy Ink outlines, halftone dot shading, slightly faded print colours,
 
 | Tier | Count | Drop rate | Per can | What it is | Effect (done in code, over the image) |
 |---|---|---|---|---|---|
-| Common | 8 | 55% | 6.88% | Everyday canned food and drink from knock-off brands, names often misspelled | Pewter grey, no effect, label slightly crooked |
-| Uncommon | 6 | 28% | 4.67% | Proper (parody) brands, including things that are normal somewhere | Sputnik-blue rim light and a clean shine sweep |
-| Rare | 4 | 13% | 3.25% | Discontinued, limited-edition, seasonal or collab cans | Magenta holo foil, plus a "LIMITED" / "DISCONTINUED" ink stamp slamming on |
-| Legendary | 2 | 3.5% | 1.75% | Cans with a story, that shouldn't still exist | Foil-yellow light rays, shimmer, screen shake and confetti; a provenance card types out the story |
-| Secret Rare | 1 | 0.5% | 0.5% | Things nobody should have put in a can | Page glitches, colours invert, Machine lights flicker; hidden on the Dex until pulled |
+| Common | 8 | 55% | 6.88% | Misspelled knock-off staples and worst-selling supermarket shelf-warmers | Pewter grey, no effect, label slightly crooked |
+| Uncommon | 6 | 28% | 4.67% | Best-selling household and regional classics (parodies of real brands), and surprisingly good "deluxe" knock-offs | Sputnik-blue rim light and a clean shine sweep |
+| Rare | 4 | 13% | 3.25% | Discontinued oddities, seasonal catches, limited collabs and luxury tinned delicacies | Magenta holo foil, plus a "LIMITED" / "DISCONTINUED" ink stamp slamming on |
+| Legendary | 2 | 3.5% | 1.75% | Luxury relics from defunct brands and one-time-only runs from major brands | Foil-yellow light rays, shimmer, screen shake and confetti; a provenance card types out the story |
+| Secret Rare | 1 | 0.5% | 0.5% | A museum-grade historical artifact with a personal story | A broken lunar transmission: static, scan lines and a crackly countdown, colours invert, Machine lights flicker; hidden on the Dex until pulled |
+
+**Telling Rare from Legendary:** a Rare could still be bought somewhere, if you were rich or lucky. A Legendary can't be bought new at any price.
+
+Parody brands point at the real brand without using its name, logo or label design.
 
 The optional pity rule (guaranteed Rare or better every 10 pulls) gets decided at the prototype stage.
 
