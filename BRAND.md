@@ -1,7 +1,7 @@
 # VENDODD: Brand Bible
 
 > The single source of truth for the Vendodd website. Update this file whenever a brand decision changes.
-> Status: **Roster v4, pantry cans only** (2026-12-02). Stage 2 art direction added. Stage 1 brand is revision 3. Includes Jabez's revised summary and the agreed review fixes.
+> Status: **Roster v4, pantry cans only** (2026-12-02). Website architecture confirmed (single page, section 7). Stage 2 art direction added. Stage 1 brand is revision 3. Includes Jabez's revised summary and the agreed review fixes.
 
 ---
 
@@ -71,7 +71,7 @@ Use thick Navy Ink outlines, halftone dot shading, slightly faded print colours,
 
 Parody brands point at the real brand without using its name, logo or label design.
 
-The optional pity rule (guaranteed Rare or better every 10 pulls) gets decided at the prototype stage.
+**No pity rule** (decided 2026-12-02). The odds are the odds. Visitors who don't want to grind can use the Dex's "Reveal all" button instead.
 
 ---
 
@@ -195,7 +195,7 @@ Four household or regional classics (parodies of real brands), then two deluxe k
 - **Specialists:** Rausu Coast Cannery · Menkan Noodle Works (with *Kōsen Sentai Prismax*) · Rocket Drive-In · Fromagerie Valcourt
 - **Special:** the *Selene I* flight crew
 
-## 7. Website architecture (single-page scrolling site)
+## 7. Website architecture (single-page scrolling site, confirmed 2026-12-02)
 
 A single-page static scrolling site (HTML/CSS/JS on GitHub Pages), with smooth-scroll jump links in the top bar.
 
@@ -210,12 +210,24 @@ A single-page static scrolling site (HTML/CSS/JS on GitHub Pages), with smooth-s
 - **Can PNGs** (one per can, already needed for the Dex): drop, bounce, then fly up into the reveal card.
 - **Can-Odd** PNGs (2–3 poses, such as pointing, shocked and saluting): swapped and bounced for the rarity reaction.
 - Rarity effects (shine, foil, stamp, gold rays, confetti, glitch) are drawn in code on top.
+- **Mr. Odswell** stands beside the hero Machine as his own static PNG, toasting the camera, slightly overlapping the Machine's edge so they read as one picture. He stays put during the pull; on a Legendary or Secret Rare his can tilts in a little "clink" (code only, no extra art).
 
 **Section 2: The Can Dex.** The 21-can manifest, which **fills in as you pull**. Progress is saved in the visitor's browser and shown as "14 / 21 collected". Missing cans show as silhouettes, and the Secret Rare is a glitching "?" until it's pulled. Clicking a collected can replays its rarity effect: crooked labels, blue shine, slamming magenta stamps, gold confetti with a provenance story, or the lunar-static glitch.
+
+**Dex buttons and duplicates** (decided 2026-12-02):
+- **Duplicates** show as a small count on the can's tag, e.g. "×3". No extra text.
+- **Reveal all:** one button fills the whole Dex for visitors who don't want to keep pulling. It asks once before doing it.
+- **Reset all:** one button wipes the Dex back to 0 / 21, so a visitor can hand the device to someone else to start fresh. It asks once before doing it. There are no accounts; everything lives in that one browser.
 
 **Section 3: Our Story.** A mid-century corporate brochure / archival layout telling the 1958 port-town warehouse auction story and introducing Mr. Vancheen Odswell.
 
 **Section 4: Find a Machine & footer.** A stylised retro transit/port map with Can-Odd pins showing fictional machine locations, ending with a compact company footer.
+
+**404 page:** a small extra page (`404.html`) in the brand's voice, e.g. "This aisle is out of order", with a link back to the Machine. No share/social preview image is planned.
+
+**Code layout:** plain HTML/CSS/JS with no build step. All 21 cans and the drop rates live in one data file (`cans.js`) that both the Machine and the Dex read, so they always match this file.
+
+**Hosting:** GitHub Pages, published from the `main` branch.
 
 **Hard rules:** no centered gradient-blob hero, no three identical feature cards, no Inter/Roboto-only type, no purple-blue gradients, no lorem tone. Every section belongs to Vendodd's world.
 **Images:** Jabez generates transparent PNGs; rarity effects are done in code.
@@ -276,4 +288,3 @@ The Can-Odd scroll prompt peeks from the bottom edge. On phones the order is wor
 ## 9. Open items
 - **Stage 2b, section designs:** two directions each for the Can Dex, Our Story, Find a Machine, the footer and the pull reveal card, with mockup prompts, are in `stage2b-section-designs.md` in the project files. Awaiting Jabez's picks; the chosen designs will be written in here as section 10.
 - **Roster v4 knock-on (2026-12-02):** the Stage 2b reveal-card and Dex examples, and every can PNG prompt, still describe the old drink roster and need redoing against section 5.
-- The pity rule (section 4) is decided in Stage 3.
