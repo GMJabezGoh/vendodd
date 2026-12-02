@@ -17,7 +17,7 @@
 **Founder:** **Mr. Vancheen Odswell.** Vancheen is his first name and Odswell his surname.
 - **Signature quirk:** In every photograph, portrait and promotional brochure, Mr. Odswell wears the exact same painted-on 1950s salesman grin and is **raising a can to the camera in a toast**. It's always the same pose and the same unlabelled can, whether he's beside a gleaming new machine or a rusting dockside crate. Nobody has seen what's in his can. Vendodd doesn't sell drinks, so it's almost certainly food. He toasts with it anyway.
 
-**Founding story:** In 1958, Vancheen Odswell bought a sealed warehouse at auction in a port town nobody can agree on the name of. He didn't look inside before he bought it, but he did afterwards. It was full of crates, and the crates were full of cans: knock-offs, name brands, flavours discontinued decades earlier, and a few things no factory admits to making. He opened every crate, inspected every can and graded each one into the five rarities. Then he put them in a vending machine and sold them blind, and the queue went round the block. Vendodd has been buying crates ever since, and Mr. Odswell still grades every can himself. Where they come from now is a trade secret.
+**Founding story:** In 1958, Vancheen Odswell bought a sealed warehouse at auction in a port town nobody can agree on the name of. He didn't look inside before he bought it, but he did afterwards. It was full of crates, and the crates were full of cans: knock-offs, name brands, flavours discontinued decades earlier, and a few things no factory admits to making. His staff opened every crate and inspected every can, and he gave each one its final grade in the five rarities. Then he put them in a vending machine and sold them blind, and the queue went round the block. Vendodd has been buying crates ever since. The Inspection Department opens and checks them, and Mr. Odswell, as the boss, still has the final say on every grade. Where they come from now is a trade secret.
 
 **Vendodd's own years are redacted on the site** (decided 2026-12-02): the founding year, the Our Story timeline, Mr. Odswell's photo dates and the footer's "EST." and copyright. 1958 stays the in-world founding year for reference, but visitors only ever see a black bar (████), so the world can sit anywhere in the 1900s. Years inside can stories can stay. Never show a year after 1999.
 
@@ -73,7 +73,7 @@ Use thick Navy Ink outlines, halftone dot shading, slightly faded print colours,
 
 Parody brands point at the real brand without using its name, logo or label design.
 
-**No pity rule** (decided 2026-12-02). The odds are the odds. The pulls on the site are simulations anyway, and the Dex shows every can (except the Secret Rare) from the start.
+**No pity rule** (decided 2026-12-02). The odds are the odds. Visitors who don't want to keep pulling can use the Dex's "Reveal all" button instead.
 
 ---
 
@@ -214,9 +214,14 @@ A single-page static scrolling site (HTML/CSS/JS on GitHub Pages), with smooth-s
 - Rarity effects (shine, foil, stamp, gold rays, confetti, glitch) are drawn in code on top.
 - **Mr. Odswell** stands beside the hero Machine as his own static PNG, toasting the camera, slightly overlapping the Machine's edge so they read as one picture. He stays put during the pull; on a Legendary or Secret Rare his can tilts in a little "clink" (code only, no extra art).
 
-**Pulls are simulations** (decided 2026-12-02, replacing the collection idea). The site's Machine is a demonstration model, so visitors can try a pull with the real odds before going to a real Machine. Nothing is collected, counted or saved in the browser: no progress, no duplicates, no Reveal all or Reset all buttons. Each reveal ticket is stamped "SIMULATED PULL" and links to Find a Machine.
+**Pulls are simulations** (decided 2026-12-02). The site's Machine is a demonstration model, so visitors can try pulls with the real odds before going to a real Machine. The simulated pulls still fill in the Dex as a gamified collector's list, so people can see what the collection is. Each reveal ticket carries a small "SIMULATED PULL" stamp and links to Find a Machine.
 
-**Section 2: The Can Dex.** A catalogue of all 21 cans stocked in real Machines, every one shown in full colour from the start. The only exception is the Secret Rare, which is always withheld as a glitching "?" in a locked case; visitors can only see it on a reveal ticket if the simulator lands on it. Clicking a can opens its specimen card and replays its rarity effect: crooked labels, blue shine, slamming magenta stamps, or gold confetti with a provenance story.
+**Section 2: The Can Dex.** The 21-can manifest, which **fills in as you make simulated pulls**. Progress is saved in the visitor's browser and shown as "14 / 21 collected". Missing cans show as silhouettes, and the Secret Rare is a glitching "?" until it's pulled. Clicking a collected can replays its rarity effect: crooked labels, blue shine, slamming magenta stamps, gold confetti with a provenance story, or the lunar-static glitch.
+
+**Dex buttons and duplicates** (decided 2026-12-02):
+- **Duplicates** show as a small count on the can's tag, e.g. "×3". No extra text.
+- **Reveal all:** one button fills the whole Dex for visitors who don't want to keep pulling. It asks once before doing it.
+- **Reset all:** one button wipes the Dex back to 0 / 21, so a visitor can hand the device to someone else to start fresh. It asks once before doing it. There are no accounts; everything lives in that one browser.
 
 **Section 3: Our Story.** A mid-century corporate brochure / archival layout telling the port-town warehouse auction story (years redacted) and introducing Mr. Vancheen Odswell.
 
@@ -268,7 +273,7 @@ The Can-Odd scroll prompt peeks from the bottom edge. On phones the order is wor
 - Buttons squash and stretch in a rubber-hose bounce.
 - A coin drops into the "INSERT COIN" button on hover.
 - Big headlines slip slightly out of register on hover.
-- A can hops once on its Dex shelf when you jump to it from a reveal ticket.
+- Dex silhouettes fill in with a starburst when a can is collected.
 - Can-Odd's map pins hop on hover.
 - Mr. Odswell's portrait tilts his can in a "clink" on hover.
 - Sound is off by default, with a toggle to turn it on.
@@ -284,4 +289,4 @@ The Can-Odd scroll prompt peeks from the bottom edge. On phones the order is wor
 
 ## 9. Open items
 - **Stage 2b, section designs:** two directions each for the Can Dex, Our Story, Find a Machine, the footer and the pull reveal card, with mockup prompts, are in `stage2b-section-designs.md` in the project files. Awaiting Jabez's picks; the chosen designs will be written in here as section 10.
-- **Roster v4 knock-on (2026-12-02):** the Stage 2b examples now use the section 5 roster and the simulated-pull model. The can PNG prompts still describe the old roster and get redone in Stage 4.
+- **Roster v4 knock-on (2026-12-02):** the Stage 2b examples now use the section 5 roster, simulated pulls that fill the Dex, Reveal all / Reset all and "×3". The can PNG prompts still describe the old roster and get redone in Stage 4.
