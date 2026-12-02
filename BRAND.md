@@ -223,8 +223,6 @@ A single-page static scrolling site (HTML/CSS/JS on GitHub Pages), with smooth-s
 
 **Section 4: Find a Machine & footer.** A stylised retro transit/port map with Can-Odd pins showing fictional machine locations, ending with a compact company footer.
 
-**404 page:** a small extra page (`404.html`) in the brand's voice, e.g. "This aisle is out of order", with a link back to the Machine. No share/social preview image is planned.
-
 **Code layout:** plain HTML/CSS/JS with no build step. All 21 cans and the drop rates live in one data file (`cans.js`) that both the Machine and the Dex read, so they always match this file.
 
 **Hosting:** GitHub Pages, published from the `main` branch.
