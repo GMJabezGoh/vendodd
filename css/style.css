@@ -469,7 +469,7 @@ button { font: inherit; color: inherit; }
 
 /* The stage. Papers are placed in % of its width (cqw); the crate itself is its own container. */
 .crate { position: relative; container-type: inline-size; }
-.crate::before { content: ""; display: block; padding-top: 106%; }
+.crate::before { content: ""; display: block; padding-top: 94%; }
 .crate__scene { position: absolute; left: 12%; top: 0; width: 80%; aspect-ratio: 100 / 91.3; container-type: inline-size; }
 .crate__scene > * { position: absolute; margin: 0; }
 .crate__scene img { height: auto; }
@@ -498,10 +498,10 @@ button { font: inherit; color: inherit; }
 .crate__stencil--contents { top: 79cqw; }
 
 /* The papers stuck to it. Each paper picture stretches to fit its text. */
-.crate__label, .crate__clip, .crate__tag { position: absolute; z-index: 4; transition: transform .25s, z-index 0s .25s; }
-.crate__label:hover, .crate__clip:hover, .crate__tag:hover { z-index: 6; transition: transform .25s; }
-.crate__label > img, .crate__clip > img, .crate__tag > img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: fill; filter: drop-shadow(3px 4px 0 rgba(35,48,74,.3)); }
-.crate__label-text, .crate__clip-text, .crate__tag-text { position: relative; }
+.crate__label, .crate__clip { position: absolute; z-index: 4; transition: transform .25s, z-index 0s .25s; }
+.crate__label:hover, .crate__clip:hover { z-index: 6; transition: transform .25s; }
+.crate__label > img, .crate__clip > img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: fill; filter: drop-shadow(3px 4px 0 rgba(35,48,74,.3)); }
+.crate__label-text, .crate__clip-text { position: relative; }
 
 .crate__label { left: 0; top: 27cqw; width: 39cqw; transform: rotate(-3deg); }
 .crate__label:hover { transform: rotate(-1deg) scale(1.12); }
@@ -528,21 +528,6 @@ button { font: inherit; color: inherit; }
 .crate__clip-text dd { margin: 0; }
 .crate__clip-text dd::before { content: "A. "; font-weight: 700; }
 
-.crate__tag { left: 44cqw; top: 73cqw; width: 19cqw; transform: rotate(-8deg); transform-origin: 50% 8%; container-type: inline-size; }
-.crate__tag::before { content: ""; display: block; padding-top: 169.2%; } /* the tag art is 331 x 560 */
-.crate__tag:hover { animation: swing .8s ease-in-out; }
-/* Every line is pinned to a rule printed on the tag art (rules at y 232, 285, 338, 391, 444 and 503 of 560). */
-.crate__tag-text { position: absolute; inset: 0; list-style: none; margin: 0; padding: 0; font: 400 4.6cqw/1.25 var(--f-mono); }
-.crate__tag-text li { position: absolute; left: 25.7cqw; width: 52cqw; }
-.crate__tag-text li:nth-child(2) { bottom: 58.8%; }
-.crate__tag-text li:nth-child(3) { bottom: 49.3%; }
-.crate__tag-text li:nth-child(4) { bottom: 39.8%; }
-.crate__tag-text li:nth-child(5) { bottom: 30.4%; }
-.crate__tag-text li:nth-child(6) { bottom: 20.9%; }
-.crate__tag-text li:not(.crate__tag-head):not(.crate__tag-sign)::before { content: "✓"; position: absolute; left: -11.6cqw; bottom: -1.2cqw; font: 400 11cqw/1 var(--f-script); color: var(--red); }
-.crate__tag-head { top: 30.5%; left: 14cqw !important; width: 72cqw !important; text-align: center; font-weight: 700; letter-spacing: .1em; }
-.crate__tag-sign { bottom: 10.5%; left: 14cqw !important; width: 72cqw !important; font-weight: 700; }
-.crate__tag-sign span { font: 400 10cqw/1 var(--f-script); color: var(--navy); margin-left: .3em; }
 
 /* ---------- Find a Machine: A, "The Port Route Map" ---------- */
 .find { display: grid; grid-template-columns: minmax(280px, 35fr) minmax(0, 65fr); gap: clamp(20px, 3vw, 44px); align-items: start; }
@@ -908,7 +893,7 @@ html.is-inverted { filter: invert(1) hue-rotate(180deg); }
   .crate { display: flex; flex-direction: column; align-items: center; gap: 22px; }
   .crate::before { display: none; }
   .crate__scene { position: relative; left: auto; width: 100%; }
-  .crate__label, .crate__clip, .crate__tag { position: relative; left: auto; top: auto; width: 100%; }
+  .crate__label, .crate__clip { position: relative; left: auto; top: auto; width: 100%; }
   .crate__label-text { padding: 14% 13% 12%; font-size: 13px; }
   .crate__label-head { padding-right: 18%; }
   .customs { width: 64px; height: 64px; font-size: 7px; border-width: 3px; }
@@ -918,7 +903,6 @@ html.is-inverted { filter: invert(1) hue-rotate(180deg); }
   .crate__clip-text h3 { font-size: 24px; margin-bottom: 8px; }
   .crate__clip-text dt { margin-top: 8px; }
   .crate__nail { width: 12px; height: 12px; top: -8px; margin-left: -6px; }
-  .crate__tag { width: min(62%, 240px); }
 }
 
 /* =========================================================

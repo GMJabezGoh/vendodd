@@ -20,6 +20,5 @@ BRAND.md wins over any picture where they differ.
 | S3 | story/odswell-photo.webp | Photo that peeks out of the straw |
 | S4 | story/shipping-label.webp | Founding story |
 | S5 | story/clipboard.webp | Questions We Have Been Asked |
-| S6 | story/inspection-tag.webp | Inspection tag, "FINAL GRADE: V.O." |
 | X2 | brand/stamp.webp | Corner stamp and footer stamp |
 | X3 | texture/paper.webp | Page grain |
