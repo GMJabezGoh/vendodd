@@ -39,7 +39,6 @@ window.VendoddMachine = (function () {
     li.querySelector("b").textContent = tier.odds + "%";
     guide.appendChild(li);
   });
-  $("[data-cando-door]").appendChild(Art.cando("door"));
   $("[data-cando-peek]").appendChild(Art.cando("peek"));
 
   /* ---------- steps ---------- */
@@ -65,6 +64,7 @@ window.VendoddMachine = (function () {
     state = "coined";
     coinBtn.classList.remove("is-dropping"); void coinBtn.offsetWidth; coinBtn.classList.add("is-dropping");
     setStep(2);
+    setTimeout(function () { sound("clunk"); }, reduce.matches ? 0 : 380);
     say("Dime in. Now yank the lever.");
     return wait(550);
   }
@@ -249,7 +249,8 @@ window.VendoddMachine = (function () {
   /* ---------- tier effects ---------- */
   function playEffect(can, canEl) {
     var tier = can.tier;
-    if (tier === "uncommon") { canEl.classList.add("fx-shine"); }
+    canEl.classList.add("fx-" + tier);
+    if (tier === "uncommon" || tier === "legendary") canEl.classList.add("fx-shine");
     if (tier === "rare") {
       t.rare.classList.add("is-on");
       jolt();
@@ -270,7 +271,10 @@ window.VendoddMachine = (function () {
   }
   function jolt() { bump("fx-jolt"); }
 
+  function sound(name) { if (window.VendoddSound) window.VendoddSound.play(name); }
+
   function clink() {
+    sound("clink");
     odswell.classList.remove("is-clinking"); void odswell.offsetWidth; odswell.classList.add("is-clinking");
     setTimeout(function () { odswell.classList.remove("is-clinking"); }, 1000);
   }
@@ -383,12 +387,5 @@ window.VendoddMachine = (function () {
 
   setStep(1);
 
-  /* opened from the Dex: replay a collected can on the ticket */
-  function showSpecimen(can) {
-    if (state === "busy" || !overlay.hidden) return;
-    runId++;
-    openTicket(can, null, "view");
-  }
-
-  return { showSpecimen: showSpecimen };
+  return {};
 })();
