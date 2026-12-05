@@ -23,7 +23,7 @@
       <a href="#find">Find a Machine</a>
     </nav>
   </header>
-  <div class="stamp stamp--corner" aria-hidden="true"><span>AUTHENTIC · VENDODD · CORPORATION ·</span></div>
+  <img class="stamp stamp--corner" src="img/brand/stamp.webp" alt="" width="399" height="400" aria-hidden="true">
 
   <!-- Sticky mini bar: slides down once the hero is out of view -->
   <nav class="minibar" aria-label="Quick bar" data-minibar>
@@ -45,73 +45,32 @@
         <div class="halftone-panel" aria-hidden="true"></div>
 
         <div class="machine" data-machine>
-          <span class="ph-tag" aria-hidden="true">ART: machine body</span>
-          <div class="machine__dome"><span class="machine__mark">VENDODD</span></div>
-          <div class="machine__cabinet">
-            <div class="machine__door">
-              <div class="machine__cando" data-cando-door aria-hidden="true"></div>
-              <div class="guide" aria-label="Rarity guide">
-                <p class="guide__title">RARITY GUIDE</p>
-                <ol class="guide__rows" data-guide></ol>
-                <p class="guide__note">Odds per pull, as required by nobody.</p>
-              </div>
-            </div>
-            <div class="coin-door">
-              <div class="coin-door__price"><span>10¢</span></div>
-              <button class="coin-slot" type="button" data-coin aria-label="Step 1: drop a dime in the coin slot">
-                <span class="coin-slot__hole" aria-hidden="true"></span>
-                <span class="coin" aria-hidden="true"></span>
-              </button>
-              <button class="lever" type="button" data-lever aria-label="Step 2: yank the lever" disabled>
-                <span class="lever__arm" aria-hidden="true"><span class="lever__knob"></span></span>
-                <span class="lever__hub" aria-hidden="true"></span>
-              </button>
-              <div class="demo-plate" aria-hidden="true">DEMONSTRATION<br>MODEL</div>
-            </div>
+          <img class="machine__body" src="img/machine/machine-body.webp" width="682" height="1140"
+               alt="The Vendodd Machine: a wide teal and cherry-red 1950s vending cabinet with Can-Odd painted on the door">
+          <span class="machine__mark" aria-hidden="true">VENDODD</span>
+          <div class="guide" aria-label="Rarity guide">
+            <p class="guide__title">RARITY GUIDE</p>
+            <ol class="guide__rows" data-guide></ol>
+            <p class="guide__note">Odds per pull, as required by nobody.</p>
           </div>
-          <div class="machine__base">
-            <span class="machine__served">SERVED BLIND</span>
-            <span class="machine__script" aria-hidden="true">10¢</span>
-            <div class="chute" data-chute>
-              <div class="chute__can" data-chute-can></div>
-              <div class="chute__lip" aria-hidden="true"></div>
-            </div>
+          <span class="machine__price" aria-hidden="true">10¢</span>
+          <button class="coin-slot" type="button" data-coin aria-label="Step 1: drop a dime in the coin slot">
+            <span class="coin" aria-hidden="true"></span>
+          </button>
+          <button class="lever" type="button" data-lever aria-label="Step 2: yank the lever" disabled>
+            <img src="img/machine/lever.webp" alt="" width="700" height="169" draggable="false">
+          </button>
+          <div class="demo-plate" aria-hidden="true">DEMONSTRATION<br>MODEL</div>
+          <span class="machine__script" aria-hidden="true">10¢</span>
+          <div class="chute" data-chute>
+            <div class="chute__can" data-chute-can></div>
           </div>
-          <div class="machine__kick" aria-hidden="true"><i></i><i></i></div>
+          <span class="machine__served" aria-hidden="true">SERVED BLIND</span>
         </div>
 
-        <figure class="odswell" data-odswell aria-label="Mr. Vancheen Odswell, founder, raising a can">
-          <span class="ph-tag" aria-hidden="true">ART: Mr. Odswell</span>
-          <svg viewBox="0 0 160 300" aria-hidden="true">
-            <g fill="none" stroke="#23304A" stroke-width="4" stroke-linejoin="round" stroke-linecap="round">
-              <!-- legs + shoes -->
-              <path d="M58 210 L54 282 L78 282 L80 222 L84 282 L108 282 L104 210 Z" fill="#23304A"/>
-              <path d="M44 290 h38 v-8 h-30 z M84 290 h38 v-8 h-30 z" fill="#23304A"/>
-              <!-- body / suit -->
-              <path d="M44 112 Q80 96 116 112 L112 214 L48 214 Z" fill="#3C8C7E"/>
-              <path d="M70 108 L80 140 L90 108" fill="#F2E8D0"/>
-              <path d="M80 118 L74 160 L80 170 L86 160 Z" fill="#D7392E"/>
-              <!-- lowered arm -->
-              <path d="M46 118 Q30 160 40 196" stroke-width="16" stroke="#23304A"/>
-              <path d="M46 118 Q30 160 40 196" stroke-width="9" stroke="#3C8C7E"/>
-              <circle cx="40" cy="200" r="9" fill="#ffffff"/>
-              <!-- head -->
-              <ellipse cx="80" cy="66" rx="30" ry="34" fill="#F6D9B8"/>
-              <path d="M50 54 Q56 24 82 26 Q108 26 110 54 Q96 40 80 42 Q62 42 50 54 Z" fill="#23304A"/>
-              <path d="M64 80 Q80 96 96 80" fill="#ffffff"/>
-              <circle cx="68" cy="62" r="3" fill="#23304A"/><circle cx="92" cy="62" r="3" fill="#23304A"/>
-              <path d="M70 52 l-8 -3 M90 52 l8 -3"/>
-            </g>
-            <!-- raised arm with the can: rotates for the clink -->
-            <g class="odswell__arm" fill="none" stroke="#23304A" stroke-width="4" stroke-linejoin="round" stroke-linecap="round">
-              <path d="M114 118 Q140 110 140 70" stroke-width="16"/>
-              <path d="M114 118 Q140 110 140 70" stroke-width="9" stroke="#3C8C7E"/>
-              <rect x="128" y="30" width="26" height="36" rx="4" fill="#C9CED2"/>
-              <path d="M128 38 h26 M128 58 h26"/>
-              <circle cx="141" cy="68" r="9" fill="#ffffff"/>
-            </g>
-          </svg>
-          <figcaption class="sr-only">Mr. Vancheen Odswell, founder, raising a can to the camera.</figcaption>
+        <figure class="odswell" data-odswell>
+          <img src="img/odswell/odswell-toast.webp" width="486" height="1000" alt="Mr. Vancheen Odswell, founder, in a navy double-breasted suit, raising a can to the camera">
+          <span class="odswell__glint" aria-hidden="true"></span>
         </figure>
       </div>
 
@@ -134,9 +93,9 @@
           <span class="pill__coin" aria-hidden="true"></span><span data-cta-label>INSERT COIN</span>
         </button>
         <ol class="steps" data-steps>
-          <li class="step" data-step="1"><span class="step__dot">1</span><span>Drop dime</span></li>
-          <li class="step" data-step="2"><span class="step__dot">2</span><span>Yank lever</span></li>
-          <li class="step" data-step="3"><span class="step__dot">3</span><span>Get can!</span></li>
+          <li class="step" data-step="1"><span class="step__icon"><img src="img/icons/step-1.webp" alt="" width="200" height="199"><span class="step__dot">1</span></span><span>Drop dime</span></li>
+          <li class="step" data-step="2"><span class="step__icon"><img src="img/icons/step-2.webp" alt="" width="200" height="199"><span class="step__dot">2</span></span><span>Yank lever</span></li>
+          <li class="step" data-step="3"><span class="step__icon"><img src="img/icons/step-3.webp" alt="" width="200" height="199"><span class="step__dot">3</span></span><span>Get can!</span></li>
         </ol>
         <p class="smallprint">*Simulated pulls. Real odds. This website has never dispensed a can and never will.</p>
         <p class="sr-only" aria-live="polite" data-status></p>

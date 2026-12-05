@@ -39,7 +39,6 @@ window.VendoddMachine = (function () {
     li.querySelector("b").textContent = tier.odds + "%";
     guide.appendChild(li);
   });
-  $("[data-cando-door]").appendChild(Art.cando("door"));
   $("[data-cando-peek]").appendChild(Art.cando("peek"));
 
   /* ---------- steps ---------- */
