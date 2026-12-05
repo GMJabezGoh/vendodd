@@ -65,8 +65,8 @@ Use thick Navy Ink outlines, halftone dot shading, slightly faded print colours,
 |---|---|---|---|---|---|
 | Common | 8 | 55% | 6.88% | Misspelled knock-off staples and worst-selling supermarket shelf-warmers | Pewter grey, no effect, label slightly crooked |
 | Uncommon | 6 | 28% | 4.67% | Best-selling household and regional classics (parodies of real brands), and surprisingly good "deluxe" knock-offs | Sputnik-blue rim light and a clean shine sweep |
-| Rare | 4 | 13% | 3.25% | Discontinued oddities, seasonal catches, limited collabs and luxury tinned delicacies | Magenta holo foil, plus a "LIMITED" / "DISCONTINUED" ink stamp slamming on |
-| Legendary | 2 | 3.5% | 1.75% | Luxury relics from defunct brands and one-time-only runs from major brands | Foil-yellow light rays, shimmer, screen shake and confetti; a provenance card types out the story |
+| Rare | 4 | 13% | 3.25% | Discontinued oddities, seasonal catches, limited collabs and luxury tinned delicacies | Magenta glow with a shimmer, plus a "LIMITED" / "DISCONTINUED" ink stamp slamming on |
+| Legendary | 2 | 3.5% | 1.75% | Luxury relics from defunct brands and one-time-only runs from major brands | Foil-yellow glow and light rays, rainbow holo foil, screen shake and confetti; a provenance card types out the story |
 | Secret Rare | 1 | 0.5% | 0.5% | A museum-grade historical artifact with a personal story | A broken lunar transmission: static, scan lines and a crackly countdown, colours invert, Machine lights flicker; hidden on the Dex until pulled |
 
 **Telling Rare from Legendary:** a Rare could still be bought somewhere, if you were rich or lucky. A Legendary can't be bought new at any price.
@@ -251,7 +251,7 @@ Final homepage mockup prompt and the full asset list: `stage2-final-prompt.md` i
 | Common | Pewter | `#8F8D86` |
 | Uncommon | Sputnik Blue | `#2F7FD0` |
 | Rare | Magenta | `#D4237A` |
-| Legendary | Foil Yellow (brighter than Butter Yellow, always with shimmer) | `#FFCC33` |
+| Legendary | Foil Yellow (brighter than Butter Yellow, always with holo foil) | `#FFCC33` |
 | Secret Rare | No colour: invert and glitch | none |
 
 The tier effects in section 4 use these colours. Uncommon gets a **blue** rim light (it was teal), and Legendary gets **foil-yellow** rays.
@@ -364,6 +364,6 @@ Full layouts, copy and mockup prompts are in `stage2b-section-designs.md` in the
 - **Per tier:**
   - **Common:** "Fine. Perfectly fine.", and the ticket prints crooked.
   - **Uncommon:** "Ooh. A proper brand.", with a blue shine.
-  - **Rare:** "They stopped making these. We didn't stop selling them.", with foil and a stamp slam.
+  - **Rare:** "They stopped making these. We didn't stop selling them.", with a shimmer and a stamp slam.
   - **Legendary:** "This shouldn't exist. And yet.", with rays, shake, confetti, a provenance slip and Odswell's clink.
   - **Secret Rare:** "This did not happen." The lunar-static glitch plays, the ticket prints upside down, a provenance slip appears and Odswell clinks.
