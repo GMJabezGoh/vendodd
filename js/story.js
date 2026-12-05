@@ -11,5 +11,6 @@
     lid.setAttribute("aria-pressed", String(open));
     lid.setAttribute("aria-label", open ? "Close the lid" : "Lift the lid");
     crate.classList.toggle("is-open", open);
+    if (window.VendoddSound) window.VendoddSound.play("lid");
   });
 })();

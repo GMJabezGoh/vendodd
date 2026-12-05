@@ -62,6 +62,7 @@ window.VendoddSpecimen = (function () {
     void card.offsetWidth;
     card.classList.add("is-playing");
     canEl.classList.add("fx-" + c.tier);
+    if (window.VendoddSound) window.VendoddSound.play("reveal-" + c.tier);
     if (c.tier === "uncommon" || c.tier === "legendary") canEl.classList.add("fx-shine");
     if (c.tier === "rare") el.stamp.classList.add("is-on");
     if (c.tier === "legendary" && !reduce.matches) {

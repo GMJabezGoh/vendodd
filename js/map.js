@@ -105,6 +105,7 @@
     tag.style.top = Math.min(top, 62) + "%";
     tag.classList.remove("is-swinging"); void tag.offsetWidth; tag.classList.add("is-swinging");
     pin.classList.add("is-saluting");
+    if (window.VendoddSound) window.VendoddSound.play("pin");
     row.setAttribute("aria-expanded", "true");
   }
   function closeTag() {
@@ -124,6 +125,7 @@
     btn.textContent = "LOCATING…";
     answer.textContent = "";
     radar.classList.add("is-on");
+    if (window.VendoddSound) window.VendoddSound.play("ping");
     setTimeout(function () {
       radar.classList.remove("is-on");
       btn.disabled = false;
