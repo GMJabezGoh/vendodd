@@ -7,7 +7,7 @@
   <meta name="description" content="Vendodd runs blind-pull vending Machines stocked with canned food from all over the world. Try the demonstration model.">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;600;800&family=Courier+Prime:wght@400;700&family=Rammetto+One&family=Yellowtail&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..800&family=Courier+Prime:wght@400;700&family=Rammetto+One&family=Yellowtail&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
@@ -138,19 +138,74 @@
 
     <div class="divider divider--torn" aria-hidden="true"></div>
 
-    <!-- ===================== OUR STORY (stub until its stage) ===================== -->
-    <section class="section stub" id="story" aria-labelledby="story-title">
-      <header class="section__head">
-        <p class="kicker">SECTION 3 · ARCHIVES</p>
-        <h2 class="title" id="story-title">OUR STORY</h2>
-        <p class="script">crates, mostly.</p>
-      </header>
-      <div class="stub__crate">
-        <p class="stub__stencil">THIS WAY UP (PROBABLY)</p>
-        <p>This crate has not been opened yet. The Inspection Department has been notified, and Mr. Odswell will have the final say.</p>
-        <p class="stub__stencil stub__stencil--small">CONTENTS: CANS (VARIOUS) · EST. <span class="redact">████</span></p>
+    <!-- ===================== OUR STORY: E, "The Crate" ===================== -->
+    <section class="section story" id="story" aria-labelledby="story-title">
+      <div class="crate" data-crate>
+        <div class="crate__scene">
+        <div class="crate__straw">
+          <img class="crate__photo" src="img/story/odswell-photo.webp" width="470" height="640"
+               alt="Black-and-white photograph of Mr. Odswell, grinning, raising a can to the camera">
+        </div>
+        <img class="crate__box" src="img/story/crate.webp" width="1017" height="751" alt="" aria-hidden="true">
+        <button class="crate__lid" type="button" data-crate-lid aria-label="Lift the lid" aria-pressed="false">
+          <img src="img/story/crate-lid.webp" width="1167" height="274" alt="">
+        </button>
+        <p class="crate__stencil crate__stencil--up" aria-hidden="true">THIS WAY UP<br>(PROBABLY)</p>
+        <p class="crate__stencil crate__stencil--fragile" aria-hidden="true">FRAGILE</p>
+        <p class="crate__stencil crate__stencil--contents" aria-hidden="true">CONTENTS: CANS<br>(VARIOUS)</p>
+        </div>
+
+        <article class="crate__label">
+          <img src="img/story/shipping-label.webp" width="1000" height="758" alt="" aria-hidden="true">
+          <div class="crate__label-text">
+            <p class="crate__label-head">SHIPPING LABEL · FROM: WAREHOUSE ROW · TO: YOU</p>
+            <p>In <span class="redact" title="Redacted">████</span>, Mr. Vancheen Odswell bought a sealed warehouse at auction in a port town nobody can agree on the name of. He didn't look inside before he bought it.</p>
+            <p>He looked afterwards. It was full of crates, and the crates were full of cans: knock-offs, proper brands, flavours discontinued decades earlier, and a few things no factory admits to making. His new staff opened every crate and inspected every can, and Mr. Odswell gave each one its final grade. Then he put them all in one vending machine and sold them blind. The queue went round the block.</p>
+            <p>Vendodd has been buying crates ever since. The Inspection Department opens them; Mr. Odswell still has the final say. Where the crates come from is a trade secret. Where the cans go is up to the Machine.</p>
+          </div>
+          <span class="customs" aria-label="Customs stamp, date redacted"><b>CUSTOMS</b><span>INSPECTED</span><i class="redact">████</i></span>
+        </article>
+
+        <article class="crate__clip" aria-labelledby="faq-title">
+          <span class="crate__nail" aria-hidden="true"></span>
+          <img src="img/story/clipboard.webp" width="543" height="800" alt="" aria-hidden="true">
+          <div class="crate__clip-text">
+            <h3 id="faq-title">Questions We Have Been Asked</h3>
+            <dl>
+              <dt>Where do the cans come from?</dt><dd>Crates, mostly.</dd>
+              <dt>Who decides what's rare?</dt><dd>Our Inspection Department. Mr. Odswell has the final say. He has never been overruled.</dd>
+              <dt>What's in Mr. Odswell's can?</dt><dd>Next question.</dd>
+              <dt>Is it safe?</dt><dd>Every can is sealed. That's all we're prepared to say.</dd>
+              <dt>Is the Machine on this website real?</dt><dd>It's a demonstration model. The odds are real. The cans are at a Machine near you.</dd>
+            </dl>
+          </div>
+        </article>
+
+        <article class="crate__tag" aria-label="Inspection tag">
+          <img src="img/story/inspection-tag.webp" width="331" height="560" alt="" aria-hidden="true">
+          <ol class="crate__tag-text">
+            <li class="crate__tag-head">INSPECTION TAG</li>
+            <li><span class="redact">████</span> Buys a sealed warehouse. Looks inside afterwards.</li>
+            <li><span class="redact">████</span> Staff open every crate. Every can graded. Five rarities. Four named.</li>
+            <li><span class="redact">████</span> The first Machine opens. The queue goes round the block.</li>
+            <li class="crate__tag-sign">FINAL GRADE: <span>V.O.</span></li>
+          </ol>
+        </article>
       </div>
-      <p class="smallprint smallprint--section">*"Any customer can have any can they want, so long as they don't choose it." Mr. Vancheen Odswell, Founder.</p>
+
+      <div class="story__side">
+        <header class="section__head">
+          <p class="kicker">SECTION 3 · CORPORATE HISTORY</p>
+          <h2 class="title title--red" id="story-title">OUR STORY</h2>
+          <p class="script">crates, mostly.</p>
+        </header>
+        <blockquote class="story__quote">
+          <p>“Any customer can have any can they want, so long as they don’t choose it.”</p>
+          <footer>Mr. Vancheen Odswell, Founder</footer>
+        </blockquote>
+        <p class="story__hint">Lift the lid. He’s in there somewhere.</p>
+      </div>
+      <p class="smallprint smallprint--section">*Mr. Odswell is not available for interview. He is available for photographs.</p>
     </section>
 
     <div class="divider divider--chrome" aria-hidden="true"></div>
@@ -279,5 +334,6 @@
   <script src="js/dex.js"></script>
   <script src="js/machine.js"></script>
   <script src="js/specimen.js"></script>
+  <script src="js/story.js"></script>
 </body>
 </html>

@@ -462,19 +462,86 @@ button { font: inherit; color: inherit; }
 .can--silhouette { opacity: .9; }
 .can--legendary:not(.can--silhouette) { filter: drop-shadow(0 0 5px rgba(255, 204, 51, .8)); }
 
-/* ---------- Stub sections (filled in their own stage) ---------- */
-.stub__crate, .stub__map {
-  max-width: 760px; padding: 26px 28px; border: var(--ink); box-shadow: var(--shadow);
+/* ---------- Our Story: E, "The Crate" ---------- */
+.title--red { color: var(--red); }
+.story { display: grid; grid-template-columns: minmax(0, 64fr) minmax(0, 36fr); gap: clamp(20px, 3vw, 48px); align-items: center; }
+.story__side { align-self: center; }
+.story__quote { margin: 26px 0 0; }
+.story__quote p { margin: 0; font: 400 clamp(30px, 3.2vw, 46px)/1.12 var(--f-script); color: var(--navy); }
+.story__quote footer { margin-top: 12px; font: 700 13px/1.3 var(--f-mono); letter-spacing: .12em; text-transform: uppercase; }
+.story__quote footer::before { content: "— "; }
+.story__hint { margin: 22px 0 0; font: 400 14px/1.4 var(--f-mono); }
+.story__hint::before { content: "← "; }
+
+/* The stage. Papers are placed in % of its width (cqw); the crate itself is its own container. */
+.crate { position: relative; container-type: inline-size; }
+.crate::before { content: ""; display: block; padding-top: 106%; }
+.crate__scene { position: absolute; left: 12%; top: 0; width: 80%; aspect-ratio: 100 / 91.3; container-type: inline-size; }
+.crate__scene > * { position: absolute; margin: 0; }
+.crate__scene img { height: auto; }
+.crate__box { left: 0; top: 17.5cqw; width: 100%; z-index: 2; pointer-events: none; }
+/* The photo hides in the straw: a window whose bottom edge is the crate's rim */
+.crate__straw { left: 0; right: 0; top: -40cqw; height: 69cqw; z-index: 4; overflow: hidden; pointer-events: none; }
+.crate__photo {
+  position: absolute; left: 34cqw; top: 70cqw; width: 30cqw; transform: rotate(-4deg);
+  border: 0; box-shadow: 4px 4px 0 rgba(35,48,74,.35);
+  transition: transform .5s cubic-bezier(.3, 1.5, .5, 1) .05s;
 }
-.stub__crate {
-  background:
-    repeating-linear-gradient(0deg, transparent 0 46px, rgba(35,48,74,.35) 46px 49px),
-    #C99A5B;
+.crate__lid {
+  left: 0; top: 13.7cqw; width: 100%; z-index: 3; padding: 0; background: none; border: 0; cursor: pointer;
+  transform-origin: 2% 60%; transition: transform .45s cubic-bezier(.3, 1.6, .5, 1);
 }
-.stub__map { background: var(--cream-deep); background-image: var(--halftone); background-size: 9px 9px; }
-.stub__stencil { font: 400 24px/1.1 var(--f-display); letter-spacing: .06em; opacity: .85; margin: 0 0 10px; }
-.stub__stencil--small { font-size: 14px; margin: 12px 0 0; }
-.stub__stencil s { font-size: .6em; opacity: .6; margin-left: 8px; }
+.crate__lid img { width: 100%; height: auto; pointer-events: none; }
+.crate__scene:hover .crate__lid, .crate__lid[aria-pressed="true"] { transform: translate(-3cqw, -12cqw) rotate(-11deg); }
+.crate__scene:hover .crate__photo, .crate.is-open .crate__photo { transform: translateY(-34cqw) rotate(4deg); }
+.crate__stencil {
+  left: 8%; right: 8%; z-index: 2; text-align: center; pointer-events: none;
+  font: 800 5cqw/1.05 var(--f-body); font-stretch: 62%; letter-spacing: .06em; color: var(--navy); opacity: .82;
+  mix-blend-mode: multiply;
+}
+.crate__stencil--up { top: 42cqw; }
+.crate__stencil--fragile { top: 55.6cqw; font-size: 7.6cqw; color: var(--red); opacity: .75; }
+.crate__stencil--contents { top: 79cqw; }
+
+/* The papers stuck to it. Each paper picture stretches to fit its text. */
+.crate__label, .crate__clip, .crate__tag { position: absolute; z-index: 4; transition: transform .25s, z-index 0s .25s; }
+.crate__label:hover, .crate__clip:hover, .crate__tag:hover { z-index: 6; transition: transform .25s; }
+.crate__label > img, .crate__clip > img, .crate__tag > img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: fill; filter: drop-shadow(3px 4px 0 rgba(35,48,74,.3)); }
+.crate__label-text, .crate__clip-text, .crate__tag-text { position: relative; }
+
+.crate__label { left: 0; top: 27cqw; width: 39cqw; transform: rotate(-3deg); }
+.crate__label:hover { transform: rotate(-1deg) scale(1.12); }
+.crate__label-text { padding: 6.5cqw 5.4cqw 5.6cqw; font: 400 1.3cqw/1.4 var(--f-mono); }
+.crate__label-text p { margin: 0 0 .9em; }
+.crate__label-head { font-weight: 700; letter-spacing: .08em; border-bottom: 1.5px solid var(--navy); padding: 0 8cqw 4px 0; }
+.customs {
+  position: absolute; right: 6%; top: 7%; width: 9cqw; height: 9cqw; border-radius: 50%;
+  display: grid; place-content: center; text-align: center; gap: .3cqw; transform: rotate(-18deg);
+  border: .5cqw solid #c4302a; box-shadow: inset 0 0 0 .4cqw #fbf3df, inset 0 0 0 .7cqw #c4302a;
+  color: #c4302a; font: 700 1.15cqw/1 var(--f-mono); letter-spacing: .08em; opacity: .82; mix-blend-mode: multiply;
+}
+.customs b { font: 400 1.5cqw/1 var(--f-display); }
+.customs .redact { background: var(--navy); color: var(--navy); font-style: normal; }
+
+.crate__clip { left: 68cqw; top: 19cqw; width: 31cqw; transform: rotate(3deg); }
+.crate__clip:hover { transform: rotate(1deg) scale(1.12); }
+.crate__nail { position: absolute; left: 50%; top: -1.2cqw; width: 1.6cqw; height: 1.6cqw; margin-left: -.8cqw; z-index: 2; border-radius: 50%; background: radial-gradient(circle at 35% 35%, #fff, var(--chrome-dark)); border: 2px solid var(--navy); }
+.crate__clip-text { padding: 13cqw 5.2cqw 8cqw 4.6cqw; font: 400 1.2cqw/1.38 var(--f-mono); }
+.crate__clip-text h3 { margin: 0 0 1.2cqw; font: 400 1.9cqw/1.1 var(--f-script); }
+.crate__clip-text dl { margin: 0; }
+.crate__clip-text dt { font-weight: 700; margin-top: 1cqw; }
+.crate__clip-text dt::before { content: "Q. "; }
+.crate__clip-text dd { margin: 0; }
+.crate__clip-text dd::before { content: "A. "; font-weight: 700; }
+
+.crate__tag { left: 44cqw; top: 73cqw; width: 19cqw; transform: rotate(-8deg); transform-origin: 50% 8%; }
+.crate__tag:hover { animation: swing .8s ease-in-out; }
+.crate__tag-text { list-style: none; margin: 0; padding: 9.4cqw 2.6cqw 3cqw 4.6cqw; font: 400 1cqw/1.3 var(--f-mono); }
+.crate__tag-text li { position: relative; min-height: 3.8cqw; margin-bottom: .7cqw; padding-left: .4cqw; }
+.crate__tag-text li:not(.crate__tag-head):not(.crate__tag-sign)::before { content: "✓"; position: absolute; left: -2.6cqw; top: -.4cqw; font: 400 2.2cqw/1 var(--f-script); color: var(--red); }
+.crate__tag-head { font-weight: 700; letter-spacing: .1em; min-height: 0 !important; }
+.crate__tag-sign { font-weight: 700; margin-top: 1cqw; }
+.crate__tag-sign span { font: 400 2.6cqw/1 var(--f-script); color: var(--navy); margin-left: .3em; }
 
 /* ---------- Footer (stub of the Kick Plate) ---------- */
 .kickplate {
@@ -734,6 +801,8 @@ html.is-inverted { filter: invert(1) hue-rotate(180deg); }
   .shelf--legendary .shelf__row, .shelf--secret .shelf__row, .shelf--rare .shelf__row { justify-content: center; }
   .minibar__links { display: none; }
   .minibar { justify-content: space-between; }
+  .story { grid-template-columns: minmax(0, 1fr); }
+  .story__side { order: -1; }
   .kickplate { grid-template-columns: 1fr; }
   .kickplate__plate { justify-self: stretch; }
 }
@@ -750,6 +819,25 @@ html.is-inverted { filter: invert(1) hue-rotate(180deg); }
   .specimen__can { min-height: 200px; }
   .specimen__canslot .can { height: 160px; }
   .specimen__hint { display: none; }
+  /* Our Story: the crate on top, then its papers in a column at a readable size */
+  .crate { display: flex; flex-direction: column; align-items: center; gap: 22px; }
+  .crate::before { display: none; }
+  .crate__scene { position: relative; left: auto; width: 100%; }
+  .crate__label, .crate__clip, .crate__tag { position: relative; left: auto; top: auto; width: 100%; }
+  .crate__label-text { padding: 14% 13% 12%; font-size: 13px; }
+  .crate__label-head { padding-right: 18%; }
+  .customs { width: 64px; height: 64px; font-size: 7px; border-width: 3px; }
+  .customs b { font-size: 9px; }
+  .crate__clip { width: min(100%, 400px); }
+  .crate__clip-text { padding: 36% 15% 16% 15%; font-size: 12.5px; }
+  .crate__clip-text h3 { font-size: 24px; margin-bottom: 8px; }
+  .crate__clip-text dt { margin-top: 8px; }
+  .crate__nail { width: 12px; height: 12px; top: -8px; margin-left: -6px; }
+  .crate__tag { width: min(62%, 240px); }
+  .crate__tag-text { padding: 48% 12% 14% 24%; font-size: 10.5px; }
+  .crate__tag-text li { min-height: 0; margin-bottom: 8px; }
+  .crate__tag-text li:not(.crate__tag-head):not(.crate__tag-sign)::before { left: -20px; font-size: 18px; }
+  .crate__tag-sign span { font-size: 22px; }
 }
 
 /* =========================================================
