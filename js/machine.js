@@ -58,6 +58,11 @@ window.VendoddMachine = (function () {
 
   function say(msg) { live.textContent = msg; }
 
+  /* A preview link: ?pull=secret (or common, uncommon, rare, legendary) makes the first pull that tier. */
+  var forced = (new URLSearchParams(location.search).get("pull") || "").toLowerCase();
+  if (!V.tier(forced)) forced = null;
+  function forcedCan(id) { var list = V.tier(id).cans; return list[Math.floor(Math.random() * list.length)]; }
+
   /* ---------- step 1: drop a dime ---------- */
   function insertCoin() {
     if (state !== "idle") return Promise.resolve();
@@ -76,7 +81,8 @@ window.VendoddMachine = (function () {
     setStep(3);
     lever.classList.add("is-pulled");
     sound("lever");
-    var can = V.roll();
+    var can = forced ? forcedCan(forced) : V.roll();
+    forced = null;
     var result = S.addPull(can.no);
     runPull(can, result);
   }
