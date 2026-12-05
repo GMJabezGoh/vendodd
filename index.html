@@ -129,7 +129,10 @@
           <button class="chrome-btn" type="button" data-reset-all>RESET ALL</button>
         </div>
       </div>
-      <div class="rack" data-rack></div>
+      <div class="rack-wrap">
+        <img class="rack__odswell" src="img/odswell/odswell-toast.webp" alt="" width="486" height="1000" aria-hidden="true">
+        <div class="rack" data-rack></div>
+      </div>
       <p class="smallprint smallprint--section">*Your collection lives in this browser only and is made of simulated pulls. The real cans are at a Machine near you.</p>
     </section>
 
@@ -226,6 +229,37 @@
     <p class="ticket-overlay__hint" aria-hidden="true">Drag down to tear off</p>
   </div>
 
+  <!-- ===================== SPECIMEN CARD (click a collected can in the Dex) ===================== -->
+  <div class="specimen-overlay" data-specimen hidden>
+    <article class="specimen" data-sp-card role="dialog" aria-modal="true" aria-labelledby="sp-name" tabindex="-1">
+      <div class="specimen__band"><p class="specimen__tier" data-sp-tier></p></div>
+      <div class="specimen__body">
+        <div class="specimen__can">
+          <div class="specimen__canslot" data-sp-can></div>
+          <span class="ticket__rarestamp specimen__stamp" data-sp-stamp aria-hidden="true"></span>
+        </div>
+        <div class="specimen__text">
+          <p class="specimen__no" data-sp-no></p>
+          <h3 class="specimen__name" id="sp-name" data-sp-name></h3>
+          <p data-sp-maker></p>
+          <p data-sp-type></p>
+          <p data-sp-odds></p>
+          <p class="specimen__dex" data-sp-dex></p>
+        </div>
+      </div>
+      <div class="provenance specimen__prov" data-sp-prov hidden>
+        <p class="provenance__title">PROVENANCE SLIP</p>
+        <p class="provenance__text" data-sp-story></p>
+      </div>
+      <div class="specimen__actions">
+        <button class="pill pill--small" type="button" data-sp-replay>REPLAY</button>
+        <button class="specimen__close" type="button" data-sp-close>Close</button>
+        <span class="specimen__hint" aria-hidden="true">← → next can</span>
+      </div>
+      <div class="specimen__fx" data-sp-fx aria-hidden="true"></div>
+    </article>
+  </div>
+
   <!-- ===================== ASK-ONCE CARD (Reveal all / Reset all) ===================== -->
   <div class="confirm" data-confirm hidden>
     <div class="confirm__card" role="alertdialog" aria-modal="true" aria-labelledby="confirm-text">
@@ -244,5 +278,6 @@
   <script src="js/art.js"></script>
   <script src="js/dex.js"></script>
   <script src="js/machine.js"></script>
+  <script src="js/specimen.js"></script>
 </body>
 </html>

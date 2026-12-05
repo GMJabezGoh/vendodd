@@ -328,14 +328,20 @@ button { font: inherit; color: inherit; }
 .dex { display: grid; grid-template-columns: minmax(260px, 30%) minmax(0, 1fr); gap: 36px; align-items: start; }
 .dex__side { position: sticky; top: 70px; }
 .dex__intro { margin: 0 0 18px; font-size: 15.5px; }
-.odometer { display: flex; align-items: baseline; gap: 8px; flex-wrap: wrap; }
+/* Odometer: a chrome counter plate with rolling digit wheels */
+.odometer {
+  display: inline-flex; align-items: center; gap: 10px; flex-wrap: wrap; padding: 10px 16px 10px 12px;
+  background: linear-gradient(#f4f6f7, var(--chrome) 50%, var(--chrome-dark)); border: var(--ink); border-radius: 12px; box-shadow: var(--shadow-sm);
+}
 .odometer__digits {
-  font: 700 38px/1 var(--f-mono); color: var(--cream); background: var(--navy);
-  padding: 6px 10px 4px; border-radius: 6px; letter-spacing: .12em; box-shadow: inset 0 -12px 0 rgba(255,255,255,.08);
+  font: 700 36px/1 var(--f-mono); color: var(--navy); background: #fbf7ea; overflow: hidden;
+  padding: 6px 6px 4px; border: 3px solid var(--navy); border-radius: 4px; letter-spacing: .3em; text-indent: .15em;
+  box-shadow: inset 0 8px 6px -4px rgba(0,0,0,.25), inset 0 -8px 6px -4px rgba(0,0,0,.25);
+  background-image: linear-gradient(90deg, transparent calc(50% - 1px), var(--navy) calc(50% - 1px), var(--navy) calc(50% + 1px), transparent calc(50% + 1px));
 }
 .odometer__digits.is-rolling { animation: roll .35s ease-out; }
 .odometer__of { font: 700 26px/1 var(--f-mono); }
-.odometer__label { width: 100%; font: 700 12px/1 var(--f-mono); letter-spacing: .25em; margin-top: 6px; }
+.odometer__label { font: 400 15px/1 var(--f-display); letter-spacing: .06em; }
 .dex__status { min-height: 1.5em; font-size: 14.5px; font-style: italic; margin: 12px 0; }
 .badges { display: flex; flex-direction: column; gap: 7px; }
 .badge {
@@ -348,48 +354,96 @@ button { font: inherit; color: inherit; }
 .badge[aria-pressed="true"] { background: var(--navy); color: var(--cream); }
 .dex__buttons { display: flex; gap: 10px; margin-top: 16px; }
 
+/* The rack: a teal backboard with chrome shelves. Cans stand on the rail; tags hang under it. */
+.rack-wrap { position: relative; }
 .rack {
+  position: relative; z-index: 1;
   background: var(--teal); background-image: var(--halftone); background-size: 8px 8px;
-  border: var(--ink); border-radius: 12px; box-shadow: var(--shadow); padding: 18px 18px 6px;
+  border: var(--ink); border-radius: 22px; box-shadow: var(--shadow); padding: 26px 30px 10px;
 }
-.shelf { position: relative; padding: 12px 6px 0; margin-bottom: 18px; transition: opacity .25s; }
-.shelf.is-dim { opacity: .3; }
-.shelf__label { position: absolute; left: 6px; top: -4px; font: 700 11px/1 var(--f-mono); letter-spacing: .14em; color: var(--cream); }
-.shelf__row { display: flex; gap: 10px; justify-content: space-between; align-items: flex-end; padding: 12px 6px 0; }
-.shelf--rare .shelf__row { justify-content: space-around; }
-.shelf--legendary .shelf__row { justify-content: center; gap: 60px; background: radial-gradient(ellipse at 50% 0, rgba(255, 238, 170, .45), transparent 70%); }
-.shelf--secret .shelf__row { justify-content: center; }
-.shelf__rail { height: 12px; margin-top: 0; border: 3px solid var(--navy); border-radius: 3px; background: linear-gradient(var(--chrome), #fff 50%, var(--chrome-dark)); }
-.shelf--legendary .shelf__rail { background: var(--red); height: 18px; box-shadow: inset 0 4px 0 rgba(0,0,0,.18); }
+.rack::before, .rack::after {   /* the rack's two chrome uprights */
+  content: ""; position: absolute; top: 14px; bottom: 14px; width: 10px; z-index: -1;
+  background: linear-gradient(90deg, var(--chrome-dark), #fff 45%, var(--chrome)); border: 3px solid var(--navy); border-radius: 5px;
+}
+.rack::before { left: 12px; } .rack::after { right: 12px; }
+.rack__odswell {
+  position: absolute; z-index: 0; right: 8%; top: 0; width: 110px; height: auto;
+  transform: translateY(0); transition: transform .6s cubic-bezier(.3, 1.5, .5, 1);
+}
+.rack-wrap.is-complete .rack__odswell { transform: translateY(-62%) rotate(4deg); }
 
-.slot { display: flex; flex-direction: column; align-items: center; width: 74px; background: none; border: 0; padding: 0; cursor: default; }
-.slot.is-collected { cursor: pointer; }
-.slot .can { width: 52px; transition: transform .15s; }
-.slot.is-collected:hover .can { transform: translateY(-6px); filter: drop-shadow(4px 6px 0 rgba(35,48,74,.6)); }
-.slot__tag {
-  position: relative; margin-top: 16px; width: 74px; padding: 4px 3px; text-align: center;
-  background: var(--cream); border: 2px solid var(--navy); border-radius: 3px;
-  font: 700 9.5px/1.2 var(--f-mono); transform-origin: 50% -14px; min-height: 36px;
+.shelf { --can-h: 74px; position: relative; padding: 20px 0 0; margin-bottom: 18px; transition: opacity .25s; }
+.shelf--uncommon { --can-h: 80px; } .shelf--rare { --can-h: 88px; } .shelf--legendary { --can-h: 98px; } .shelf--secret { --can-h: 92px; }
+.shelf.is-dim { opacity: .3; }
+.shelf__label {
+  position: absolute; left: 8px; top: 0; z-index: 1;
+  font: 700 10.5px/1 var(--f-mono); letter-spacing: .16em; color: var(--navy);
+  background: var(--cream); border: 2px solid var(--navy); border-radius: 3px; padding: 3px 6px 2px;
 }
-.slot__tag::before { content: ""; position: absolute; left: 50%; top: -16px; width: 2px; height: 14px; background: var(--string, var(--navy)); }
-.slot__count { display: inline-block; margin-left: 2px; background: var(--navy); color: var(--cream); padding: 0 3px; border-radius: 2px; }
+.shelf__row { position: relative; display: flex; gap: 8px; justify-content: space-around; align-items: flex-start; padding: 14px 10px 0; }
+.shelf__row::before {    /* the chrome rail the cans stand on */
+  content: ""; position: absolute; left: -6px; right: -6px; top: calc(14px + var(--can-h)); height: 13px;
+  border: 3px solid var(--navy); border-radius: 4px; background: linear-gradient(#fff, var(--chrome) 45%, var(--chrome-dark));
+}
+.shelf--common .shelf__row { justify-content: space-between; }
+.shelf--legendary .shelf__row { justify-content: center; gap: 70px; }
+.shelf--legendary .shelf__row::before {   /* red velvet plinth */
+  left: 16%; right: 16%; height: 20px; border-radius: 6px;
+  background: radial-gradient(rgba(0,0,0,.18) 1px, transparent 1.5px) 0 0 / 5px 5px, linear-gradient(#e2473b, #a4241c);
+}
+.shelf--legendary::before {    /* the spotlight */
+  content: ""; position: absolute; left: 50%; top: -6px; width: 72%; height: calc(var(--can-h) + 40px); transform: translateX(-50%);
+  background: radial-gradient(ellipse 50% 100% at 50% 0, rgba(255, 240, 180, .55), rgba(255, 240, 180, .18) 60%, transparent 75%);
+  clip-path: polygon(38% 0, 62% 0, 100% 100%, 0 100%); pointer-events: none;
+}
+.shelf--secret .shelf__row { justify-content: center; }
+
+.slot { position: relative; display: flex; flex-direction: column; align-items: center; width: 86px; background: none; border: 0; padding: 0; cursor: default; }
+.slot.is-collected { cursor: pointer; }
+.slot .can { height: var(--can-h); width: auto; transition: transform .15s; }
+.slot.is-collected:hover .can { transform: translateY(-6px); filter: drop-shadow(4px 6px 0 rgba(35,48,74,.55)); }
+.slot.is-collected:hover .can--common .can__art { transform: rotate(-6deg); }
+.slot__tag {
+  position: relative; margin-top: 30px; width: 86px; padding: 4px 4px 5px; text-align: center;
+  background: #F6EDD3; border: 2px solid var(--navy); border-radius: 2px 2px 8px 8px; box-shadow: 2px 2px 0 rgba(35,48,74,.35);
+  font: 400 9px/1.2 var(--f-mono); transform-origin: 50% -16px;
+}
+.slot__tag b { display: block; font-weight: 700; }
+.slot__name { display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
+.slot__tag::before { content: ""; position: absolute; left: 50%; top: -18px; width: 2px; height: 16px; background: var(--string, var(--navy)); }
+.slot__count { display: inline-block; margin-left: 3px; background: var(--navy); color: var(--cream); padding: 0 3px; border-radius: 2px; }
 .slot:not(.is-collected):hover .slot__tag { animation: swing .6s ease-in-out; }
 .slot__new {
-  position: absolute; top: -6px; right: -4px; z-index: 2; width: 34px; height: 34px; display: grid; place-items: center;
-  font: 400 9px/1 var(--f-display); background: var(--butter); color: var(--navy);
+  position: absolute; top: -8px; right: -2px; z-index: 2; width: 38px; height: 38px; display: grid; place-items: center;
+  font: 400 9px/1 var(--f-display); background: var(--butter); color: var(--navy); transform: rotate(12deg);
   clip-path: polygon(50% 0, 61% 18%, 82% 9%, 80% 31%, 100% 39%, 85% 55%, 98% 74%, 76% 78%, 72% 100%, 54% 87%, 36% 100%, 30% 79%, 8% 80%, 16% 60%, 0 44%, 19% 33%, 14% 11%, 36% 17%);
 }
-.slot { position: relative; }
-.slot.is-popping .can { animation: pop .5s cubic-bezier(.3, 1.8, .5, 1); }
-.case {
-  width: 96px; padding: 10px 0 6px; display: flex; justify-content: center;
-  border: 3px solid var(--navy); border-radius: 6px 6px 0 0; background: rgba(201, 206, 210, .35);
-  box-shadow: inset 0 0 0 4px rgba(255,255,255,.4);
+.slot.is-popping .can { animation: pop .5s var(--delay, 0s) cubic-bezier(.3, 1.8, .5, 1) both; }
+.slot.is-popping::after {   /* starburst behind a can the moment it fills in */
+  content: ""; position: absolute; left: 50%; top: calc(var(--can-h) / 2); width: 90px; height: 90px; margin: -45px 0 0 -45px; z-index: -1;
+  background: var(--butter);
+  clip-path: polygon(50% 0, 61% 18%, 82% 9%, 80% 31%, 100% 39%, 85% 55%, 98% 74%, 76% 78%, 72% 100%, 54% 87%, 36% 100%, 30% 79%, 8% 80%, 16% 60%, 0 44%, 19% 33%, 14% 11%, 36% 17%);
+  animation: burst .7s var(--delay, 0s) ease-out both;
 }
+
+/* The Secret Rare's locked chrome case */
+.case {
+  position: relative; height: var(--can-h); aspect-ratio: 1 / 1.05; display: grid; place-items: end center; padding: 6px;
+  border: 3px solid var(--navy); border-radius: 6px;
+  background: linear-gradient(135deg, rgba(255,255,255,.55), rgba(201,206,210,.25) 40%, rgba(255,255,255,.35) 60%, rgba(201,206,210,.3)), #2b3a55;
+  box-shadow: inset 0 0 0 5px var(--chrome), inset 0 0 0 7px var(--navy);
+}
+.case::after {   /* padlock */
+  content: ""; position: absolute; right: -10px; top: 46%; width: 16px; height: 13px; border-radius: 2px;
+  background: var(--butter); border: 2px solid var(--navy);
+  box-shadow: 0 -7px 0 -3px var(--cream), 0 -8px 0 -2px var(--navy);
+}
+.case .can { height: 88%; }
 .slot--secret:not(.is-collected):hover .case { animation: rattle .3s linear 2; }
+.slot--secret:not(.is-collected):hover .glitch-q { animation-duration: .5s; }
 .glitch-q {
-  width: 52px; height: 72px; display: grid; place-items: center; font: 400 40px/1 var(--f-display); color: var(--cream);
-  background: var(--navy); border-radius: 6px; animation: glitch 1.6s steps(1) infinite;
+  width: 62%; height: 80%; align-self: center; display: grid; place-items: center; font: 400 36px/1 var(--f-display); color: var(--cream);
+  text-shadow: 2px 0 #ff2d6f, -2px 0 #2de1ff; animation: glitch 1.6s steps(1) infinite;
 }
 
 /* ---------- Cans (Stage 4 art). Size the .can box; the picture sits on its bottom edge ---------- */
@@ -570,6 +624,49 @@ html.is-inverted { filter: invert(1) hue-rotate(180deg); }
 .fx-jolt { animation: jolt .2s linear; }
 
 /* ---------- Ask-once card ---------- */
+/* =========================================================
+   SPECIMEN CARD (a collected can, opened from the Dex)
+   ========================================================= */
+.specimen-overlay {
+  position: fixed; inset: 0; z-index: 60; display: flex; align-items: center; justify-content: flex-end; padding: 20px clamp(12px, 5vw, 70px);
+  background: rgba(35, 48, 74, .82) radial-gradient(rgba(242,232,208,.12) 1.4px, transparent 1.8px) 0 0 / 9px 9px;
+  animation: fade-in .2s ease-out;
+}
+.specimen {
+  position: relative; width: min(720px, 100%); max-height: calc(100vh - 40px); overflow: auto;
+  background: var(--cream) url("../img/texture/paper.webp") 0 0 / 640px; border: var(--ink); border-radius: 6px; box-shadow: 10px 10px 0 rgba(0,0,0,.35);
+  padding: 18px 22px 18px; animation: slide-in .45s cubic-bezier(.3, 1.3, .5, 1);
+}
+.specimen:focus { outline: none; }
+.specimen__band { background: var(--tier); border: 3px solid var(--navy); padding: 10px 14px 8px; }
+.specimen__tier { margin: 0; text-align: center; font: 400 clamp(26px, 4vw, 38px)/1 var(--f-display); letter-spacing: .05em; color: var(--cream); -webkit-text-stroke: 2px var(--navy); paint-order: stroke fill; }
+.specimen--legendary .specimen__tier, .specimen--common .specimen__tier { color: var(--navy); -webkit-text-stroke: 0; }
+.specimen--secret .specimen__tier { animation: glitch 1.6s steps(1) infinite; }
+.specimen__body { display: grid; grid-template-columns: minmax(0, 42%) minmax(0, 1fr); gap: 22px; margin-top: 16px; }
+.specimen__can {
+  position: relative; display: grid; place-items: center; min-height: 260px; padding: 20px;
+  background: var(--teal) radial-gradient(rgba(35,48,74,.18) 1.2px, transparent 1.6px) 0 0 / 8px 8px; border: 3px solid var(--navy);
+}
+.specimen--rare .specimen__can { background-color: #1f2a40; }
+.specimen--legendary .specimen__can { background-color: #2c3550; }
+.specimen--secret .specimen__can { background-color: #111; }
+.specimen__canslot .can { height: 210px; width: auto; }
+.specimen__canslot .can--flat { height: 180px; }
+.specimen.is-playing .specimen__canslot .can { animation: drop-in .5s cubic-bezier(.3, 1.6, .5, 1) both; }
+.specimen--common.is-playing .specimen__canslot .can { animation: drop-in .5s cubic-bezier(.3, 1.6, .5, 1) both, settle .4s .5s ease-out forwards; }
+.specimen__stamp { left: 12%; top: 40%; }
+.specimen__text { font: 400 15px/1.4 var(--f-mono); }
+.specimen__text p { margin: 0; }
+.specimen__no { font-weight: 700; }
+.specimen__name { margin: 2px 0 6px; font: 700 19px/1.25 var(--f-mono); }
+.specimen__dex { margin-top: 12px !important; font-size: 14.5px; line-height: 1.5; min-height: 4.5em; }
+.specimen__prov { margin: 16px 0 0; transform: rotate(-.6deg); background: #fbf5e6; box-shadow: 3px 3px 0 rgba(35,48,74,.3); }
+.specimen__actions { display: flex; align-items: center; gap: 18px; margin-top: 18px; flex-wrap: wrap; }
+.specimen__close { background: none; border: 0; padding: 4px 2px; cursor: pointer; font: 400 26px/1 var(--f-script); text-decoration: underline; text-underline-offset: 4px; }
+.specimen__hint { margin-left: auto; font: 400 12px/1 var(--f-mono); opacity: .7; }
+.specimen__fx { position: absolute; inset: 0; pointer-events: none; overflow: hidden; z-index: -1; }
+.specimen__fx .rays { opacity: .35; }
+
 .confirm { position: fixed; inset: 0; z-index: 80; display: grid; place-items: center; padding: 16px; background: rgba(35,48,74,.7); }
 .confirm[hidden] { display: none; }
 .confirm__card { width: min(420px, 100%); background: var(--cream); border: var(--ink); box-shadow: var(--shadow); padding: 22px; border-radius: 6px; }
@@ -611,6 +708,10 @@ html.is-inverted { filter: invert(1) hue-rotate(180deg); }
 @keyframes roll { from { transform: translateY(-40%); opacity: .2; } }
 @keyframes swing { 25% { transform: rotate(9deg); } 60% { transform: rotate(-6deg); } }
 @keyframes pop { 0% { transform: scale(.2); } 100% { transform: scale(1); } }
+@keyframes slide-in { from { transform: translateX(110%) rotate(4deg); } }
+@keyframes drop-in { from { transform: translateY(-30px) scale(.7); opacity: 0; } }
+@keyframes settle { to { transform: rotate(-4deg); } }
+@keyframes burst { 0% { transform: scale(.2) rotate(0); opacity: 1; } 100% { transform: scale(1.3) rotate(40deg); opacity: 0; } }
 @keyframes rattle { 25% { transform: translateX(-2px) rotate(-1deg); } 75% { transform: translateX(2px) rotate(1deg); } }
 
 /* =========================================================
@@ -643,7 +744,12 @@ html.is-inverted { filter: invert(1) hue-rotate(180deg); }
   .ticket__canslot .can { width: 78px; }
   .ticket__dex { grid-column: 1 / -1; }
   .ticket__tier { font-size: 28px; }
-  .slot { width: 64px; } .slot__tag { width: 64px; }
+  .slot { width: 66px; } .slot__tag { width: 66px; font-size: 8.5px; }
+  .rack { padding-inline: 18px; }
+  .specimen__body { grid-template-columns: 1fr; }
+  .specimen__can { min-height: 200px; }
+  .specimen__canslot .can { height: 160px; }
+  .specimen__hint { display: none; }
 }
 
 /* =========================================================

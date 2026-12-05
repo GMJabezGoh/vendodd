@@ -383,12 +383,5 @@ window.VendoddMachine = (function () {
 
   setStep(1);
 
-  /* opened from the Dex: replay a collected can on the ticket */
-  function showSpecimen(can) {
-    if (state === "busy" || !overlay.hidden) return;
-    runId++;
-    openTicket(can, null, "view");
-  }
-
-  return { showSpecimen: showSpecimen };
+  return {};
 })();

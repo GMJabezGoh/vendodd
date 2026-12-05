@@ -1,7 +1,7 @@
 /*
- * The Can Dex: a working placeholder of Dex A, "The Display Rack".
+ * The Can Dex: Dex A, "The Display Rack".
  * Shelves step down by tier. Pulls (and Reveal all) fill it; Reset all empties it.
- * The full rack art and the specimen card come in the Dex's own stage.
+ * Clicking a collected can opens its specimen card (js/specimen.js).
  */
 window.VendoddDex = (function () {
   var V = window.VENDODD, S = window.VendoddStore, Art = window.VendoddArt;
@@ -56,8 +56,10 @@ window.VendoddDex = (function () {
     tag.className = "slot__tag";
     tag.style.setProperty("--string", V.tier(c.tier).colour);
     var label = have ? c.name : (c.tier === "secret" ? "[WITHHELD]" : "???");
-    tag.textContent = "No. " + pad(c.no) + " · " + label;
-    if (n > 1) { var x = document.createElement("span"); x.className = "slot__count"; x.textContent = "×" + n; tag.appendChild(x); }
+    var no = document.createElement("b"); no.textContent = "No. " + pad(c.no);
+    if (n > 1) { var x = document.createElement("span"); x.className = "slot__count"; x.textContent = "×" + n; no.appendChild(x); }
+    var nm = document.createElement("span"); nm.className = "slot__name"; nm.textContent = label;
+    tag.appendChild(no); tag.appendChild(nm);
     slot.appendChild(tag);
 
     if (have && S.isFresh(c.no)) { var nw = document.createElement("span"); nw.className = "slot__new"; nw.textContent = "NEW!"; slot.appendChild(nw); }
@@ -66,13 +68,14 @@ window.VendoddDex = (function () {
     slot.addEventListener("click", function () {
       if (!S.count(c.no)) return;
       S.seen(c.no);
-      window.VendoddMachine.showSpecimen(c);
+      window.VendoddSpecimen.open(c);
     });
     return slot;
   }
 
   function render(popNo) {
     rack.innerHTML = "";
+    var n = 0;
     V.tiers.forEach(function (t) {
       var shelf = document.createElement("div");
       shelf.className = "shelf shelf--" + t.id + (filter && filter !== t.id ? " is-dim" : "");
@@ -82,11 +85,13 @@ window.VendoddDex = (function () {
       var row = document.createElement("div"); row.className = "shelf__row";
       t.cans.forEach(function (c) {
         var s = slotFor(c);
-        if (popNo === c.no || popNo === "all") s.classList.add("is-popping");
+        if (popNo === c.no || (popNo === "all" && S.count(c.no))) {
+          s.classList.add("is-popping");
+          if (popNo === "all") s.style.setProperty("--delay", (n++ * 70) + "ms");   // one cascade, shelf by shelf
+        }
         row.appendChild(s);
       });
-      var rail = document.createElement("div"); rail.className = "shelf__rail";
-      shelf.appendChild(lab); shelf.appendChild(row); shelf.appendChild(rail);
+      shelf.appendChild(lab); shelf.appendChild(row);
       rack.appendChild(shelf);
     });
 
@@ -95,6 +100,7 @@ window.VendoddDex = (function () {
     if (got !== lastCollected && lastCollected >= 0) { odo.classList.remove("is-rolling"); void odo.offsetWidth; odo.classList.add("is-rolling"); }
     lastCollected = got;
     counts.forEach(function (el) { el.textContent = got; });
+    rack.parentNode.classList.toggle("is-complete", got === V.cans.length);
     status.textContent = got === 0 ? "Your Dex is empty. Statistically, that's the most common result of all."
       : got === V.cans.length ? "21 / 21. You collected them all. Mr. Odswell has been informed. He is raising a can."
       : "";
