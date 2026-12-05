@@ -323,7 +323,6 @@ Full layouts, copy and mockup prompts are in `stage2b-section-designs.md` in the
   - a paper **shipping label** carrying the founding paragraphs
   - a red **customs stamp**, with the date redacted
   - a **manifest clipboard** on a nail, holding "Questions We Have Been Asked"
-  - an **inspection tag**, ticked by staff and signed "FINAL GRADE: V.O."
 - **The header** sits on the right: kicker, "OUR STORY", script line and the brush-script pull-quote.
 - **Hovering the lid** lifts it a crack, and Mr. Odswell's toasting photo peeks out of the straw.
 - **Keep the crate's tags visually different** from the map's luggage tags.
