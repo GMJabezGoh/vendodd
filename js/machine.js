@@ -64,6 +64,7 @@ window.VendoddMachine = (function () {
     state = "coined";
     coinBtn.classList.remove("is-dropping"); void coinBtn.offsetWidth; coinBtn.classList.add("is-dropping");
     setStep(2);
+    setTimeout(function () { sound("clunk"); }, reduce.matches ? 0 : 380);
     say("Dime in. Now yank the lever.");
     return wait(550);
   }
@@ -270,7 +271,10 @@ window.VendoddMachine = (function () {
   }
   function jolt() { bump("fx-jolt"); }
 
+  function sound(name) { if (window.VendoddSound) window.VendoddSound.play(name); }
+
   function clink() {
+    sound("clink");
     odswell.classList.remove("is-clinking"); void odswell.offsetWidth; odswell.classList.add("is-clinking");
     setTimeout(function () { odswell.classList.remove("is-clinking"); }, 1000);
   }

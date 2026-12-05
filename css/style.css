@@ -52,13 +52,6 @@ button { font: inherit; color: inherit; }
 .skip:focus { left: 8px; }
 .redact { background: var(--navy); color: var(--navy); border-radius: 1px; letter-spacing: -1px; user-select: none; }
 
-/* Placeholder tags: small, so Jabez can see which pieces become art in Stage 4 */
-.ph-tag {
-  position: absolute; z-index: 5; top: -10px; left: 6px;
-  font: 700 10px/1 var(--f-mono); letter-spacing: .04em;
-  background: var(--cream); border: 1.5px dashed var(--navy); padding: 3px 5px; color: var(--navy);
-  pointer-events: none; white-space: nowrap;
-}
 
 /* ---------- Wordmark (placeholder for the SVG/PNG wordmark) ---------- */
 .wordmark {
@@ -637,24 +630,6 @@ button { font: inherit; color: inherit; }
   animation: radar 1s linear infinite;
 }
 
-/* ---------- Footer (stub of the Kick Plate) ---------- */
-.kickplate {
-  display: grid; grid-template-columns: auto 1fr auto; gap: 24px; align-items: center;
-  padding: 34px clamp(16px, 4vw, 48px) 18px; background: var(--red); color: var(--cream);
-  border-top: var(--ink);
-  box-shadow: inset 0 12px 0 var(--chrome), inset 0 15px 0 var(--navy);
-}
-.kickplate__left p { margin: 6px 0 0; font: 700 13px/1 var(--f-mono); letter-spacing: .12em; }
-.kickplate__plate {
-  justify-self: center; display: flex; flex-wrap: wrap; gap: 6px 18px; justify-content: center;
-  background: linear-gradient(var(--chrome), #f2f3f4 50%, var(--chrome-dark)); color: var(--navy);
-  border: 3px solid var(--navy); border-radius: 6px; padding: 12px 18px; font: 700 13px/1.2 var(--f-body);
-}
-.kickplate__plate p { width: 100%; margin: 4px 0 0; text-align: center; font: 400 12px/1.2 var(--f-mono); }
-.kickplate__back { font: 400 14px/1 var(--f-display); text-decoration: none; }
-.kickplate__strip { grid-column: 1 / -1; margin: 8px 0 0; font: 400 12px/1.4 var(--f-mono); opacity: .9; }
-.kickplate .redact { background: var(--cream); color: var(--cream); }
-
 /* =========================================================
    THE DISPENSING TICKET
    ========================================================= */
@@ -945,6 +920,128 @@ html.is-inverted { filter: invert(1) hue-rotate(180deg); }
 /* =========================================================
    REDUCED MOTION: effects become fades; tier colour and text still tell the rarity
    ========================================================= */
+/* =====================================================================
+   FOOTER: THE KICK PLATE. The Machine's feet: red enamel, chrome, rivets.
+   ===================================================================== */
+.kickplate { position: relative; margin-top: 40px; border-top: var(--ink); background: var(--red); color: var(--cream); }
+.kickplate::before, .kickplate::after {
+  content: ""; position: absolute; left: 0; right: 0; height: 12px; border-block: 3px solid var(--navy);
+  background: linear-gradient(var(--chrome), #fff 45%, var(--chrome-dark));
+}
+.kickplate::before { top: 14px; }
+.kickplate::after { top: 34px; height: 6px; border-width: 2px; }
+.kickplate__band {
+  position: relative; max-width: 1240px; margin: 0 auto; padding: 72px 28px 40px;
+  display: grid; grid-template-columns: 1fr minmax(0, 1.9fr) 1fr; gap: 32px; align-items: center;
+  background-image: var(--halftone); background-size: 7px 7px;
+}
+.kickplate__left { display: grid; justify-items: start; gap: 10px; }
+.kickplate__mark { font-size: clamp(30px, 3.2vw, 44px); text-shadow: 3px 3px 0 var(--navy); }
+.kickplate__est { margin: 0; font: 700 13px/1.2 var(--f-mono); letter-spacing: .12em; }
+.redact--cream { background: var(--cream); color: var(--cream); }
+.kickplate__stamp {
+  display: block; width: 104px; aspect-ratio: 1; margin-top: 6px; transform: rotate(-12deg); opacity: .92;
+  background: var(--cream); -webkit-mask: url("../img/brand/stamp.webp") center / contain no-repeat; mask: url("../img/brand/stamp.webp") center / contain no-repeat;
+}
+
+/* the service plate */
+.plate {
+  position: relative; display: grid; grid-template-columns: auto 1fr; gap: 26px; padding: 26px 30px;
+  background: linear-gradient(160deg, #f4f6f7, var(--chrome) 45%, var(--chrome-dark));
+  border: var(--ink); border-radius: 10px; box-shadow: var(--shadow); color: var(--navy); font-family: var(--f-mono);
+}
+.rivet { position: absolute; width: 10px; height: 10px; border-radius: 50%; border: 2px solid var(--navy); background: radial-gradient(circle at 35% 35%, #fff, var(--chrome-dark)); }
+.rivet--tl { top: 8px; left: 8px; } .rivet--tr { top: 8px; right: 8px; } .rivet--bl { bottom: 8px; left: 8px; } .rivet--br { bottom: 8px; right: 8px; }
+.plate__col { display: grid; align-content: start; gap: 5px; }
+.plate__head { margin: 0 0 4px; font: 700 11px/1 var(--f-mono); letter-spacing: .18em; opacity: .7; }
+.plate__head--office { margin-top: 12px; }
+.plate__col a { color: var(--navy); font-weight: 700; text-decoration: none; font-size: 15px; }
+.plate__col a:hover, .plate__col a:focus-visible { text-decoration: underline; text-decoration-thickness: 2px; }
+.plate__office { margin: 0; font-size: 13px; line-height: 1.35; max-width: 18ch; }
+
+/* the complaints slip, its slot and the receipt that comes back */
+.complaints { position: relative; min-width: 0; }
+.slip {
+  position: relative; z-index: 1; display: grid; gap: 8px; padding: 12px 14px 14px; transform-origin: 50% 100%;
+  background: #fffaf0 repeating-linear-gradient(transparent 0 21px, rgba(47,127,208,.28) 21px 22px);
+  background-position: 0 30px; border: 2px solid var(--navy); box-shadow: var(--shadow-sm); transform: rotate(-1deg);
+}
+.slip__label { font: 700 12px/1 var(--f-mono); letter-spacing: .16em; color: var(--red); }
+.slip__field {
+  width: 100%; resize: none; border: 0; background: transparent; color: var(--navy);
+  font: 400 14px/22px var(--f-mono); padding: 0;
+}
+.slip__field::placeholder { color: rgba(35,48,74,.55); }
+.slip__field:focus { outline: 2px dashed var(--teal); outline-offset: 3px; }
+.slip__btn {
+  justify-self: end; padding: 7px 12px; cursor: pointer; color: var(--navy);
+  font: 700 12px/1 var(--f-mono); letter-spacing: .1em;
+  background: linear-gradient(#fff, var(--chrome) 45%, var(--chrome-dark)); border: 3px solid var(--navy); border-radius: 4px; box-shadow: var(--shadow-sm);
+}
+.slip__btn:active { transform: translate(2px, 2px); box-shadow: 1px 1px 0 var(--navy); }
+.slip.is-posting { animation: post-slip .9s ease-in both; pointer-events: none; }
+.complaints__slot { display: grid; place-items: center; height: 26px; margin-top: 10px; }
+.complaints__slot span { width: 62%; height: 9px; border-radius: 5px; background: var(--navy); box-shadow: inset 0 3px 0 #0e1422, 0 2px 0 #fff; }
+.receipt {
+  position: relative; z-index: 2; width: min(92%, 300px); margin: -8px auto 8px; padding: 12px 34px 40px 14px;
+  background: #fffdf6; border: 2px solid var(--navy); box-shadow: var(--shadow-sm);
+  font: 400 13px/1.4 var(--f-mono); color: var(--navy); transform: translateY(-30px); clip-path: inset(0 0 100% 0);
+}
+.receipt::after { content: ""; position: absolute; left: -2px; right: -2px; bottom: -8px; height: 8px; background: conic-gradient(from 135deg at 50% 0, #fffdf6 90deg, transparent 0) 0 0 / 12px 8px; }
+.receipt.is-out { animation: receipt-out .5s cubic-bezier(.2,.9,.3,1.2) forwards; }
+.receipt p { margin: 0; }
+.receipt__stamp {
+  position: absolute; right: 18px; bottom: 8px; padding: 2px 8px; border: 3px solid var(--red); border-radius: 4px;
+  color: var(--red); font: 400 15px/1 var(--f-display); letter-spacing: .06em; transform: rotate(-14deg); opacity: 0;
+}
+.receipt.is-out .receipt__stamp { animation: stamp-land .3s .45s ease-out forwards; }
+.receipt__close { position: absolute; top: 4px; right: 6px; border: 0; background: none; font: 700 16px/1 var(--f-mono); color: var(--navy); cursor: pointer; padding: 2px 4px; }
+
+/* the sound rocker and the saluting Can-Odd */
+.kickplate__right { display: grid; justify-items: end; gap: 18px; }
+.rocker { display: grid; justify-items: center; gap: 6px; padding: 0; background: none; border: 0; cursor: pointer; color: var(--cream); font: 700 11px/1 var(--f-mono); letter-spacing: .18em; }
+.rocker__body {
+  position: relative; display: grid; grid-template-columns: 1fr 1fr; width: 92px; height: 38px; overflow: hidden;
+  border: 3px solid var(--navy); border-radius: 7px; box-shadow: var(--shadow-sm); background: var(--navy);
+}
+.rocker__body span { display: grid; place-items: center; color: var(--navy); font: 700 12px/1 var(--f-mono); transition: transform .15s, background .15s; }
+.rocker__off { background: linear-gradient(#fff, var(--chrome) 60%, var(--chrome-dark)); transform: translateY(2px); }
+.rocker__on { background: linear-gradient(var(--chrome-dark), var(--chrome)); }
+.rocker[aria-checked="true"] .rocker__off { background: linear-gradient(var(--chrome-dark), var(--chrome)); transform: none; }
+.rocker[aria-checked="true"] .rocker__on { background: linear-gradient(#fff, var(--butter) 60%, #d9a52f); transform: translateY(2px); }
+.rocker.is-squash .rocker__body { animation: squash .22s ease-out; }
+.rocker:focus-visible .rocker__body { outline: 3px dashed var(--cream); outline-offset: 3px; }
+.kickplate__back { display: grid; justify-items: center; gap: 4px; color: var(--cream); text-decoration: none; font: 700 13px/1.2 var(--f-mono); }
+.kickplate__back img { width: 92px; height: auto; transform-origin: 50% 90%; filter: drop-shadow(3px 3px 0 var(--navy)); }
+.kickplate__back:hover img, .kickplate__back:focus-visible img { animation: salute .6s ease-in-out; }
+.kickplate__back:hover span, .kickplate__back:focus-visible span { text-decoration: underline; }
+
+.kickplate__strip {
+  margin: 0; padding: 10px 20px; background: var(--navy); color: var(--cream); text-align: center;
+  font: 400 11px/1.5 var(--f-mono); letter-spacing: .03em;
+}
+.redact--strip { background: var(--cream); color: var(--cream); }
+
+@keyframes post-slip {
+  0% { transform: rotate(-1deg); }
+  35% { transform: rotate(0) scaleY(.5); }
+  100% { transform: translateY(70%) scaleY(.08) scaleX(.6); opacity: 0; }
+}
+@keyframes receipt-out { from { clip-path: inset(0 0 100% 0); transform: translateY(-30px) rotate(0); } to { clip-path: inset(0 0 -12px 0); transform: translateY(0) rotate(1.5deg); } }
+@keyframes stamp-land { from { opacity: 0; transform: rotate(-14deg) scale(1.8); } to { opacity: .9; transform: rotate(-14deg) scale(1); } }
+@keyframes squash { 50% { transform: scale(1.06, .9); } }
+@keyframes salute { 30% { transform: rotate(-8deg) translateY(-4px); } 60% { transform: rotate(4deg); } }
+
+@media (max-width: 900px) {
+  .kickplate__band { grid-template-columns: 1fr 1fr; }
+  .plate { grid-column: 1 / -1; grid-row: 2; }
+}
+@media (max-width: 560px) {
+  .kickplate__band { padding: 64px 16px 72px; gap: 24px; }
+  .plate { grid-template-columns: 1fr; padding: 22px 18px; }
+  .kickplate__stamp { width: 80px; }
+}
+
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
   *, *::before, *::after { animation-duration: .01ms !important; animation-iteration-count: 1 !important; transition-duration: .01ms !important; }

@@ -280,18 +280,53 @@
     </section>
   </main>
 
-  <!-- ===================== FOOTER (stub of the Kick Plate) ===================== -->
+  <!-- ===================== FOOTER: THE KICK PLATE ===================== -->
   <footer class="kickplate">
-    <div class="kickplate__left">
-      <span class="wordmark wordmark--cream" aria-hidden="true">VENDODD</span>
-      <p>EST. <span class="redact">████</span> · SERVED BLIND</p>
+    <div class="kickplate__band">
+      <div class="kickplate__left">
+        <span class="wordmark wordmark--cream kickplate__mark">VENDODD</span>
+        <p class="kickplate__est">EST. <span class="redact redact--cream">████</span> · SERVED BLIND</p>
+        <span class="kickplate__stamp" role="img" aria-label="Authentic Vendodd Corporation stamp"></span>
+      </div>
+
+      <div class="plate">
+        <i class="rivet rivet--tl"></i><i class="rivet rivet--tr"></i><i class="rivet rivet--bl"></i><i class="rivet rivet--br"></i>
+        <nav class="plate__col" aria-label="Footer">
+          <p class="plate__head">SERVICE</p>
+          <a href="#machine">The Machine</a>
+          <a href="#dex">Can Dex</a>
+          <a href="#story">Our Story</a>
+          <a href="#find">Find a Machine</a>
+          <p class="plate__head plate__head--office">HEAD OFFICE</p>
+          <p class="plate__office">Warehouse Row, The Port (name disputed).</p>
+        </nav>
+        <div class="complaints" data-complaints>
+          <form class="slip" data-slip>
+            <label class="slip__label" for="complaint">CUSTOMER COMPLAINTS</label>
+            <textarea class="slip__field" id="complaint" rows="3" placeholder="Describe your complaint in full." data-slip-field></textarea>
+            <button class="slip__btn" type="submit">INSERT COMPLAINT</button>
+          </form>
+          <div class="complaints__slot" aria-hidden="true"><span></span></div>
+          <div class="receipt" data-receipt role="status" aria-live="polite" hidden>
+            <p data-receipt-text></p>
+            <span class="receipt__stamp" aria-hidden="true">FILED</span>
+            <button class="receipt__close" type="button" data-receipt-close aria-label="Close receipt">×</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="kickplate__right">
+        <button class="rocker" type="button" role="switch" aria-checked="false" data-sound>
+          <span class="rocker__label">SOUND</span>
+          <span class="rocker__body"><span class="rocker__off">OFF</span><span class="rocker__on">ON</span></span>
+        </button>
+        <a class="kickplate__back" href="#machine">
+          <img src="img/cando/cando-salute.webp" alt="" width="392" height="520" loading="lazy" decoding="async" draggable="false">
+          <span>Back to the Machine ↑</span>
+        </a>
+      </div>
     </div>
-    <nav class="kickplate__plate" aria-label="Footer">
-      <a href="#machine">The Machine</a><a href="#dex">Can Dex</a><a href="#story">Our Story</a><a href="#find">Find a Machine</a>
-      <p>Head office: Warehouse Row, The Port (name disputed)</p>
-    </nav>
-    <a class="kickplate__back" href="#machine">Back to the Machine ↑</a>
-    <p class="kickplate__strip">© <span class="redact">████</span> Vendodd Corporation. Vendodd is a fictional company. No real cans were dispensed in the making of this website.</p>
+    <p class="kickplate__strip">© <span class="redact redact--strip">████</span> Vendodd Corporation. Vendodd is a fictional company. All cans, brands and people on this site are made up. No cans were opened in the making of this website.</p>
   </footer>
 
   <!-- ===================== THE DISPENSING TICKET (pull reveal) ===================== -->
@@ -391,5 +426,7 @@
   <script src="js/specimen.js"></script>
   <script src="js/story.js"></script>
   <script src="js/map.js"></script>
+  <script src="js/sound.js"></script>
+  <script src="js/footer.js"></script>
 </body>
 </html>
