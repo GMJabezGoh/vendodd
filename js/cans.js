@@ -3,7 +3,7 @@
  * Source of truth is BRAND.md sections 4 and 5. If a can or a rate changes there, change it here.
  *
  * odds: the tier's chance per pull, in percent. A can's own chance is odds / count.
- * image: where the Stage 4 can PNG will live. Until it exists, the site draws a placeholder can.
+ * image: the can's picture (Stage 4 art, see img/README.md).
  */
 window.VENDODD = (function () {
   var tiers = [
@@ -107,7 +107,7 @@ window.VENDODD = (function () {
     var t = tierById[c.tier];
     c.chance = t.perCan;                       // percent, per pull
     c.oneIn = Math.round(100 / t.perCan);      // "1 in N chance"
-    c.image = "img/cans/can-" + String(c.no).padStart(2, "0") + ".png";
+    c.image = "img/cans/can-" + String(c.no).padStart(2, "0") + ".webp";
   });
 
   /* One pull: pick a tier by its odds, then a can in that tier evenly. No pity rule. */

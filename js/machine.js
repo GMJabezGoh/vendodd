@@ -249,7 +249,8 @@ window.VendoddMachine = (function () {
   /* ---------- tier effects ---------- */
   function playEffect(can, canEl) {
     var tier = can.tier;
-    if (tier === "uncommon") { canEl.classList.add("fx-shine"); }
+    canEl.classList.add("fx-" + tier);
+    if (tier === "uncommon" || tier === "legendary") canEl.classList.add("fx-shine");
     if (tier === "rare") {
       t.rare.classList.add("is-on");
       jolt();
