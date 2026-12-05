@@ -64,7 +64,7 @@ window.VendoddMachine = (function () {
     state = "coined";
     coinBtn.classList.remove("is-dropping"); void coinBtn.offsetWidth; coinBtn.classList.add("is-dropping");
     setStep(2);
-    setTimeout(function () { sound("clunk"); }, reduce.matches ? 0 : 380);
+    sound("coin");
     say("Dime in. Now yank the lever.");
     return wait(550);
   }
@@ -75,6 +75,7 @@ window.VendoddMachine = (function () {
     state = "busy";
     setStep(3);
     lever.classList.add("is-pulled");
+    sound("lever");
     var can = V.roll();
     var result = S.addPull(can.no);
     runPull(can, result);
@@ -90,6 +91,7 @@ window.VendoddMachine = (function () {
     // the can drops into the chute, behind the lip
     chuteCan.innerHTML = ""; chuteCan.appendChild(Art.can(can));
     chuteCan.style.opacity = "1";
+    setTimeout(function () { sound("drop"); }, reduce.matches ? 0 : 380);
     if (!reduce.matches) {
       chuteCan.animate([
         { transform: "translate(-50%, -170%)" },
@@ -118,6 +120,7 @@ window.VendoddMachine = (function () {
     var cd = document.createElement("div"); cd.className = "countdown";
     fxPage.appendChild(st); fxPage.appendChild(cd);
     machine.classList.add("is-flicker");
+    sound("static");
     var words = ["T-3 ·· ksssh", "T-2 ·· ksh", "T-1 ·· ·", "ksssssh"];
     for (var i = 0; i < words.length; i++) {
       cd.textContent = words[i];
@@ -166,6 +169,7 @@ window.VendoddMachine = (function () {
 
     // print: the ticket feeds up out of the slot
     ticket.classList.add("is-printing");
+    sound("print");
     jolt();
     await wait(1000);
     if (id !== runId) return;
@@ -250,6 +254,7 @@ window.VendoddMachine = (function () {
   function playEffect(can, canEl) {
     var tier = can.tier;
     canEl.classList.add("fx-" + tier);
+    sound("reveal-" + tier);
     if (tier === "uncommon" || tier === "legendary") canEl.classList.add("fx-shine");
     if (tier === "rare") {
       t.rare.classList.add("is-on");
@@ -301,6 +306,7 @@ window.VendoddMachine = (function () {
     if (!reduce.matches) {
       ticket.style.transform = "";
       ticket.classList.add("is-tearing");
+      sound("tear");
       await wait(420);
     }
     overlay.hidden = true;

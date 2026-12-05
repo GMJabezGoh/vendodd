@@ -30,7 +30,7 @@
     receipt.hidden = true;
     receipt.classList.remove("is-out");
     slip.classList.add("is-posting");
-    S.play("zzzt");
+    S.play("shred");
     later(900).then(function () {
       field.value = "";
       receiptText.innerHTML = empty
@@ -40,9 +40,10 @@
       receipt.hidden = false;
       void receipt.offsetWidth;
       receipt.classList.add("is-out");
+      S.play("receipt");
+      setTimeout(function () { S.play("stamp"); }, reduce.matches ? 0 : 480);
       return later(500);
     }).then(function () {
-      S.play("clunk");
       slip.classList.remove("is-posting");
       busy = false;
     });
