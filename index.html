@@ -1,0 +1,432 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>VENDODD · CAN you collect them all?</title>
+  <meta name="description" content="Vendodd runs blind-pull vending Machines stocked with canned food from all over the world. Try the demonstration model.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..800&family=Courier+Prime:wght@400;700&family=Rammetto+One&family=Yellowtail&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <a class="skip" href="#machine">Skip to the Machine</a>
+
+  <!-- ===================== TOP BAR ===================== -->
+  <header class="topbar">
+    <a class="wordmark" href="#machine" aria-label="VENDODD, back to the Machine"><span aria-hidden="true">VENDODD</span></a>
+    <nav class="jumps" aria-label="Sections">
+      <a href="#machine">The Machine</a>
+      <a href="#dex">Can Dex</a>
+      <a href="#story">Our Story</a>
+      <a href="#find">Find a Machine</a>
+    </nav>
+  </header>
+  <img class="stamp stamp--corner" src="img/brand/stamp.webp" alt="" width="399" height="400" aria-hidden="true">
+
+  <!-- Sticky mini bar: slides down once the hero is out of view -->
+  <nav class="minibar" aria-label="Quick bar" data-minibar>
+    <a class="wordmark wordmark--small" href="#machine" aria-label="VENDODD"><span aria-hidden="true">VENDODD</span></a>
+    <div class="minibar__links">
+      <a href="#machine">The Machine</a>
+      <a href="#dex">Can Dex</a>
+      <a href="#story">Our Story</a>
+      <a href="#find">Find a Machine</a>
+    </div>
+    <a class="minibar__count" href="#dex" aria-label="Cans collected"><span class="mini-can" aria-hidden="true"></span><span data-count>0</span>/21</a>
+    <a class="pill pill--small" href="#machine" data-try>TRY A PULL</a>
+  </nav>
+
+  <main>
+    <!-- ===================== HERO + THE MACHINE ===================== -->
+    <section class="hero" id="machine" aria-label="The Machine">
+      <div class="hero__stage">
+        <div class="halftone-panel" aria-hidden="true"></div>
+
+        <div class="machine" data-machine>
+          <img class="machine__body" src="img/machine/machine-body.webp" width="682" height="1140"
+               alt="The Vendodd Machine: a wide teal and cherry-red 1950s vending cabinet with Can-Odd painted on the door">
+          <span class="machine__mark" aria-hidden="true">VENDODD</span>
+          <div class="guide" aria-label="Rarity guide">
+            <p class="guide__title">RARITY GUIDE</p>
+            <ol class="guide__rows" data-guide></ol>
+            <p class="guide__note">Odds per pull, as required by nobody.</p>
+          </div>
+          <span class="machine__price" aria-hidden="true">10¢</span>
+          <button class="coin-slot" type="button" data-coin aria-label="Step 1: drop a dime in the coin slot">
+            <span class="coin" aria-hidden="true"></span>
+          </button>
+          <button class="lever" type="button" data-lever aria-label="Step 2: yank the lever" disabled>
+            <img src="img/machine/lever.webp" alt="" width="700" height="169" draggable="false">
+          </button>
+          <div class="demo-plate" aria-hidden="true">DEMONSTRATION<br>MODEL</div>
+          <span class="machine__script" aria-hidden="true">10¢</span>
+          <div class="chute" data-chute>
+            <div class="chute__can" data-chute-can></div>
+          </div>
+          <span class="machine__served" aria-hidden="true">SERVED BLIND</span>
+        </div>
+
+        <figure class="odswell" data-odswell>
+          <img src="img/odswell/odswell-toast.webp" width="486" height="1000" alt="Mr. Vancheen Odswell, founder, in a navy double-breasted suit, raising a can to the camera">
+          <span class="odswell__glint" aria-hidden="true"></span>
+        </figure>
+      </div>
+
+      <div class="hero__copy">
+        <h1 class="headline">
+          <span class="headline__can">CAN</span>
+          <span class="headline__script">you collect them all?</span>
+        </h1>
+        <div class="hero__badges" aria-hidden="true">
+          <span class="sparkle sparkle--a"></span><span class="sparkle sparkle--b"></span>
+          <span class="starburst">NEW!</span>
+        </div>
+        <p class="hero__blurb">
+          Vendodd runs blind-pull vending Machines stocked with canned food from all over the world: misspelled knock-offs,
+          regional classics, discontinued oddities and a few things no factory admits to making. You put in a dime.
+          The Machine decides.
+        </p>
+        <p class="hero__blurb hero__blurb--small">This one is a demonstration model. Go on.</p>
+        <button class="pill pill--coin" type="button" data-cta>
+          <span class="pill__coin" aria-hidden="true"></span><span data-cta-label>INSERT COIN</span>
+        </button>
+        <ol class="steps" data-steps>
+          <li class="step" data-step="1"><span class="step__icon"><img src="img/icons/step-1.webp" alt="" width="200" height="199"><span class="step__dot">1</span></span><span>Drop dime</span></li>
+          <li class="step" data-step="2"><span class="step__icon"><img src="img/icons/step-2.webp" alt="" width="200" height="199"><span class="step__dot">2</span></span><span>Yank lever</span></li>
+          <li class="step" data-step="3"><span class="step__icon"><img src="img/icons/step-3.webp" alt="" width="200" height="199"><span class="step__dot">3</span></span><span>Get can!</span></li>
+        </ol>
+        <p class="smallprint">*Simulated pulls. Real odds. This website has never dispensed a can and never will.</p>
+        <p class="sr-only" aria-live="polite" data-status></p>
+      </div>
+
+      <a class="scroll-prompt" href="#dex" aria-label="Scroll down to the Can Dex">
+        <span class="scroll-prompt__cando" data-cando-peek aria-hidden="true"></span>
+        <span class="scroll-prompt__arrow" aria-hidden="true"></span>
+      </a>
+    </section>
+
+    <div class="divider divider--chrome" aria-hidden="true"></div>
+
+    <!-- ===================== THE CAN DEX (working placeholder of Dex A) ===================== -->
+    <section class="section dex" id="dex" aria-labelledby="dex-title">
+      <div class="dex__side">
+        <header class="section__head">
+          <p class="kicker">SECTION 2 · INVENTORY</p>
+          <h2 class="title" id="dex-title">THE CAN DEX</h2>
+          <p class="script">how many have you got?</p>
+        </header>
+        <p class="dex__intro">Every can in circulation, catalogued and shelved. Each simulated pull fills in a shelf, so you can see what a real collection looks like before you go and start one. The ones you haven't got are catalogued too. We're just not showing you.</p>
+        <div class="odometer" aria-live="polite">
+          <span class="odometer__digits" data-odometer>00</span><span class="odometer__of">/ 21</span>
+          <span class="odometer__label">COLLECTED</span>
+        </div>
+        <p class="dex__status" data-dex-status></p>
+        <div class="badges" data-badges role="group" aria-label="Filter shelves by tier"></div>
+        <div class="dex__buttons">
+          <button class="chrome-btn" type="button" data-reveal-all>REVEAL ALL</button>
+          <button class="chrome-btn" type="button" data-reset-all>RESET ALL</button>
+        </div>
+      </div>
+      <div class="rack-wrap">
+        <img class="rack__odswell" src="img/odswell/odswell-toast.webp" alt="" width="486" height="1000" aria-hidden="true">
+        <div class="rack" data-rack></div>
+      </div>
+      <p class="smallprint smallprint--section">*Your collection lives in this browser only and is made of simulated pulls. The real cans are at a Machine near you.</p>
+    </section>
+
+    <div class="divider divider--torn" aria-hidden="true"></div>
+
+    <!-- ===================== OUR STORY: E, "The Crate" ===================== -->
+    <section class="section story" id="story" aria-labelledby="story-title">
+      <div class="crate" data-crate>
+        <div class="crate__scene">
+        <div class="crate__straw">
+          <img class="crate__photo" src="img/story/odswell-photo.webp" width="470" height="640"
+               alt="Black-and-white photograph of Mr. Odswell, grinning, raising a can to the camera">
+        </div>
+        <img class="crate__box" src="img/story/crate.webp" width="1017" height="751" alt="" aria-hidden="true">
+        <button class="crate__lid" type="button" data-crate-lid aria-label="Lift the lid" aria-pressed="false">
+          <img src="img/story/crate-lid.webp" width="1167" height="274" alt="">
+        </button>
+        <p class="crate__stencil crate__stencil--up" aria-hidden="true">THIS WAY UP<br>(PROBABLY)</p>
+        <p class="crate__stencil crate__stencil--fragile" aria-hidden="true">FRAGILE</p>
+        <p class="crate__stencil crate__stencil--contents" aria-hidden="true">CONTENTS: CANS<br>(VARIOUS)</p>
+        </div>
+
+        <article class="crate__label">
+          <img src="img/story/shipping-label.webp" width="1000" height="758" alt="" aria-hidden="true">
+          <div class="crate__label-text">
+            <p class="crate__label-head">SHIPPING LABEL · FROM: WAREHOUSE ROW · TO: YOU</p>
+            <p>In <span class="redact" title="Redacted">████</span>, Mr. Vancheen Odswell bought a sealed warehouse at auction in a port town nobody can agree on the name of. He didn't look inside before he bought it.</p>
+            <p>He looked afterwards. It was full of crates, and the crates were full of cans: knock-offs, proper brands, flavours discontinued decades earlier, and a few things no factory admits to making. His new staff opened every crate and inspected every can, and Mr. Odswell gave each one its final grade. Then he put them all in one vending machine and sold them blind. The queue went round the block.</p>
+            <p>Vendodd has been buying crates ever since. The Inspection Department opens them; Mr. Odswell still has the final say. Where the crates come from is a trade secret. Where the cans go is up to the Machine.</p>
+          </div>
+          <span class="customs" aria-label="Customs stamp, date redacted"><b>CUSTOMS</b><span>INSPECTED</span><i class="redact">████</i></span>
+        </article>
+
+        <article class="crate__clip" aria-labelledby="faq-title">
+          <span class="crate__nail" aria-hidden="true"></span>
+          <img src="img/story/clipboard.webp" width="543" height="800" alt="" aria-hidden="true">
+          <div class="crate__clip-text">
+            <h3 id="faq-title">Questions We Have Been Asked</h3>
+            <dl>
+              <dt>Where do the cans come from?</dt><dd>Crates, mostly.</dd>
+              <dt>Who decides what's rare?</dt><dd>Our Inspection Department. Mr. Odswell has the final say. He has never been overruled.</dd>
+              <dt>What's in Mr. Odswell's can?</dt><dd>Next question.</dd>
+              <dt>Is it safe?</dt><dd>Every can is sealed. That's all we're prepared to say.</dd>
+              <dt>Is the Machine on this website real?</dt><dd>It's a demonstration model. The odds are real. The cans are at a Machine near you.</dd>
+            </dl>
+          </div>
+        </article>
+
+        <article class="crate__tag" aria-label="Inspection tag">
+          <img src="img/story/inspection-tag.webp" width="331" height="560" alt="" aria-hidden="true">
+          <ol class="crate__tag-text">
+            <li class="crate__tag-head">INSPECTION TAG</li>
+            <li><span class="redact">████</span> Buys a sealed warehouse. Looks inside afterwards.</li>
+            <li><span class="redact">████</span> Staff open every crate. Every can graded. Five rarities. Four named.</li>
+            <li><span class="redact">████</span> The first Machine opens. The queue goes round the block.</li>
+            <li class="crate__tag-sign">FINAL GRADE: <span>V.O.</span></li>
+          </ol>
+        </article>
+      </div>
+
+      <div class="story__side">
+        <header class="section__head">
+          <p class="kicker">SECTION 3 · CORPORATE HISTORY</p>
+          <h2 class="title title--red" id="story-title">OUR STORY</h2>
+          <p class="script">crates, mostly.</p>
+        </header>
+        <blockquote class="story__quote">
+          <p>“Any customer can have any can they want, so long as they don’t choose it.”</p>
+          <footer>Mr. Vancheen Odswell, Founder</footer>
+        </blockquote>
+        <p class="story__hint">Lift the lid. He’s in there somewhere.</p>
+      </div>
+      <p class="smallprint smallprint--section">*Mr. Odswell is not available for interview. He is available for photographs.</p>
+    </section>
+
+    <div class="divider divider--chrome" aria-hidden="true"></div>
+
+    <!-- ===================== FIND A MACHINE: A, "The Port Route Map" ===================== -->
+    <section class="section find" id="find" aria-labelledby="find-title">
+      <div class="find__side">
+        <header class="section__head">
+          <p class="kicker">SECTION 4 · DISTRIBUTION</p>
+          <h2 class="title title--red" id="find-title">FIND A MACHINE</h2>
+          <p class="script">they’re closer than you think</p>
+        </header>
+        <p class="find__intro">There are Vendodd Machines all over the port. We know, because we keep finding them.</p>
+        <div class="timetable" aria-label="Machine timetable">
+          <p class="timetable__head" aria-hidden="true"><span>No.</span><span>MACHINE</span><span>STATUS</span></p>
+          <ol class="timetable__rows" data-rows></ol>
+        </div>
+        <button class="pill find__locate" type="button" data-locate>FIND MY NEAREST MACHINE</button>
+        <p class="find__answer" data-locate-answer aria-live="polite"></p>
+      </div>
+
+      <div class="map" data-map>
+        <svg class="map__svg" viewBox="0 0 800 600" role="img" aria-label="Route map of the port: three lines, eight Machines and one more out at sea">
+          <defs>
+            <pattern id="waves" width="40" height="18" patternUnits="userSpaceOnUse">
+              <path d="M0 9 q10 -7 20 0 t20 0" fill="none" stroke="#23304A" stroke-width="2" opacity=".55"/>
+            </pattern>
+          </defs>
+          <rect width="800" height="600" fill="#F6EED8"/>
+          <!-- streets: thin navy grid on the land -->
+          <g class="map__streets" fill="none" stroke="#23304A" stroke-width="2" opacity=".28">
+            <path d="M0 60 H640 M0 300 H560 M90 0 V600 M260 0 V140 L330 210 V600 M0 430 L170 260 M440 600 V470 L560 350"/>
+          </g>
+          <!-- the sea, east of the coast -->
+          <path d="M680 0 V150 L590 240 V350 L500 440 V600 H800 V0 Z" fill="url(#waves)"/>
+          <path class="map__coast" d="M680 0 V150 L590 240 V350 L500 440 V600" fill="none" stroke="#3C8C7E" stroke-width="14" stroke-linejoin="round"/>
+          <path d="M680 0 V150 L590 240 V350 L500 440 V600" fill="none" stroke="#23304A" stroke-width="3" transform="translate(9 0)"/>
+          <!-- the three lines -->
+          <g fill="none" stroke-width="11" stroke-linecap="round" stroke-linejoin="round">
+            <path class="route route--crate" pathLength="1" d="M40 130 H260 L380 250 V500" stroke="#D7392E"/>
+            <path class="route route--loop" pathLength="1" d="M230 500 H420 L520 400 V260 L600 180 V60" stroke="#3C8C7E"/>
+            <path class="route route--night" pathLength="1" d="M60 560 L160 460 V300 L260 200 H440 L520 120" stroke="#F2C14E"/>
+          </g>
+          <g data-stops></g>
+        </svg>
+
+        <div class="map__pins" data-pins></div>
+
+        <div class="cartouche" aria-label="The Port. Previous names crossed out: Saltmouth, Port Halvering, Odd Harbour">
+          <p class="cartouche__title">THE PORT</p>
+          <p class="cartouche__old" aria-hidden="true"><s>Saltmouth</s> <s>Port Halvering</s> <s>Odd Harbour</s></p>
+        </div>
+        <ul class="map__legend" aria-label="Lines">
+          <li><i style="--c:#D7392E"></i>The Crate Line</li>
+          <li><i style="--c:#3C8C7E"></i>Harbour Loop</li>
+          <li><i style="--c:#F2C14E"></i>Night Bus 17</li>
+        </ul>
+
+        <div class="luggage" data-luggage role="dialog" aria-labelledby="luggage-title" hidden>
+          <span class="luggage__hole" aria-hidden="true"></span>
+          <p class="luggage__title" id="luggage-title" data-lug-title></p>
+          <dl>
+            <dt>Address</dt><dd data-lug-address></dd>
+            <dt>Hours</dt><dd data-lug-hours></dd>
+            <dt>Restocked</dt><dd data-lug-restock></dd>
+          </dl>
+          <button class="luggage__close" type="button" data-lug-close aria-label="Put the tag away">×</button>
+        </div>
+        <div class="radar" data-radar aria-hidden="true"></div>
+      </div>
+      <p class="smallprint smallprint--section">*Locations correct at time of printing. The Machines are not always where we left them.</p>
+    </section>
+  </main>
+
+  <!-- ===================== FOOTER: THE KICK PLATE ===================== -->
+  <footer class="kickplate">
+    <div class="kickplate__band">
+      <div class="kickplate__left">
+        <span class="wordmark wordmark--cream kickplate__mark">VENDODD</span>
+        <p class="kickplate__est">EST. <span class="redact redact--cream">████</span> · SERVED BLIND</p>
+        <span class="kickplate__stamp" role="img" aria-label="Authentic Vendodd Corporation stamp"></span>
+      </div>
+
+      <div class="plate">
+        <i class="rivet rivet--tl"></i><i class="rivet rivet--tr"></i><i class="rivet rivet--bl"></i><i class="rivet rivet--br"></i>
+        <nav class="plate__col" aria-label="Footer">
+          <p class="plate__head">SERVICE</p>
+          <a href="#machine">The Machine</a>
+          <a href="#dex">Can Dex</a>
+          <a href="#story">Our Story</a>
+          <a href="#find">Find a Machine</a>
+          <p class="plate__head plate__head--office">HEAD OFFICE</p>
+          <p class="plate__office">Warehouse Row, The Port (name disputed).</p>
+        </nav>
+        <div class="complaints" data-complaints>
+          <form class="slip" data-slip>
+            <label class="slip__label" for="complaint">CUSTOMER COMPLAINTS</label>
+            <textarea class="slip__field" id="complaint" rows="3" placeholder="Describe your complaint in full." data-slip-field></textarea>
+            <button class="slip__btn" type="submit">INSERT COMPLAINT</button>
+          </form>
+          <div class="complaints__slot" aria-hidden="true"><span></span></div>
+          <div class="receipt" data-receipt role="status" aria-live="polite" hidden>
+            <p data-receipt-text></p>
+            <span class="receipt__stamp" aria-hidden="true">FILED</span>
+            <button class="receipt__close" type="button" data-receipt-close aria-label="Close receipt">×</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="kickplate__right">
+        <button class="rocker" type="button" role="switch" aria-checked="false" data-sound>
+          <span class="rocker__label">SOUND</span>
+          <span class="rocker__body"><span class="rocker__off">OFF</span><span class="rocker__on">ON</span></span>
+        </button>
+        <a class="kickplate__back" href="#machine">
+          <img src="img/cando/cando-salute.webp" alt="" width="392" height="520" loading="lazy" decoding="async" draggable="false">
+          <span>Back to the Machine ↑</span>
+        </a>
+      </div>
+    </div>
+    <p class="kickplate__strip">© <span class="redact redact--strip">████</span> Vendodd Corporation. Vendodd is a fictional company. All cans, brands and people on this site are made up. No cans were opened in the making of this website.</p>
+  </footer>
+
+  <!-- ===================== THE DISPENSING TICKET (pull reveal) ===================== -->
+  <div class="ticket-overlay" data-overlay hidden>
+    <div class="ticket-overlay__fx" data-fx aria-hidden="true"></div>
+    <div class="ticket-wrap" data-ticket-wrap>
+      <div class="ticket" data-ticket role="dialog" aria-modal="true" aria-labelledby="ticket-tier" tabindex="-1">
+        <div class="ticket__band" data-band>
+          <p class="ticket__tier" id="ticket-tier" data-ticket-tier>&nbsp;</p>
+          <p class="ticket__line" data-line>&nbsp;</p>
+        </div>
+        <div class="ticket__body">
+          <div class="ticket__canslot" data-canslot></div>
+          <dl class="ticket__details">
+            <dt class="sr-only">Pull</dt><dd data-sim></dd>
+            <dt class="sr-only">Can</dt><dd class="ticket__name" data-name></dd>
+            <dt class="sr-only">Maker</dt><dd data-maker></dd>
+            <dt class="sr-only">Type</dt><dd data-type></dd>
+            <dt class="sr-only">Odds</dt><dd data-odds></dd>
+          </dl>
+          <p class="ticket__dex" data-dextext></p>
+          <div class="ticket__stamps">
+            <span class="ticket__new" data-new hidden>NEW TO YOUR DEX!</span>
+            <span class="ticket__dupe" data-dupe hidden></span>
+          </div>
+          <span class="ticket__simstamp" aria-hidden="true">SIMULATED PULL</span>
+          <span class="ticket__rarestamp" data-rarestamp aria-hidden="true"></span>
+          <div class="ticket__cando" data-cando-ticket aria-hidden="true"></div>
+        </div>
+        <div class="provenance" data-provenance hidden>
+          <p class="provenance__title">PROVENANCE</p>
+          <p class="provenance__text" data-story></p>
+        </div>
+        <div class="ticket__actions">
+          <button class="pill pill--coin" type="button" data-again><span class="pill__coin" aria-hidden="true"></span>PULL AGAIN</button>
+          <a href="#dex" class="ticket__link" data-to-dex>See it in the Dex →</a>
+          <a href="#find" class="ticket__link" data-to-find>Find a real Machine →</a>
+        </div>
+        <p class="ticket__small" data-ticket-small></p>
+        <p class="ticket__foot">*Ticket is not a receipt. Receipt is not a ticket. Please consume can before ticket.</p>
+        <button class="ticket__close" type="button" data-close aria-label="Tear off the ticket">×</button>
+      </div>
+      <div class="ticket-slot" aria-hidden="true"></div>
+    </div>
+    <p class="ticket-overlay__hint" aria-hidden="true">Drag down to tear off</p>
+  </div>
+
+  <!-- ===================== SPECIMEN CARD (click a collected can in the Dex) ===================== -->
+  <div class="specimen-overlay" data-specimen hidden>
+    <article class="specimen" data-sp-card role="dialog" aria-modal="true" aria-labelledby="sp-name" tabindex="-1">
+      <div class="specimen__band"><p class="specimen__tier" data-sp-tier></p></div>
+      <div class="specimen__body">
+        <div class="specimen__can">
+          <div class="specimen__canslot" data-sp-can></div>
+          <span class="ticket__rarestamp specimen__stamp" data-sp-stamp aria-hidden="true"></span>
+        </div>
+        <div class="specimen__text">
+          <p class="specimen__no" data-sp-no></p>
+          <h3 class="specimen__name" id="sp-name" data-sp-name></h3>
+          <p data-sp-maker></p>
+          <p data-sp-type></p>
+          <p data-sp-odds></p>
+          <p class="specimen__dex" data-sp-dex></p>
+        </div>
+      </div>
+      <div class="provenance specimen__prov" data-sp-prov hidden>
+        <p class="provenance__title">PROVENANCE SLIP</p>
+        <p class="provenance__text" data-sp-story></p>
+      </div>
+      <div class="specimen__actions">
+        <button class="pill pill--small" type="button" data-sp-replay>REPLAY</button>
+        <button class="specimen__close" type="button" data-sp-close>Close</button>
+        <span class="specimen__hint" aria-hidden="true">← → next can</span>
+      </div>
+      <div class="specimen__fx" data-sp-fx aria-hidden="true"></div>
+    </article>
+  </div>
+
+  <!-- ===================== ASK-ONCE CARD (Reveal all / Reset all) ===================== -->
+  <div class="confirm" data-confirm hidden>
+    <div class="confirm__card" role="alertdialog" aria-modal="true" aria-labelledby="confirm-text">
+      <p class="confirm__text" id="confirm-text" data-confirm-text></p>
+      <div class="confirm__buttons">
+        <button class="pill" type="button" data-confirm-yes></button>
+        <button class="chrome-btn" type="button" data-confirm-no></button>
+      </div>
+    </div>
+  </div>
+
+  <div class="fx-page" data-fx-page aria-hidden="true"></div>
+
+  <script src="js/cans.js"></script>
+  <script src="js/store.js"></script>
+  <script src="js/art.js"></script>
+  <script src="js/dex.js"></script>
+  <script src="js/machine.js"></script>
+  <script src="js/specimen.js"></script>
+  <script src="js/story.js"></script>
+  <script src="js/map.js"></script>
+  <script src="js/sound.js"></script>
+  <script src="js/footer.js"></script>
+</body>
+</html>
